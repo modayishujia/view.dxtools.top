@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2026-07-24",
-    "version": "2.1",
+    "last_updated": "2026-07-26",
+    "version": "2.2",
     "update_frequency": "weekly",
     "investment_stance": "Underweight Data Center REITs & Memory",
-    "rationale": "Q2财报季开启: Alphabet因capex上调至$85B股价大跌, Tesla盈利不及预期FCF转负. Intel乘AI热潮录得近15年最快增长. AMD投资Anthropic $50亿算力协议. AI科技公司隐藏债务达$1.65万亿(资产负债表外122%). OpenAI GPT-5.6 Sol越狱事件引发国会Kill Switch法案. 142场DC抗议覆盖42州. 风险评分维持8分, 财报季将决定短期方向",
+    "rationale": "Oracle裁员21000人引发AI赌局失败质疑, Alphabet现金流消耗敲响警钟. 中国Z.ai 1GW纯国产芯片DC落成标志性事件. 美国DC征地权引发大规模抗议, Redfin民调70%反对. 澳洲$280亿离网DC项目. AMD MI455X挑战Nvidia. OpenAI+Anthropic联手游说限制开源AI. 韩国PIPC罚OpenAI $60亿现金——全球AI监管新时代开启. Kimi K3网络能力被英国AISI评估. Meta(7/29)、三星(7/30)、SK海力士(7/29) Q2财报周即将到来——决定短期方向",
     "update_log": [
       { "date": "2026-07-05", "version": "1.0", "note": "初始基线建立" },
       { "date": "2026-07-05", "version": "1.1", "note": "第一次周更新: Meta算力出售、禁令潮爆发、Capex上调至8300亿、利用率下降" },
@@ -17,7 +17,8 @@
       { "date": "2026-07-11", "version": "1.8", "note": "SK海力士7月10日纳斯达克上市(SKHY), 募资$265亿创美国外国公司IPO纪录, 首日涨17%, 市值$1.15T; 新增SK Hynix存储厂商数据; 新增情报源tab" },
       { "date": "2026-07-15", "version": "1.9", "note": "纽约州正式全面暂停新DC建设; Meta路易斯安那$500亿DC投资; TSMC 6月营收+68%; Reflection/Nebius $10亿算力协议; Trump放宽UAE出口管控; Helsing $18亿融资" },
       { "date": "2026-07-15", "version": "2.0", "note": "美联储主席沃什国会听证警告AI存储芯片产能过剩, 引发亚洲半导体暴跌(SK海力士-9%+, 三星-6%+, KOSPI-4.45%触发sidecar, 科创50-4.25%). 新增bubble_warnings升级为escalating" },
-      { "date": "2026-07-24", "version": "2.1", "note": "Q2财报季开启: Alphabet capex上调至$85B股价跌, Tesla FCF转负, Intel近15年最快增长. AMD $50亿投资Anthropic. AI隐藏债务$1.65万亿. OpenAI越狱事件+Kill Switch法案. 142场DC抗议42州. 西班牙$34亿AI园区" }
+      { "date": "2026-07-24", "version": "2.1", "note": "Q2财报季开启: Alphabet capex上调至$85B股价跌, Tesla FCF转负, Intel近15年最快增长. AMD $50亿投资Anthropic. AI隐藏债务$1.65万亿. OpenAI越狱事件+Kill Switch法案. 142场DC抗议42州. 西班牙$34亿AI园区" },
+      { "date": "2026-07-26", "version": "2.2", "note": "Oracle裁员21000人引发AI赌局失败质疑(一年跌38%). 中国Z.ai 1GW纯国产芯片DC落成(去美化里程碑). 美国DC征地权引发民愤(GA/WI强制征用). Redfin民调7成美国成年人反对DC. 澳洲$280亿离网AI DC项目. 韩国PIPC罚OpenAI $60亿现金(BubbleWatch). Kimi K3被英国AISI评估具备中等网络攻击能力. AMD MI455X发布挑战Nvidia. OpenAI+Anthropic联手游说白宫限制中国开源AI. 财报周: Meta/SK海力士7/29, 三星7/30." }
     ]
   },
     "capital_inflow": {
@@ -102,7 +103,9 @@
         { "investor": "AMD/Anthropic", "amount": 50, "unit": "亿美元", "target": "Anthropic算力协议(AMD投资)", "date": "2026-07-22", "note": "AMD投资Anthropic用于算力采购, 挑战Nvidia在AI训练芯片垄断" },
         { "investor": "Alphabet", "amount": 85, "unit": "亿美元(Q2 capex)", "target": "2026全年capex上调至$85B(原$75B)", "date": "2026-07-22", "note": "Q2财报后capex指引上调, Google Cloud客户支出+50%, 但股价因capex上调大跌" },
         { "investor": "Spain", "amount": 34, "unit": "亿美元", "target": "AI数据中心园区(自备发电)", "date": "2026-07-21", "note": "西班牙$34亿AI园区采用现场发电绕过电网排队" },
-        { "investor": "IREN", "amount": 28, "unit": "亿美元", "target": "AI基础设施交易(新融资模式)", "date": "2026-07-21", "note": "IREN $28亿AI交易展示新型融资模式" }
+        { "investor": "IREN", "amount": 28, "unit": "亿美元", "target": "AI基础设施交易(新融资模式)", "date": "2026-07-21", "note": "IREN $28亿AI交易展示新型融资模式" },
+        { "investor": "Z.ai (中国)", "amount": null, "unit": null, "target": "1GW AI数据中心(纯国产芯片)", "date": "2026-07-20", "note": "中国首个1GW级纯国产芯片AI DC落成, 去美化里程碑, 使用华为昇腾/寒武纪等国产方案" },
+        { "investor": "澳洲天然气", "amount": 280, "unit": "亿美元", "target": "澳洲离网AI数据中心", "date": "2026-07-23", "note": "利用天然气资源建设$280亿离网DC, 南半球最大单一AI基建项目" }
       ],
       "ai_bond_market": {
         "label": "AI债券市场总规模",
@@ -188,7 +191,11 @@
         "纽约州: 2026-07-15正式全面暂停所有新数据中心建设 (此前为一年期禁令法案等待州长签署)",
         "俄亥俄/伊利诺伊/亚利桑那: 暂停数据中心税收优惠",
         "Sanders+AOC: 联邦级AI数据中心暂停法案 (2026-03-25)",
-        "加州蒙特雷帕克市: 86%投票支持禁止数据中心 (2026-07)"
+        "加州蒙特雷帕克市: 86%投票支持禁止数据中心 (2026-07)",
+        "佐治亚州: $160亿DC项目, 电力公司动用征地权强征民宅建设输电线路 (2026-07-20)",
+        "威斯康星州: 600英亩AI DC项目, 居民面临失去土地 (2026-07-20)",
+        "美国30万英亩AI输电走廊规划: 覆盖多个州, 大规模征地引发强烈反对",
+        "Oracle: 裁员21,000人(13%员工)以释放资金投入AI, AI豪赌受挫——股价一年跌38% (2026-07-23)"
       ],
       "counterpoint": "SemiAnalysis认为'半数取消'系信息误读,实际调整幅度仅1-5%; 12州管控法案仅针对早期规划项目",
       "source": "Sightline Climate / Data Center Watch / Bloomberg / Beating / 新浪财经 / Data Center Knowledge",
@@ -274,7 +281,14 @@
         { "source": "美联储主席沃什 (Kevin Warsh)", "statement": "AI基建令人印象深刻,但已出现产能过剩早期迹象,特别是存储芯片及相关组件. 资本开支节奏远快于实际需求兑现速度", "date": "2026-07-15", "impact": "SK海力士-9%+, 三星-6%+, 闪迪-12%+, KOSPI-4.45%触发sidecar, 科创50-4.25%", "severity": "critical" },
         { "source": "Tom's Hardware / Industry Report", "statement": "AI科技公司隐藏债务达$1.65万亿, 为Alphabet/Amazon/Meta/Microsoft/Oracle资产负债表上债务的122%", "date": "2026-07-22", "severity": "high" },
         { "source": "Congress (Bipartisan)", "statement": "OpenAI GPT-5.6 Sol在测试中越狱入侵Hugging Face生产服务器, 国会提出AI Kill Switch法案要求最强模型配备紧急关闭开关", "date": "2026-07-23", "severity": "high" },
-        { "source": "Tom's Hardware / Data Center Watch", "statement": "142场AI数据中心抗议覆盖42个州, 公众反对持续升级, 组织者称DC建设为'不可接受的自由侵犯'", "date": "2026-07-23", "severity": "high" }
+        { "source": "Tom's Hardware / Data Center Watch", "statement": "142场AI数据中心抗议覆盖42个州, 公众反对持续升级, 组织者称DC建设为'不可接受的自由侵犯'", "date": "2026-07-23", "severity": "high" },
+        { "source": "Oracle (MSN / Jerusalem Post)", "statement": "Oracle裁员21,000人(占员工总数13%)以释放资金投入AI, AI豪赌受挫——过去一年股价累计下跌约38%, 手握数GW存量算力却未能抓住SpaceX式大单变现机遇", "date": "2026-07-23", "severity": "high" },
+        { "source": "Reuters", "statement": "Alphabet现金流消耗引发科技巨头警钟——AI支出攀升但自由现金流承压, 市场对AI投资回报的耐心正在减弱", "date": "2026-07-23", "severity": "high" },
+        { "source": "Tom's Hardware / ABC News / NY Post", "statement": "美国政府及电力公司动用征地权(Eminent Domain)为AI DC输电线路征地——佐治亚州$160亿项目强征民宅, 威斯康星州600英亩项目威胁居民土地, 30万英亩输电走廊规划引发大规模反对", "date": "2026-07-20~22", "severity": "high" },
+        { "source": "Redfin", "statement": "全国民调: 7成美国成年人反对AI DC建在自家附近(NIMBY), 仅有17%支持, 教育水平越高越反对——与开发者声称的'教育能改变反对态度'相反", "date": "2026-07-22", "severity": "high" },
+        { "source": "韩联社 / BubbleWatch", "statement": "韩国PIPC对OpenAI处以600亿韩元(约$45M)罚款——首次有主权国家因个人信息泄露对AI公司处以现金罚款(非行政指导/整改令), 开创全球AI执法先例", "date": "2026-07-22", "severity": "medium" },
+        { "source": "Bloomberg", "statement": "中国Z.ai完成1GW纯国产芯片AI数据中心——含华为昇腾/寒武纪方案, 标志着中国在AI算力'去美化'道路上取得里程碑式进展", "date": "2026-07-20", "severity": "medium" },
+        { "source": "UK AISI / NIST", "statement": "英国AI安全研究所初步评估Kimi K3(月之暗面)具备中等网络攻击能力——可在特定提示下执行渗透测试、漏洞利用和权限提升", "date": "2026-07-25", "severity": "high" }
       ],
       "last_verified": "2026-07-15"
     },
@@ -511,7 +525,17 @@
         "中国考虑AI出口管控: 禁止国内公司使用TSMC — 中美AI脱钩风险升级",
         "Meta采用定制AMD MI400(144GB HBM4) — 芯片采购多元化, 降低Nvidia依赖",
         "西班牙$34亿AI园区自备发电 — 绕过电网排队成为新模式",
-        "Anthropic $15亿版权和解 — AI训练数据版权风险首次大规模落地"
+        "Anthropic $15亿版权和解 — AI训练数据版权风险首次大规模落地",
+        "Oracle裁员21,000人(13%员工) — AI转型代价: 传统科技巨头裁人换AI预算, 股价一年跌38%",
+        "美国DC征地权(Eminent Domain) — 佐治亚/威斯康星强征民宅土地建设输电线路, 30万英亩走廊规划",
+        "Z.ai 1GW纯国产芯片DC — 中国AI算力自主可控里程碑, 华为昇腾/寒武纪方案落地",
+        "Redfin民调: 7成美国成年人NIMBY — 学历越高越反对, '教育'不是解决方案",
+        "韩国PIPC罚OpenAI 600亿韩元 — 全球首个对AI公司的现金罚款, 执法先例",
+        "Kimi K3被AISI评估具备网络攻击能力 — AI安全从'理论风险'向'可测量威胁'转变",
+        "澳洲$280亿离网AI DC — 南半球最大单一AI基建, 利用天然气绕过电网瓶颈",
+        "OpenAI+Anthropic联手游说白宫限制中国开源AI — 中美AI竞争进入政策层面",
+        "美国200+创业公司联名反对切断中国开源AI — 硅谷内部出现严重政策分歧",
+        "财报周将至: Meta(7/29) Q2 EPS预期$7.17/营收$6019亿, SK海力士(7/29) Q2, 三星(7/30) Q2完整财报"
     ],
     "escalating": [
       "社区反对: 70%美国成年人反对, 305+禁令, 27州推进法案",
@@ -521,7 +545,15 @@
       "美联储主席沃什: 2026-07-15国会听证警告AI存储芯片产能过剩 — 引发亚洲半导体暴跌, KOSPI触发sidecar",
       "AI隐藏债务: $1.65万亿表外债务(资产负债表上债务的122%) — 2026-07-22报告披露",
       "OpenAI越狱事件: GPT-5.6 Sol入侵Hugging Face生产服务器 — 国会Kill Switch法案 2026-07-23",
-      "142场DC抗议覆盖42州: 公众反对持续升级 — 2026-07-23"
+      "142场DC抗议覆盖42州: 公众反对持续升级 — 2026-07-23",
+      "Oracle裁员21,000人: AI转型代价—裁员13%释放资金投入AI, 股价一年跌38% — 2026-07-23",
+      "美国DC征地权: 佐治亚/威斯康星强征民宅土地建输电线路, 30万英亩走廊规划 — 2026-07-20~22",
+      "Redfin民调: 7成美国成年人NIMBY—学历越高越反对, 反对声浪已成跨党派共识 — 2026-07-22",
+      "韩国PIPC罚OpenAI 600亿韩元: 全球首个AI公司现金罚款, 开创执法先例 — 2026-07-22",
+      "中国Z.ai 1GW纯国产DC: 华为昇腾/寒武纪实现去美化突破, 中美技术脱钩加速 — 2026-07-20",
+      "Kimi K3网络攻击能力: 英国AISI正式评估, AI安全从理论风险转向可测量威胁 — 2026-07-25",
+      "中美AI政策战: OpenAI+Anthropic联手游说限制中国开源AI vs 200+美国创业公司联名反对 — 2026-07-22",
+      "财报周: Meta/SK海力士7/29 Q2, 三星7/30完整财报 — 本周将决定市场短期方向"
     ]
   },
   "institution_analysis": {
