@@ -1,5 +1,41 @@
 {
+  "meta": {
+    "last_updated": "2026-10-15",
+    "version": "3.0",
+    "note": "全面刷新数据源：新增 Supercycle/Regards of Wallstreet/AI GridWatch/mjbommar 等自动化友好数据源，移除失效源"
+  },
   "primary_sources": [
+    {
+      "name": "Supercycle Buildout Tracker",
+      "url": "https://supercyclehq.com/blog/reports/hyperscaler-capex-september-2026",
+      "type": "七大AI基建厂商Capex追踪(含ACIE/Neocloud)",
+      "frequency": "月度",
+      "priority": "critical",
+      "note": "2026-09快照: 7家LTM capex $657B, 单季$214B, 全部上调或维持指引"
+    },
+    {
+      "name": "Regards of Wallstreet Capex Tracker",
+      "url": "https://www.regardsofwallstreet.com/data/capex",
+      "type": "超大规模厂商Capex guided vs actual逐季追踪",
+      "frequency": "季度(财报周更新)",
+      "priority": "critical",
+      "note": "区分含融资租赁口径, 每行带来源, 免费可引用"
+    },
+    {
+      "name": "TrendForce 集邦咨询",
+      "url": "https://trendforce.com",
+      "type": "九大CSP Capex + DRAM/NAND/HBM合约价 + AI Server出货",
+      "frequency": "周度/月度",
+      "priority": "critical",
+      "note": "2026-08: 九大CSP Capex上调至$8867亿(+90%); 2027E ~$1.3万亿; DRAM市场Bulletins每周发布"
+    },
+    {
+      "name": "DataCenterDynamics / datacentres.com Hyperscaler Capex Trends",
+      "url": "https://www.datacentres.com/guides/hyperscaler-capex-trends",
+      "type": "四大超大规模厂商Capex指引汇总(带财报原文引用)",
+      "frequency": "季度",
+      "priority": "high"
+    },
     {
       "name": "Sightline Climate - Data Center Outlook",
       "url": "https://sightlineclimate.com",
@@ -8,11 +44,20 @@
       "priority": "high"
     },
     {
-      "name": "Data Center Watch (10a Labs)",
-      "url": "https://datacenterwatch.org",
-      "type": "项目取消/社区反对追踪",
+      "name": "AI GridWatch Moratorium Tracker",
+      "url": "https://aigridwatch.com/moratoriums-methodology",
+      "type": "美国数据中心禁建令追踪(逐条溯源)",
       "frequency": "月度",
-      "priority": "high"
+      "priority": "high",
+      "note": "2026-10-14: 871项行动/49州, 710项生效中"
+    },
+    {
+      "name": "mjbommar/moratorium-data-2026 (GitHub开源)",
+      "url": "https://github.com/mjbommar/moratorium-data-2026",
+      "type": "禁建令开源数据库(CC BY, 可下载CSV)",
+      "frequency": "月度",
+      "priority": "high",
+      "note": "2026-09-23: 1291项地方禁令工具/47州, 1063项生效; 438项州级法案"
     },
     {
       "name": "SemiAnalysis",
@@ -34,23 +79,31 @@
       "type": "AI支出预测/投资策略",
       "frequency": "季度",
       "priority": "high",
-      "note": "2026-07上调2025-2030 AI支出至5.3万亿美元"
+      "note": "2026-08: 2026全球AI投资破$1万亿, 美国~$6000亿占近六成"
     },
     {
-      "name": "TrendForce 集邦咨询",
-      "url": "https://trendforce.com",
-      "type": "九大CSP Capex追踪",
+      "name": "Evalueserve Hyperscalers Capex vs Returns",
+      "url": "https://www.evalueserve.com/wp-content/uploads/2026/09/Hyperscalers_Follow_Up_v6.pdf",
+      "type": "超大规模厂商capex/FCF/未起租义务深度量化",
+      "frequency": "半年",
+      "priority": "high",
+      "note": "2026-09报告: 集团FCF FY25 $400B→FY26 $361B→FY27 $420B(下修); MS未起租义务$329B(一年3.5x)"
+    },
+    {
+      "name": "Currence Q3 2026 Data Center Outlook",
+      "url": "https://www.currence.ai/blog/q3-2026-data-center-outlook",
+      "type": "组件通胀vs算力野心归因分析",
       "frequency": "季度",
       "priority": "high",
-      "note": "2026-05上调九大CSP Capex至8300亿美元"
+      "note": "2026-08-27: 五大厂商~$790B capex, 增量归因于内存涨价而非新建"
     },
     {
       "name": "超大规模厂商 Earnings Reports",
-      "type": "实际Capex数据",
+      "type": "实际Capex数据/FCF/未起租义务披露",
       "frequency": "季度",
       "priority": "critical",
-      "companies": ["MSFT", "GOOGL", "AMZN", "META", "ORCL"],
-      "next_earnings": "Meta 7/29, Samsung 7/30, SK Hynix 7/29"
+      "companies": ["MSFT", "GOOGL", "AMZN", "META", "ORCL", "NVDA"],
+      "next_earnings": "Q3财报周 2026-10下旬: Alphabet/MSFT/META先报, Amazon随后; NVDA FY27Q3 11月下旬; CRWV/NBIS 11月中; ORCL 12月中"
     },
     {
       "name": "Financial Times - SPV/Structured Finance",
@@ -67,12 +120,19 @@
       "priority": "high"
     },
     {
-      "name": "Beating - 数据中心禁令追踪",
-      "url": "https://beating.com",
-      "type": "美国数据中心禁令/限制立法",
-      "frequency": "持续",
-      "priority": "high",
-      "note": "追踪300+禁令, 275+项2026年出台"
+      "name": "Data Center Watch (10a Labs)",
+      "url": "https://datacenterwatch.org",
+      "type": "项目取消/社区反对追踪",
+      "frequency": "月度",
+      "priority": "high"
+    },
+    {
+      "name": "Electric Choice DC Moratorium Tracker",
+      "url": "https://www.electricchoice.com/datacenters/moratoriums/",
+      "type": "禁建令分州统计(含州级行政令)",
+      "frequency": "月度",
+      "priority": "medium",
+      "note": "2026-10: 506项生效限制/46州; Ratepayer Protection Act众议院417-3通过"
     },
     {
       "name": "CBRE - Asia Pacific Data Centre",
@@ -86,14 +146,15 @@
       "url": "https://investors.coreweave.com",
       "type": "SPV融资/运营数据",
       "frequency": "季度",
-      "priority": "high"
+      "priority": "high",
+      "next_event": "Q3 2026 财报 2026-11中旬"
     },
     {
       "name": "Equinix / Digital Realty IR",
       "type": "REIT运营数据",
       "frequency": "季度",
       "priority": "medium",
-      "next_event": "DLR Q2财报 2026-07-23 (已公布)"
+      "next_event": "Q3财报 2026-10下旬-11月"
     },
     {
       "name": "Samsung Electronics IR",
@@ -101,23 +162,45 @@
       "type": "存储/HBM/半导体财报",
       "frequency": "季度",
       "priority": "high",
-      "next_event": "三星Q2完整财报 2026-07-30 (业绩指引已公布: 营收171万亿韩元, OP 89.4万亿韩元)"
+      "next_event": "三星Q3初步业绩 2026-10中旬 (营业利润预期首破100万亿韩元; HBM4营收环比翻三倍)"
+    },
+    {
+      "name": "Micron Technology IR",
+      "url": "https://investors.micron.com",
+      "type": "DRAM/NAND/HBM财报与指引",
+      "frequency": "季度",
+      "priority": "high",
+      "note": "2026-09: FQ4营收$54.2B(+31% QoQ), 毛利率创纪录87%, FQ1指引$61.5B; 26份SCA锁定至2031"
+    },
+    {
+      "name": "NVIDIA Investor Relations",
+      "url": "https://nvidianews.nvidia.com",
+      "type": "GPU/DC营收/HBM采购/Vera Rubin进展",
+      "frequency": "季度",
+      "priority": "high",
+      "note": "2026-08-26: Q2 FY27营收$96.2B(+106%), DC $89B; Q3指引$108B/毛利率74%; Q4毛利率谷底71-72%"
     },
     {
       "name": "CNBC - Amazon Bond Coverage",
       "url": "https://cnbc.com",
       "type": "AI债券/超大规模厂商融资",
       "frequency": "持续",
-      "priority": "high",
-      "note": "2026-07-08 亚马逊250亿美元发债报道"
+      "priority": "high"
     },
     {
       "name": "中财网 (CFi.CN)",
       "url": "https://cfi.cn",
       "type": "AI债券市场/科技巨头融资",
       "frequency": "持续",
-      "priority": "medium",
-      "note": "2026-07-08 AI债券抛售报道"
+      "priority": "medium"
+    },
+    {
+      "name": "华泰证券/中银证券 CSP Capex 研报",
+      "url": "https://finance.eastmoney.com",
+      "type": "中国CSP与运营商算力资本开支追踪",
+      "frequency": "季度",
+      "priority": "high",
+      "note": "2026-08: 阿里2Q26 capex 676.8亿(+75%), 腾讯527.8亿(+176%), 百度113.9亿(+200%); 运营商H1算力投入~400亿"
     }
   ],
   "chinese_sources": [
@@ -140,6 +223,12 @@
       "name": "新浪财经",
       "url": "https://finance.sina.com.cn",
       "type": "美股/数据中心/AI基建综合"
+    },
+    {
+      "name": "钛媒体",
+      "url": "https://www.tmtpost.com",
+      "type": "中国互联网AI资本开支深度分析",
+      "note": "2026-08-27: 阿里腾讯Q2合计capex超1200亿, 腾讯FCF-138亿首度转负"
     },
     {
       "name": "Odaily",

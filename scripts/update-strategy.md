@@ -54,16 +54,16 @@ Data Flow:
 | HBM YoY (Korea Customs) | Korea Customs | +166% | Manual from customs report |
 | DRAM QoQ contract | TrendForce | +58-63% | TrendForce newsletter |
 | NAND QoQ contract | TrendForce | +70-75% | TrendForce newsletter |
-| Q3 forecast | Jefferies/GS | TBD | Research reports |
+| 4Q26 forecast | TrendForce | DRAM +10-15% / NAND +15-20% QoQ | TrendForce/analyst reports |
 
 ### AI Infrastructure
 
 | Metric | Source | Current | Update Method |
 |--------|--------|---------|---------------|
-| 9-CSP Capex | TrendForce/SEC | $830B | Earnings + reports |
-| Capex/Revenue | UBS/MS | >30% | Calculated |
+| 9-CSP Capex | TrendForce/SEC | $887B (2026E, +90%) | Earnings + reports |
+| Capex/Revenue | UBS/MS | 33% | Calculated |
 | DC Utilization | Industry reports | 68% | Quarterly reports |
-| Moratorium count | Data Center Watch | 300+ | News monitoring |
+| Moratorium count | Data Center Watch | 1,291 (47 states) | News monitoring |
 
 ### Consumer Electronics Impact
 

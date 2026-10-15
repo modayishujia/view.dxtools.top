@@ -46,7 +46,7 @@
     "name": "iGaves",
     "url": "https://x.com/iGaves"
   },
-  "dateModified": "2026-07-26"
+  "dateModified": "2026-10-15"
 }
 </script>
 <script src="https://d3js.org/d3.v7.min.js"></script>
@@ -166,7 +166,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
   </nav>
   <button class="lang-toggle" onclick="toggleLang()" id="langBtn">EN / 中</button>
   <button class="lang-toggle" onclick="toggleTheme()" id="themeBtn">🌙</button>
-  <div class="update-info"><span class="ln" data-en="Last: 2026-07-26 W30" data-zh="最后: 2026-07-26 第30周">最后: 2026-07-26 第30周</span></div>
+  <div class="update-info"><span class="ln" data-en="Last: 2026-10-15 W42" data-zh="最后: 2026-10-15 第42周">最后: 2026-10-15 第42周</span></div>
 </div>
 
 <div class="main">
@@ -175,9 +175,9 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     <div style="display:flex;align-items:center;gap:12px">
       <div style="display:flex;align-items:center;gap:6px;padding:6px 14px;background:var(--green-l);border-radius:20px;font-size:12px;font-weight:500;color:#047857">
         <div style="width:7px;height:7px;background:var(--green);border-radius:50%;animation:pulse 2s infinite"></div>
-        <span class="ln" data-en="Data as of Jul 26, 2026" data-zh="数据更新至 2026年7月26日">数据更新至 2026年7月26日</span>
+        <span class="ln" data-en="Data as of Oct 15, 2026" data-zh="数据更新至 2026年10月15日">数据更新至 2026年10月15日</span>
       </div>
-      <div class="badge warn"><span class="ln" data-en="⚠ Positive + Escalating Warnings" data-zh="⚠ 正向 + 升级警示">⚠ 正向 + 升级警示</span></div>
+      <div class="badge warn"><span class="ln" data-en="⚠ Positive + Critical Warnings" data-zh="⚠ 正向 + 严峻警示">⚠ 正向 + 严峻警示</span></div>
     </div>
   </div>
 
@@ -200,16 +200,16 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
           <div style="position:relative;width:80px;height:80px">
             <svg viewBox="0 0 80 80">
               <circle cx="40" cy="40" r="35" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="6"/>
-              <circle cx="40" cy="40" r="35" fill="none" stroke="#f59e0b" stroke-width="6" stroke-dasharray="176" stroke-dashoffset="62" stroke-linecap="round" transform="rotate(-90 40 40)"/>
+              <circle cx="40" cy="40" r="35" fill="none" stroke="#f59e0b" stroke-width="6" stroke-dasharray="176" stroke-dashoffset="74" stroke-linecap="round" transform="rotate(-90 40 40)"/>
             </svg>
             <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
-              <div style="font-size:22px;font-weight:800;color:#f59e0b">65</div>
+              <div style="font-size:22px;font-weight:800;color:#f59e0b">58</div>
               <div style="font-size:8px;color:rgba(255,255,255,.4)">/100</div>
             </div>
           </div>
           <div>
-            <div style="font-size:18px;font-weight:800;color:#f59e0b"><span class="ln" data-en="Cautiously Bullish" data-zh="谨慎偏多">谨慎偏多</span></div>
-            <div style="font-size:11px;color:rgba(255,255,255,.5)"><span class="ln" data-en="↓ from 70 (last week)" data-zh="↓ 上周70分">↓ 上周70分</span></div>
+            <div style="font-size:18px;font-weight:800;color:#f59e0b"><span class="ln" data-en="Neutral - Cautious" data-zh="中性偏谨慎">中性偏谨慎</span></div>
+            <div style="font-size:11px;color:rgba(255,255,255,.5)"><span class="ln" data-en="↓ from 65 (Jul 26)" data-zh="↓ 自65 (7/26)">↓ 自65 (7/26)</span></div>
           </div>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:11px">
@@ -219,11 +219,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
           </div>
           <div style="padding:6px 8px;background:rgba(239,68,68,.12);border-radius:6px">
             <div style="color:rgba(255,255,255,.4);font-size:9px"><span class="ln" data-en="RISK SIGNALS" data-zh="风险信号">风险信号</span></div>
-            <div style="color:var(--red);font-weight:700"><span class="ln" data-en="Critical" data-zh="严峻">严峻</span> · 8/10</div>
+            <div style="color:var(--red);font-weight:700"><span class="ln" data-en="Critical" data-zh="严峻">严峻</span> · 9/10</div>
           </div>
           <div style="padding:6px 8px;background:rgba(239,68,68,.12);border-radius:6px">
             <div style="color:rgba(255,255,255,.4);font-size:9px"><span class="ln" data-en="VALUATION" data-zh="估值">估值</span></div>
-            <div style="color:var(--red);font-weight:700"><span class="ln" data-en="Overvalued" data-zh="高估">高估</span> · P/AFFO 28x</div>
+            <div style="color:var(--red);font-weight:700"><span class="ln" data-en="Overvalued" data-zh="高估">高估</span> · P/AFFO 24x</div>
           </div>
           <div style="padding:6px 8px;background:rgba(16,185,129,.12);border-radius:6px">
             <div style="color:rgba(255,255,255,.4);font-size:9px"><span class="ln" data-en="MEMORY CYCLE" data-zh="存储周期">存储周期</span></div>
@@ -231,33 +231,33 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
           </div>
         </div>
         <div style="margin-top:8px;padding:6px 8px;background:rgba(245,158,10,.1);border-radius:6px;font-size:10px;color:rgba(255,255,255,.5)">
-          <span class="ln" data-en="Key tension: Oracle fires 21K to fund AI + US eminent domain seizing homes + Z.ai 1GW China chip DC + Q2 earnings week Meta/SK Hynix Jul 29 Samsung Jul 30" data-zh="核心矛盾: Oracle裁员2.1万人换AI预算 + 美国征地权强征民宅 + 中国Z.ai 1GW纯国产芯片DC + 财报周Meta/SK海力士7/29三星7/30">核心矛盾: Oracle裁员2.1万人换AI预算 + 美国征地权强征民宅 + 中国Z.ai 1GW纯国产芯片DC + 财报周Meta/SK海力士7/29三星7/30</span>
+          <span class="ln" data-en="Key tension: capex record $887B (+90%) but FCF turns negative — Alphabet first-ever negative FCF + $90B raise; moratoriums revised to 1,291/47 states; federal Ratepayer Protection Act passes House 417-3; Q3 earnings week late Oct decides direction" data-zh="核心矛盾: capex创纪录$8870亿(+90%)但FCF转负 — Alphabet史上首次FCF为负+拟$900亿增发; 禁建令重估至1291项/47州; 联邦Ratepayer Protection Act众议院417-3通过; 10月下旬Q3财报周决定方向">核心矛盾: capex创纪录$8870亿(+90%)但FCF转负 — Alphabet史上首次FCF为负+拟$900亿增发; 禁建令重估至1291项/47州; 联邦Ratepayer Protection Act众议院417-3通过; 10月下旬Q3财报周决定方向</span>
         </div>
       </div>
       <div>
         <h3><span class="ln" data-en="ACTIONS" data-zh="操作建议">操作建议</span></h3>
-        <div class="act"><div class="dot u">↓</div><div><b>Underweight</b> DLR — P/FFO 22.5x, Q2 Jul 23 ✓</div></div>
-        <div class="act"><div class="dot w">→</div><div><b>Hold</b> EQIX — P/AFFO 28x, Citi top pick</div></div>
+        <div class="act"><div class="dot u">↓</div><div><b>Underweight</b> DLR — P/FFO 22x, FCF-Model risk</div></div>
+        <div class="act"><div class="dot w">→</div><div><b>Hold</b> EQIX — P/AFFO 24x, Core/AI on</div></div>
         <div class="act"><div class="dot u">↓</div><div><b>Avoid</b> CRWV — Spec grade, neg FCF</div></div>
-        <div class="act"><div class="dot o">↑</div><div><b>Watch</b> <span class="ln" data-en="ME/APAC" data-zh="中东/亚太">中东/亚太</span> — AirTrunk, HUMAIN</div></div>
+        <div class="act"><div class="dot o">↑</div><div><b>Watch</b> <span class="ln" data-en="Storage / Memory" data-zh="存储/内存">存储/内存</span> — 4Q26 +10-20% QoQ</div></div>
       </div>
       <div>
         <h3><span class="ln" data-en="CATALYSTS 30D" data-zh="30天催化剂">30天催化剂</span></h3>
-        <div class="cat">7/10 SK海力士 Nasdaq上市 ✓</div>
-        <div class="cat">7/23 DLR Q2 ✓</div>
-        <div class="cat">7/29 Meta Q2 — capex + Anthropic进展 <b>本周</b></div>
-        <div class="cat">7/29 SK海力士 Q2财报 <b>本周</b></div>
-        <div class="cat">7/30 <span class="ln" data-en="Samsung Q2 full report" data-zh="三星Q2完整财报">三星Q2完整财报</span> <b>本周</b></div>
-        <div class="cat"><span class="ln" data-en="7/23 Oracle 21K layoffs — AI bet falters" data-zh="7/23 Oracle裁员2.1万人 — AI赌局受挫">7/23 Oracle裁员2.1万人 — AI赌局受挫</span></div>
+        <div class="cat">10/16 <span class="ln" data-en="Samsung Q3 results" data-zh="三星Q3财报">三星Q3财报</span> <b><span class="ln" data-en="this week" data-zh="本周">本周</span></b></div>
+        <div class="cat">10/21 ASML Q3 <span class="ln" data-en="earnings" data-zh="财报">财报</span></div>
+        <div class="cat">10/28-29 <span class="ln" data-en="GOOGL/META Q3 — first FCF-negative test" data-zh="GOOGL/META Q3 — 首次FCF转负考验">GOOGL/META Q3 — 首次FCF转负考验</span></div>
+        <div class="cat">11/03-04 <span class="ln" data-en="MSFT/AMZN Q3 — backlog & burn" data-zh="MSFT/AMZN Q3 — 积压订单与现金消耗">MSFT/AMZN Q3 — 积压订单与现金消耗</span></div>
+        <div class="cat">11/05 <span class="ln" data-en="NVIDIA FQ3 — GM trough watch" data-zh="NVIDIA FQ3 — 毛利率谷底观察">NVIDIA FQ3 — 毛利率谷底观察</span></div>
+        <div class="cat"><span class="ln" data-en="Mid Oct — Anthropic IPO decision ($518B+)" data-zh="10月中 — Anthropic IPO裁定 ($5180亿+)">10月中 — Anthropic IPO裁定 ($5180亿+)</span></div>
       </div>
     </div>
 
     <div class="kpi-row">
-      <div class="kpi b"><div class="lbl"><span class="ln" data-en="9-CSP Capex" data-zh="九大CSP Capex">九大CSP Capex</span></div><div class="val b">$830B</div><div class="chg up">↑ +77%</div></div>
+      <div class="kpi b"><div class="lbl"><span class="ln" data-en="9-CSP Capex" data-zh="九大CSP Capex">九大CSP Capex</span></div><div class="val b">$887B</div><div class="chg up">↑ +90%</div></div>
       <div class="kpi g"><div class="lbl"><span class="ln" data-en="Inflow Score" data-zh="流入评分">流入评分</span></div><div class="val g">9<span style="font-size:16px;color:var(--text3)">/10</span></div><div class="chg fl"><span class="ln" data-en="→ Strong" data-zh="→ 强劲">→ 强劲</span></div></div>
-      <div class="kpi r"><div class="lbl"><span class="ln" data-en="Risk Score" data-zh="风险评分">风险评分</span></div><div class="val r">8<span style="font-size:16px;color:var(--text3)">/10</span></div><div class="chg dn"><span class="ln" data-en="↑ from 6 (Jul 15)" data-zh="↑ 自6 (7/15)">↑ 自6 (7/15)</span></div></div>
+      <div class="kpi r"><div class="lbl"><span class="ln" data-en="Risk Score" data-zh="风险评分">风险评分</span></div><div class="val r">9<span style="font-size:16px;color:var(--text3)">/10</span></div><div class="chg dn"><span class="ln" data-en="↑ from 8 (Jul 26)" data-zh="↑ 自8 (7/26)">↑ 自8 (7/26)</span></div></div>
       <div class="kpi o"><div class="lbl"><span class="ln" data-en="DC Utilization" data-zh="DC利用率">DC利用率</span></div><div class="val o">68%</div><div class="chg dn"><span class="ln" data-en="↓ from 79%" data-zh="↓ 自79%">↓ 自79%</span></div></div>
-      <div class="kpi p"><div class="lbl"><span class="ln" data-en="Moratoriums" data-zh="禁建令数">禁建令数</span></div><div class="val p">300+</div><div class="chg dn"><span class="ln" data-en="↑ 275 in '26" data-zh="↑ 275项在2026">↑ 275项在2026</span></div></div>
+      <div class="kpi p"><div class="lbl"><span class="ln" data-en="Moratoriums" data-zh="禁建令数">禁建令数</span></div><div class="val p">1,291</div><div class="chg dn"><span class="ln" data-en="↑ 47 states" data-zh="↑ 覆盖47州">↑ 覆盖47州</span></div></div>
     </div>
 
     <!-- Top 20 Events (left) + Charts (right) -->
@@ -267,11 +267,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         <div id="c-top20" class="chart"></div>
       </div>
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="P/AFFO vs Historical" data-zh="P/AFFO vs 历史均值">P/AFFO vs 历史均值</span><span class="help-icon">?<span class="help-tip"><b>P/AFFO (Price / Adjusted Funds From Operations)</b><br><span class="ln" data-en="The most important REIT valuation metric. Compares current stock price to cash-generating ability. Historical avg for US REITs is ~16x. When P/AFFO is 25-28x, you're paying 60-75% premium. This is the single best indicator of whether DC REITs are overpriced." data-zh="REIT最核心的估值指标。比较股价与现金生成能力。美国REIT历史均值约16倍。当前25-28倍意味着溢价60-75%。这是判断DC REITs是否高估的最佳单一指标。">REIT最核心的估值指标。比较股价与现金生成能力。美国REIT历史均值约16倍。当前25-28倍意味着溢价60-75%。这是判断DC REITs是否高估的最佳单一指标。</span></span></span></div><div class="card-s"><span class="ln" data-en="60-75% premium to sector" data-zh="溢价60-75%">溢价60-75%</span></div></div><div class="tag r"><span class="ln" data-en="Overvalued" data-zh="高估">高估</span></div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="P/AFFO vs Historical" data-zh="P/AFFO vs 历史均值">P/AFFO vs 历史均值</span><span class="help-icon">?<span class="help-tip"><b>P/AFFO (Price / Adjusted Funds From Operations)</b><br><span class="ln" data-en="The most important REIT valuation metric. Compares current stock price to cash-generating ability. Historical avg for US REITs is ~16x. When P/AFFO is 22-24x, you're paying 40-50% premium. This is the single best indicator of whether DC REITs are overpriced." data-zh="REIT最核心的估值指标。比较股价与现金生成能力。美国REIT历史均值约16倍。当前22-24倍意味着溢价40-50%。这是判断DC REITs是否高估的最佳单一指标。">REIT最核心的估值指标。比较股价与现金生成能力。美国REIT历史均值约16倍。当前22-24倍意味着溢价40-50%。这是判断DC REITs是否高估的最佳单一指标。</span></span></span></div><div class="card-s"><span class="ln" data-en="40-50% premium to sector" data-zh="溢价40-50%">溢价40-50%</span></div></div><div class="tag r"><span class="ln" data-en="Overvalued" data-zh="高估">高估</span></div></div>
         <div id="c-ffo" class="chart"></div>
       </div>
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Capex / Revenue Ratio" data-zh="Capex/收入比率">Capex/收入比率</span><span class="help-icon">?<span class="help-tip"><b>Capex/Revenue Ratio</b><br><span class="ln" data-en="Measures how much of every revenue dollar goes back into capital expenditure. At 31%, Big Tech is spending nearly 1/3 of revenue on AI infrastructure. The dot-com peak was 32%. When this ratio exceeds 30%, it signals potential overinvestment — companies may be building capacity faster than demand justifies." data-zh="衡量每1美元收入中有多少回投到资本开支。31%意味着大四巨头将近1/3收入投入AI基建。互联网泡沫峰值为32%。超过30%意味着可能过度投资——建设速度可能超过需求。">衡量每1美元收入中有多少回投到资本开支。31%意味着大四巨头将近1/3收入投入AI基建。互联网泡沫峰值为32%。超过30%意味着可能过度投资——建设速度可能超过需求。</span></span></span></div><div class="card-s"><span class="ln" data-en="vs dot-com peak 32%" data-zh="vs 互联网泡沫峰值32%">vs 互联网泡沫峰值32%</span></div></div><div class="tag r">&gt;30%</div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Capex / Revenue Ratio" data-zh="Capex/收入比率">Capex/收入比率</span><span class="help-icon">?<span class="help-tip"><b>Capex/Revenue Ratio</b><br><span class="ln" data-en="Measures how much of every revenue dollar goes back into capital expenditure. At 33%, Big Tech is now spending a third of revenue on AI infrastructure. The dot-com peak was 32%. When this ratio exceeds 30%, it signals potential overinvestment — companies may be building capacity faster than demand justifies." data-zh="衡量每1美元收入中有多少回投到资本开支。33%意味着大四巨头1/3收入投入AI基建，超过互联网泡沫峰值32%。超过30%意味着可能过度投资——建设速度可能超过需求。">衡量每1美元收入中有多少回投到资本开支。33%意味着大四巨头1/3收入投入AI基建，超过互联网泡沫峰值32%。超过30%意味着可能过度投资——建设速度可能超过需求。</span></span></span></div><div class="card-s"><span class="ln" data-en="vs dot-com peak 32%" data-zh="vs 互联网泡沫峰值32%">vs 互联网泡沫峰值32%</span></div></div><div class="tag r">&gt;32%</div></div>
         <div id="c-ratio" class="chart"></div>
       </div>
       <div class="card">
@@ -286,7 +286,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     <div class="section-title">💰 <span class="ln" data-en="Capital Inflow Indicators" data-zh="资金流入指标">资金流入指标</span></div>
     <div class="g23">
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Hyperscaler Capex Trajectory" data-zh="超大规模厂商 Capex 趋势">超大规模厂商 Capex 趋势</span><span class="help-icon">?<span class="help-tip"><b>Hyperscaler Capex (Grouped Bar)</b><br><span class="ln" data-en="Annual AI capital expenditure by the four largest cloud companies. Grouped bars allow precise year-over-year comparison per company. 2026E total of $7,050B represents a 77% YoY increase. This is the most direct measure of money flowing into AI compute infrastructure." data-zh="四大云巨头年度AI资本开支。分组柱状图便于逐年精确对比。2026E合计$7050亿，同比+77%。这是衡量AI算力基建资金流入最直接的指标。">四大云巨头年度AI资本开支。分组柱状图便于逐年精确对比。2026E合计$7050亿，同比+77%。这是衡量AI算力基建资金流入最直接的指标。</span></span></span></div><div class="card-s">2023–2026E · USD Billions</div></div><div class="tag g">+77%</div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Hyperscaler Capex Trajectory" data-zh="超大规模厂商 Capex 趋势">超大规模厂商 Capex 趋势</span><span class="help-icon">?<span class="help-tip"><b>Hyperscaler Capex (Grouped Bar)</b><br><span class="ln" data-en="Annual AI capital expenditure by the four largest cloud companies. Grouped bars allow precise year-over-year comparison per company. 2026E total of $7,450B represents a 90% YoY increase. This is the most direct measure of money flowing into AI compute infrastructure." data-zh="四大云巨头年度AI资本开支。分组柱状图便于逐年精确对比。2026E合计$7450亿，同比+90%。这是衡量AI算力基建资金流入最直接的指标。">四大云巨头年度AI资本开支。分组柱状图便于逐年精确对比。2026E合计$7450亿，同比+90%。这是衡量AI算力基建资金流入最直接的指标。</span></span></span></div><div class="card-s">2023–2026E · USD Billions</div></div><div class="tag g">+90%</div></div>
         <div id="c-capex" class="chart"></div>
       </div>
       <div class="card">
@@ -303,11 +303,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
       <div class="card">
         <div class="card-h"><div><div class="card-t"><span class="ln" data-en="New Capital Entry" data-zh="新资本入场">新资本入场</span></div></div></div>
         <div style="font-size:12px;color:var(--text2)">
-          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Z.ai (中国)</b> 1GW · <span class="ln" data-en="All-Chinese chips DC" data-zh="纯国产芯片DC">纯国产芯片DC</span> · Jul 20 · <span class="ln" data-en="Dedollarization milestone" data-zh="去美化里程碑">去美化里程碑</span></div>
-          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>澳洲天然气</b> $28B · <span class="ln" data-en="Off-grid AI DC" data-zh="离网AI DC">离网AI DC</span> · Jul 23</div>
-          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Anthropic/TeraWulf</b> $19B · <span class="ln" data-en="Kentucky 401MW DC" data-zh="肯塔基401MW DC">肯塔基401MW DC</span> · Jul 7 · <span class="ln" data-en="20yr lease" data-zh="20年租约">20年租约</span></div>
-          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Anthropic</b> $15B · <span class="ln" data-en="Australia 1.4GW DC" data-zh="澳洲1.4GW DC">澳洲1.4GW DC</span> · Jul 5</div>
-          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Blackstone</b> $30B · <span class="ln" data-en="Japan AI DC (3-5yr)" data-zh="日本AI DC(3-5年)">日本AI DC(3-5年)</span> · Jun 30</div>
+          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Anthropic</b> IPO · <span class="ln" data-en="Filed at $518B+ valuation" data-zh="申报估值 $5180亿+">申报估值 $5180亿+</span> · Oct 12 · <span class="ln" data-en="Largest tech IPO ever" data-zh="史上最大科技IPO">史上最大科技IPO</span></div>
+          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Crusoe</b> $30.9B · <span class="ln" data-en="Series F — neocloud war chest" data-zh="F轮 — neocloud军火库">F轮 — neocloud军火库</span> · Sep</div>
+          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Alphabet</b> $90B · <span class="ln" data-en="Equity raise (Berkshire $10B)" data-zh="股权增发 (伯克希尔$100亿)">股权增发 (伯克希尔$100亿)</span> · Oct 3</div>
+          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>字节跳动</b> $2.96B · <span class="ln" data-en="Syndicated loan for capex" data-zh="银团贷款投入capex">银团贷款投入capex</span> · Aug</div>
+          <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>SK Hynix</b> $26.5B · <span class="ln" data-en="Nasdaq IPO (SKHY) +17% debut" data-zh="纳斯达克IPO (SKHY) 首日+17%">纳斯达克IPO (SKHY) 首日+17%</span> · Jul 10</div>
           <div style="padding:8px 0;border-bottom:1px solid var(--border)"><b>Amazon</b> $25B · <span class="ln" data-en="Bond (8-part USD)" data-zh="美元债(八档)">美元债(八档)</span> · Jul 8</div>
           <div style="padding:8px 0"><b>SoftBank → France</b> $85B · 5GW AI DC</div>
         </div>
@@ -335,14 +335,14 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
   <div class="section" id="sec-gpu">
     <div class="section-title">🔲 <span class="ln" data-en="AI Chip Supply Chain" data-zh="AI 芯片供给链">AI 芯片供给链</span></div>
     <div class="kpi-row">
-      <div class="kpi b"><div class="lbl"><span class="ln" data-en="NVIDIA DC Revenue Q1'26" data-zh="NVIDIA DC 营收 Q1'26">NVIDIA DC 营收 Q1'26</span></div><div class="val b">$44.2B</div><div class="chg up">+25% QoQ</div></div>
+      <div class="kpi b"><div class="lbl"><span class="ln" data-en="NVIDIA DC Revenue Q2'27" data-zh="NVIDIA DC 营收 Q2'27">NVIDIA DC 营收 Q2'27</span></div><div class="val b">$89.0B</div><div class="chg up">+31% QoQ</div></div>
       <div class="kpi g"><div class="lbl"><span class="ln" data-en="GPU Lead Time" data-zh="GPU 交期">GPU 交期</span></div><div class="val g">~8w</div><div class="chg dn">↓ from 40w</div></div>
       <div class="kpi o"><div class="lbl"><span class="ln" data-en="NVIDIA HBM Share" data-zh="NVIDIA HBM 份额">NVIDIA HBM 份额</span></div><div class="val o">58%</div><div class="chg fl">of global</div></div>
       <div class="kpi p"><div class="lbl"><span class="ln" data-en="ASIC Share" data-zh="ASIC 占比">ASIC 占比</span></div><div class="val p">18%</div><div class="chg up">↑ +6pp YoY</div></div>
     </div>
     <div class="g2">
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="NVIDIA Data Center Revenue" data-zh="NVIDIA 数据中心营收">NVIDIA 数据中心营收</span><span class="help-icon">?<span class="help-tip"><b>NVIDIA DC Revenue (Quarterly)</b><br><span class="ln" data-en="Quarterly data center revenue in billions USD. The exponential growth from $4.3B (Q1'24) to $44.2B (Q1'26) represents a 10x increase in 2 years. Key risk: any growth deceleration triggers immediate valuation correction given the stock's premium multiple." data-zh="NVIDIA数据中心季度营收(十亿美元)。从Q1'24的$43亿到Q1'26的$442亿，两年间增长10倍。核心风险：任何增速放缓将立即触发估值修正，因为该股享有溢价倍数。">NVIDIA数据中心季度营收(十亿美元)。从Q1'24的$43亿到Q1'26的$442亿，两年间增长10倍。核心风险：任何增速放缓将立即触发估值修正，因为该股享有溢价倍数。</span></span></span></div><div class="card-s">USD Billions · Fiscal Quarters</div></div><div class="tag g">+25% QoQ</div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="NVIDIA Data Center Revenue" data-zh="NVIDIA 数据中心营收">NVIDIA 数据中心营收</span><span class="help-icon">?<span class="help-tip"><b>NVIDIA DC Revenue (Quarterly)</b><br><span class="ln" data-en="Quarterly data center revenue in billions USD. The exponential growth from $4.3B (Q1'24) to $89.0B (Q2'27) represents a 20x increase in 3 years. Key risk: any growth deceleration triggers immediate valuation correction given the stock's premium multiple." data-zh="NVIDIA数据中心季度营收(十亿美元)。从Q1'24的$43亿到Q2'27的$890亿，三年间增长20倍。核心风险：任何增速放缓将立即触发估值修正，因为该股享有溢价倍数。">NVIDIA数据中心季度营收(十亿美元)。从Q1'24的$43亿到Q2'27的$890亿，三年间增长20倍。核心风险：任何增速放缓将立即触发估值修正，因为该股享有溢价倍数。</span></span></span></div><div class="card-s">USD Billions · Fiscal Quarters</div></div><div class="tag g">+31% QoQ</div></div>
         <div id="c-nvda" class="chart"></div>
       </div>
       <div class="card">
@@ -401,12 +401,12 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         </div>
       </div>
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="US Moratorium Wave" data-zh="美国禁建潮">美国禁建潮</span></div></div><div class="tag r">300+</div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="US Moratorium Wave" data-zh="美国禁建潮">美国禁建潮</span></div></div><div class="tag r">1,291</div></div>
         <div style="font-size:12px;color:var(--text2)">
-          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>300+</b> <span class="ln" data-en="total restrictions since 2023" data-zh="自2023年起禁建令总数">自2023年起禁建令总数</span></div>
-          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>275+</b> <span class="ln" data-en="issued in 2026 alone" data-zh="2026年内出台">2026年内出台</span></div>
-          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>27</b> <span class="ln" data-en="states advancing bills" data-zh="州推进法案">州推进法案</span></div>
-          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>69</b> <span class="ln" data-en="counties with formal moratoriums" data-zh="正式暂停令郡县">正式暂停令郡县</span></div>
+          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>1,291</b> <span class="ln" data-en="local actions, 47 states (mjbommar)" data-zh="地方限制行动, 覆盖47州 (mjbommar)">地方限制行动, 覆盖47州 (mjbommar)</span></div>
+          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>1,063</b> <span class="ln" data-en="currently in effect" data-zh="当前仍然生效">当前仍然生效</span></div>
+          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>871</b> <span class="ln" data-en="tracked restrictions, 49 states (AI GridWatch)" data-zh="追踪到的限制, 覆盖49州 (AI GridWatch)">追踪到的限制, 覆盖49州 (AI GridWatch)</span></div>
+          <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>417-3</b> <span class="ln" data-en="House passes federal Ratepayer Protection Act" data-zh="众议院通过联邦Ratepayer Protection Act">众议院通过联邦Ratepayer Protection Act</span></div>
           <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>70%</b> <span class="ln" data-en="US adults oppose local DC" data-zh="美国成年人反对">美国成年人反对</span></div>
           <div style="padding:6px 0"><b>🔴</b> <span class="ln" data-en="Monterey Park: 86% voter ban (first in US)" data-zh="蒙特雷帕克市: 86%投票禁止 (美国首个选民禁令)">蒙特雷帕克市: 86%投票禁止 (美国首个选民禁令)</span></div>
         </div>
@@ -414,11 +414,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     </div>
     <div class="g2">
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Moratorium Growth" data-zh="禁建令增长曲线">禁建令增长曲线</span><span class="help-icon">?<span class="help-tip"><b>US Data Center Moratorium Wave</b><br><span class="ln" data-en="Cumulative count of local/state restrictions on data center construction since 2023. The exponential curve from 30 (2023) to 300+ (2026) signals systemic political resistance, not isolated NIMBY cases. This is the primary supply-side risk for US data center expansion." data-zh="2023年以来美国数据中心建设限制的累计数量。从30（2023）到300+（2026）的指数增长曲线表明系统性政治阻力，而非个别NIMBY案例。这是美国数据中心扩张的首要供给端风险。">2023年以来美国数据中心建设限制的累计数量。从30（2023）到300+（2026）的指数增长曲线表明系统性政治阻力，而非个别NIMBY案例。这是美国数据中心扩张的首要供给端风险。</span></span></span></div></div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Moratorium Growth" data-zh="禁建令增长曲线">禁建令增长曲线</span><span class="help-icon">?<span class="help-tip"><b>US Data Center Moratorium Wave</b><br><span class="ln" data-en="Cumulative count of local/state restrictions on data center construction since 2023. The exponential curve from 30 (2023) to 1,291 (Oct 2026) signals systemic political resistance, not isolated NIMBY cases. This is the primary supply-side risk for US data center expansion." data-zh="2023年以来美国数据中心建设限制的累计数量。从30（2023）到1291（2026年10月）的指数增长曲线表明系统性政治阻力，而非个别NIMBY案例。这是美国数据中心扩张的首要供给端风险。">2023年以来美国数据中心建设限制的累计数量。从30（2023）到1291（2026年10月）的指数增长曲线表明系统性政治阻力，而非个别NIMBY案例。这是美国数据中心扩张的首要供给端风险。</span></span></span></div></div></div>
         <div id="c-morat" class="chart"></div>
       </div>
       <div class="card">
-        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Risk Radar" data-zh="风险雷达">风险雷达</span><span class="help-icon">?<span class="help-tip"><b>8-Dimension Risk Radar</b><br><span class="ln" data-en="Plots 8 risk factors on a 0-100% scale. Red dashed circle = 60% danger threshold. Capex/CF (90%) and Moratorium (85%) are the most critical risks currently. Hover points for details." data-zh="8个风险因子的0-100%量化评分。红色虚线圆=60%危险阈值。Capex/现金流(90%)和禁建令(85%)是最关键风险。">8个风险因子的0-100%量化评分。红色虚线圆=60%危险阈值。Capex/现金流(90%)和禁建令(85%)是最关键风险。</span></span></span></div></div><div class="card-s"><span class="ln" data-en="Red line = 60% danger" data-zh="红线 = 60%危险阈值">红线 = 60%危险阈值</span></div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="Risk Radar" data-zh="风险雷达">风险雷达</span><span class="help-icon">?<span class="help-tip"><b>8-Dimension Risk Radar</b><br><span class="ln" data-en="Plots 8 risk factors on a 0-100% scale. Red dashed circle = 60% danger threshold. Capex/CF (95%), Moratorium (95%) and Funding Risk (90%) are the most critical risks currently. Hover points for details." data-zh="8个风险因子的0-100%量化评分。红色虚线圆=60%危险阈值。Capex/现金流(95%)、禁建令(95%)和融资风险(90%)是最关键风险。">8个风险因子的0-100%量化评分。红色虚线圆=60%危险阈值。Capex/现金流(95%)、禁建令(95%)和融资风险(90%)是最关键风险。</span></span></span></div></div><div class="card-s"><span class="ln" data-en="Red line = 60% danger" data-zh="红线 = 60%危险阈值">红线 = 60%危险阈值</span></div></div>
         <div id="c-radar" class="chart" style="display:flex;justify-content:center"></div>
       </div>
     </div>
@@ -478,7 +478,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         <div>
           <div style="font-size:16px;font-weight:700;margin-bottom:6px"><span class="ln" data-en="Conclusion: Data Center REITs Are Overvalued" data-zh="结论：数据中心 REITs 当前高估">结论：数据中心 REITs 当前高估</span></div>
           <div style="font-size:13px;color:var(--text2);line-height:1.7">
-            <span class="ln" data-en="The sector trades at 22-28x P/AFFO vs 16x historical average — a 40-75% premium. This premium assumes continued AI demand growth, but ignores: (1) 30-50% of announced projects won't materialize, (2) capex/revenue ratio approaching dot-com peak, (3) utilization already declining. Unless Q2 earnings show accelerating bookings, the risk/reward is asymmetric to the downside." data-zh="行业 P/AFFO 在 22-28 倍，较 16 倍历史均值溢价 40-75%。这一溢价假设 AI 需求持续增长，但忽略了三个关键风险：(1) 30-50% 的已宣布项目无法落地，(2) Capex/收入比率逼近互联网泡沫峰值，(3) 利用率已在下降。除非 Q2 财报显示预订加速，否则风险/回报不对称偏向下行。">行业 P/AFFO 在 22-28 倍，较 16 倍历史均值溢价 40-75%。这一溢价假设 AI 需求持续增长，但忽略了三个关键风险：(1) 30-50% 的已宣布项目无法落地，(2) Capex/收入比率逼近互联网泡沫峰值，(3) 利用率已在下降。除非 Q2 财报显示预订加速，否则风险/回报不对称偏向下行。</span>
+            <span class="ln" data-en="The sector trades at 22-24x P/AFFO vs 16x historical average — a 40-50% premium. This premium assumes continued AI demand growth, but ignores: (1) 30-50% of announced projects won't materialize, (2) capex/revenue ratio now exceeds dot-com peak, (3) hyperscaler FCF already turning negative (Alphabet first-ever negative FCF, $90B raise), (4) moratoriums revised to 1,291/47 states. Unless Q3 earnings show accelerating bookings with positive FCF, the risk/reward is asymmetric to the downside." data-zh="行业 P/AFFO 在 22-24 倍，较 16 倍历史均值溢价 40-50%。这一溢价假设 AI 需求持续增长，但忽略了四个关键风险：(1) 30-50% 的已宣布项目无法落地，(2) Capex/收入比率已超过互联网泡沫峰值，(3) 超大规模厂商 FCF 已转负（Alphabet 史上首次 FCF 为负、拟增发 $900亿），(4) 禁建令重估至 1291 项/47州。除非 Q3 财报显示预订加速且 FCF 回正，否则风险/回报不对称偏向下行。">行业 P/AFFO 在 22-24 倍，较 16 倍历史均值溢价 40-50%。这一溢价假设 AI 需求持续增长，但忽略了四个关键风险：(1) 30-50% 的已宣布项目无法落地，(2) Capex/收入比率已超过互联网泡沫峰值，(3) 超大规模厂商 FCF 已转负（Alphabet 史上首次 FCF 为负、拟增发 $900亿），(4) 禁建令重估至 1291 项/47州。除非 Q3 财报显示预订加速且 FCF 回正，否则风险/回报不对称偏向下行。</span>
           </div>
         </div>
       </div>
@@ -488,11 +488,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     <div class="g3">
       <div class="card" style="text-align:center">
         <div style="font-size:12px;color:var(--text3);margin-bottom:4px">EQIX</div>
-        <div style="font-size:32px;font-weight:800;color:var(--red)">28.0x</div>
+        <div style="font-size:32px;font-weight:800;color:var(--red)">24.0x</div>
         <div style="font-size:12px;color:var(--text2);margin:4px 0">P/AFFO</div>
-        <div style="display:inline-block;padding:4px 12px;background:var(--red-l);border-radius:8px;font-size:12px;font-weight:600;color:var(--red)">+75% vs 16x avg</div>
+        <div style="display:inline-block;padding:4px 12px;background:var(--red-l);border-radius:8px;font-size:12px;font-weight:600;color:var(--red)">+50% vs 16x avg</div>
         <div style="margin-top:12px;font-size:12px;color:var(--text2)">
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span class="ln" data-en="Price" data-zh="价格">价格</span>: $1,002</div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span class="ln" data-en="Price" data-zh="价格">价格</span>: $1,047</div>
           <div style="padding:4px 0;border-bottom:1px solid var(--border)">EV/EBITDA: 26.0x</div>
           <div style="padding:4px 0"><span class="ln" data-en="Target" data-zh="目标价">目标价</span>: $1,222 (Citi)</div>
         </div>
@@ -500,11 +500,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
       </div>
       <div class="card" style="text-align:center">
         <div style="font-size:12px;color:var(--text3);margin-bottom:4px">DLR</div>
-        <div style="font-size:32px;font-weight:800;color:var(--red)">22.5x</div>
+        <div style="font-size:32px;font-weight:800;color:var(--red)">22.0x</div>
         <div style="font-size:12px;color:var(--text2);margin:4px 0">P/AFFO</div>
-        <div style="display:inline-block;padding:4px 12px;background:var(--red-l);border-radius:8px;font-size:12px;font-weight:600;color:var(--red)">+41% vs 16x avg</div>
+        <div style="display:inline-block;padding:4px 12px;background:var(--red-l);border-radius:8px;font-size:12px;font-weight:600;color:var(--red)">+38% vs 16x avg</div>
         <div style="margin-top:12px;font-size:12px;color:var(--text2)">
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span class="ln" data-en="Price" data-zh="价格">价格</span>: $178</div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span class="ln" data-en="Price" data-zh="价格">价格</span>: $184.65</div>
           <div style="padding:4px 0;border-bottom:1px solid var(--border)">EV/EBITDA: 27.0x</div>
           <div style="padding:4px 0"><span class="ln" data-en="Target" data-zh="目标价">目标价</span>: $232 (Bernstein)</div>
         </div>
@@ -516,7 +516,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         <div style="font-size:12px;color:var(--text2);margin:4px 0">P/AFFO</div>
         <div style="display:inline-block;padding:4px 12px;background:#f3f4f6;border-radius:8px;font-size:12px;font-weight:600;color:var(--text3)"><span class="ln" data-en="Neg FCF" data-zh="负现金流">负现金流</span></div>
         <div style="margin-top:12px;font-size:12px;color:var(--text2)">
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span class="ln" data-en="Price" data-zh="价格">价格</span>: $142</div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span class="ln" data-en="Price" data-zh="价格">价格</span>: $85</div>
           <div style="padding:4px 0;border-bottom:1px solid var(--border)">EV/EBITDA: <span style="color:var(--red)">45.0x</span></div>
           <div style="padding:4px 0"><span class="ln" data-en="FCF" data-zh="自由现金流">自由现金流</span>: -$30~40B</div>
         </div>
@@ -530,9 +530,9 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
       <div style="overflow-x:auto">
       <table class="tbl">
         <tr><th>Ticker</th><th><span class="ln" data-en="Price" data-zh="价格">价格</span></th><th>P/AFFO</th><th><span class="ln" data-en="Hist Avg" data-zh="历史均值">历史均值</span></th><th><span class="ln" data-en="Premium" data-zh="溢价">溢价</span></th><th>EV/EBITDA</th><th><span class="ln" data-en="Rating" data-zh="评级">评级</span></th><th><span class="ln" data-en="Analyst" data-zh="分析师">分析师</span></th></tr>
-        <tr><td><b>EQIX</b></td><td class="n">$1,002</td><td class="n neg">28.0x</td><td class="n" style="color:var(--text3)">16.0x</td><td class="n neg">+75%</td><td class="n">26.0x</td><td><span class="tag b">Hold</span></td><td style="font-size:11px;color:var(--text2)">Citi / Bernstein</td></tr>
-        <tr><td><b>DLR</b></td><td class="n">$178</td><td class="n neg">22.5x</td><td class="n" style="color:var(--text3)">16.0x</td><td class="n neg">+41%</td><td class="n">27.0x</td><td><span class="tag o">Under</span></td><td style="font-size:11px;color:var(--text2)">Bernstein</td></tr>
-        <tr><td><b>CRWV</b></td><td class="n">$142</td><td class="n" style="color:var(--text3)">N/M</td><td class="n" style="color:var(--text3)">—</td><td class="n" style="color:var(--text3)">—</td><td class="n neg">45.0x</td><td><span class="tag r">Avoid</span></td><td style="font-size:11px;color:var(--text2)">—</td></tr>
+        <tr><td><b>EQIX</b></td><td class="n">$1,047</td><td class="n neg">24.0x</td><td class="n" style="color:var(--text3)">16.0x</td><td class="n neg">+50%</td><td class="n">26.0x</td><td><span class="tag b">Hold</span></td><td style="font-size:11px;color:var(--text2)">Citi / Bernstein</td></tr>
+        <tr><td><b>DLR</b></td><td class="n">$184.65</td><td class="n neg">22.0x</td><td class="n" style="color:var(--text3)">16.0x</td><td class="n neg">+38%</td><td class="n">27.0x</td><td><span class="tag o">Under</span></td><td style="font-size:11px;color:var(--text2)">Bernstein</td></tr>
+        <tr><td><b>CRWV</b></td><td class="n">$85</td><td class="n" style="color:var(--text3)">N/M</td><td class="n" style="color:var(--text3)">—</td><td class="n" style="color:var(--text3)">—</td><td class="n neg">45.0x</td><td><span class="tag r">Avoid</span></td><td style="font-size:11px;color:var(--text2)">—</td></tr>
       </table>
       </div>
       <div style="margin-top:8px;font-size:10px;color:var(--text3)">*CRWV: neg FCF · P/AFFO = Price / Adjusted Funds From Operations · Hist Avg = US REIT sector long-term average</div>
@@ -545,19 +545,19 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         <div style="padding:12px;background:var(--green-l);border-radius:10px">
           <div style="font-weight:700;color:#047857;margin-bottom:6px"><span class="ln" data-en="✓ What Supports the Premium" data-zh="✓ 支撑溢价的因素">✓ 支撑溢价的因素</span></div>
           <div style="color:var(--text2);line-height:1.8">
-            <div>• <span class="ln" data-en="AI capex still growing +77% YoY" data-zh="AI capex 仍增长 +77% 同比">AI capex 仍增长 +77% 同比</span></div>
+            <div>• <span class="ln" data-en="AI capex still growing +90% YoY" data-zh="AI capex 仍增长 +90% 同比">AI capex 仍增长 +90% 同比</span></div>
             <div>• <span class="ln" data-en="Empty rate ~1% (extreme shortage)" data-zh="空置率 ~1%（极度短缺）">空置率 ~1%（极度短缺）</span></div>
             <div>• <span class="ln" data-en="Revenue growth 15-20% for DLR/EQIX" data-zh="DLR/EQIX 营收增长 15-20%">DLR/EQIX 营收增长 15-20%</span></div>
-            <div>• <span class="ln" data-en="AI demand expected through 2027+" data-zh="AI 需求预计持续至 2027+">AI 需求预计持续至 2027+</span></div>
+            <div>• <span class="ln" data-en="Backlog ~$1.7T unstarted lease obligations" data-zh="未起租订单义务 ~$1.7万亿">未起租订单义务 ~$1.7万亿</span></div>
           </div>
         </div>
         <div style="padding:12px;background:var(--red-l);border-radius:10px">
           <div style="font-weight:700;color:#dc2626;margin-bottom:6px"><span class="ln" data-en="✗ What Could Cause Derating" data-zh="✗ 可能导致估值压缩的因素">✗ 可能导致估值压缩的因素</span></div>
           <div style="color:var(--text2);line-height:1.8">
-            <div>• <span class="ln" data-en="Capex/revenue 31% (dot-com 32%)" data-zh="Capex/收入 31%（泡沫峰值 32%）">Capex/收入 31%（泡沫峰值 32%）</span></div>
-            <div>• <span class="ln" data-en="Utilization 68% (↓11ppt)" data-zh="利用率 68%（↓11个百分点）">利用率 68%（↓11个百分点）</span></div>
-            <div>• <span class="ln" data-en="300+ moratoriums blocking supply" data-zh="300+ 禁建令阻碍供给">300+ 禁建令阻碍供给</span></div>
-            <div>• <span class="ln" data-en="Q2 earnings miss = instant selloff" data-zh="Q2 财报不及预期 = 立即抛售">Q2 财报不及预期 = 立即抛售</span></div>
+            <div>• <span class="ln" data-en="Capex/revenue 33% (dot-com 32%)" data-zh="Capex/收入 33%（泡沫峰值 32%）">Capex/收入 33%（泡沫峰值 32%）</span></div>
+            <div>• <span class="ln" data-en="Hyperscaler FCF negative (GOOGL/AMZN)" data-zh="超大规模厂商 FCF 转负（GOOGL/AMZN）">超大规模厂商 FCF 转负（GOOGL/AMZN）</span></div>
+            <div>• <span class="ln" data-en="1,291 moratoriums across 47 states" data-zh="1,291 项禁建令覆盖 47 州">1,291 项禁建令覆盖 47 州</span></div>
+            <div>• <span class="ln" data-en="Q3 earnings miss = instant selloff" data-zh="Q3 财报不及预期 = 立即抛售">Q3 财报不及预期 = 立即抛售</span></div>
           </div>
         </div>
       </div>
@@ -570,7 +570,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         <tr><th><span class="ln" data-en="Metric" data-zh="指标">指标</span></th><th><span class="ln" data-en="AI Now (2026)" data-zh="当前AI (2026)">当前AI (2026)</span></th><th><span class="ln" data-en="Dot-Com (2000)" data-zh="互联网泡沫 (2000)">互联网泡沫 (2000)</span></th><th><span class="ln" data-en="Crypto (2017)" data-zh="加密货币 (2017)">加密货币 (2017)</span></th></tr>
         <tr>
           <td><span class="ln" data-en="Capex/Revenue" data-zh="Capex/收入">Capex/收入</span></td>
-          <td class="n neg">31%</td>
+          <td class="n neg">33%</td>
           <td class="n neg">32%</td>
           <td class="n" style="color:var(--text3)">N/A</td>
         </tr>
@@ -588,7 +588,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
         </tr>
         <tr>
           <td><span class="ln" data-en="FCF Status" data-zh="自由现金流">自由现金流</span></td>
-          <td class="n" style="color:var(--orange)">FCF→0 (2026E)</td>
+          <td class="n neg">Negative (GOOGL/AMZN)</td>
           <td class="n neg">Negative</td>
           <td class="n" style="color:var(--text3)">N/A</td>
         </tr>
@@ -638,10 +638,11 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
           <div style="padding:10px;background:var(--blue-l);border-radius:10px">
             <div style="font-weight:700;color:var(--blue);margin-bottom:6px"><span class="ln" data-en="Hyperscaler Capex (2026E)" data-zh="中国云厂 Capex (2026E)">中国云厂 Capex (2026E)</span></div>
             <div style="font-size:11px">
-              <div>▪ 阿里 ¥210B (+62% YoY)</div>
-              <div>▪ 腾讯 ¥150B (+45% YoY)</div>
-              <div>▪ 字节 ¥200B (+89% YoY)</div>
-              <div>▪ <span class="ln" data-en="Total: ¥710B (~$98B)" data-zh="合计: ¥7100亿">合计: ¥7100亿</span></div>
+              <div>▪ 阿里 Q2 ¥67.7B (+75% YoY)</div>
+              <div>▪ 腾讯 Q2 ¥52.8B (+176% YoY)</div>
+              <div>▪ 百度 Q2 ¥11.4B (+200% YoY)</div>
+              <div>▪ 字节 2026E ¥200B+ (<span class="ln" data-en="$2.96B syndicated loan" data-zh="$29.6亿银团贷款">$29.6亿银团贷款</span>)</div>
+              <div>▪ <span class="ln" data-en="Total 2026E: ¥700B+ (~$97B)" data-zh="合计2026E: ¥7000亿+ (~$970亿)">合计2026E: ¥7000亿+ (~$970亿)</span></div>
             </div>
           </div>
           <div style="padding:10px;background:var(--orange-l);border-radius:10px">
@@ -677,9 +678,9 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
   <div class="section" id="sec-storage">
     <div class="section-title">💾 <span class="ln" data-en="Storage Price Monitor (Korea Export)" data-zh="存储价格监控 (韩国出口)">存储价格监控 (韩国出口)</span></div>
     <div class="kpi-row" style="grid-template-columns:repeat(4,1fr)">
-      <div class="kpi r"><div class="lbl">DRAM <span class="ln" data-en="YoY" data-zh="同比">同比</span></div><div class="val r">+497%</div><div class="chg up"><span class="ln" data-en="↑ from +380%" data-zh="↑ 自+380%">↑ 自+380%</span></div></div>
-      <div class="kpi o"><div class="lbl">NAND <span class="ln" data-en="YoY" data-zh="同比">同比</span></div><div class="val o">+352%</div><div class="chg up"><span class="ln" data-en="↑ from +260%" data-zh="↑ 自+260%">↑ 自+260%</span></div></div>
-      <div class="kpi p"><div class="lbl">HBM <span class="ln" data-en="YoY" data-zh="同比">同比</span></div><div class="val p">+166%</div><div class="chg up"><span class="ln" data-en="↑ Sold out" data-zh="↑ 已售罄">↑ 已售罄</span></div></div>
+      <div class="kpi r"><div class="lbl">DRAM <span class="ln" data-en="4Q26 QoQ" data-zh="4Q26环比">4Q26环比</span></div><div class="val r">+10~15%</div><div class="chg up"><span class="ln" data-en="↑ 16th straight rise" data-zh="↑ 连涨16季">↑ 连涨16季</span></div></div>
+      <div class="kpi o"><div class="lbl">NAND <span class="ln" data-en="4Q26 QoQ" data-zh="4Q26环比">4Q26环比</span></div><div class="val o">+15~20%</div><div class="chg up"><span class="ln" data-en="↑ accelerating" data-zh="↑ 涨幅扩大">↑ 涨幅扩大</span></div></div>
+      <div class="kpi p"><div class="lbl">DRAM <span class="ln" data-en="Lead Time" data-zh="交期">交期</span></div><div class="val p">20w</div><div class="chg up"><span class="ln" data-en="↑ vs 8w balance" data-zh="↑ 平衡线为8周">↑ 平衡线为8周</span></div></div>
       <div class="kpi b"><div class="lbl"><span class="ln" data-en="HBM4 Price" data-zh="HBM4单价">HBM4单价</span></div><div class="val b">$700</div><div class="chg up"><span class="ln" data-en="↑ +30% vs HBM3E" data-zh="↑ 较HBM3E +30%">↑ 较HBM3E +30%</span></div></div>
     </div>
 
@@ -727,21 +728,21 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     </div>
 
     <div class="card" style="margin-top:14px;border-left:3px solid var(--orange)">
-      <div class="card-h"><div><div class="card-t"><span class="ln" data-en="📊 Samsung Q2 + Market Paradox" data-zh="📊 三星Q2 + 市场悖论">📊 三星Q2 + 市场悖论</span></div><div class="card-s"><span class="ln" data-en="Record earnings but stocks fell" data-zh="史上最强财报但股价反跌">史上最强财报但股价反跌</span></div></div></div>
+        <div class="card-h"><div><div class="card-t"><span class="ln" data-en="📊 Samsung Q3: OP ₩100T+" data-zh="📊 三星Q3: 营业利润100万亿+">📊 三星Q3: 营业利润100万亿+</span></div><div class="card-s"><span class="ln" data-en="HBM4 revenue triples QoQ" data-zh="HBM4营收环比翻三倍">HBM4营收环比翻三倍</span></div></div></div>
       <div class="g2" style="margin-bottom:0">
         <div>
           <div style="font-size:12px;color:var(--text2);line-height:1.7">
-            <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b><span class="ln" data-en="Revenue" data-zh="营收">营收</span>:</b> ₩171T (~$111.8B) <span style="color:var(--green)">+133% YoY</span></div>
-            <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b><span class="ln" data-en="Operating Profit" data-zh="营业利润">营业利润</span>:</b> ₩89.4T (~$58.4B) <span style="color:var(--green)">+1810% YoY</span></div>
-            <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b><span class="ln" data-en="Context" data-zh="背景">背景</span>:</b> <span class="ln" data-en="Single-quarter > full year 2025 (₩43.6T)" data-zh="单季利润远超2025全年(43.6万亿)">单季利润远超2025全年(43.6万亿)</span></div>
-            <div style="padding:6px 0"><b><span class="ln" data-en="Full report" data-zh="完整财报">完整财报</span>:</b> 2026-07-30</div>
+            <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b><span class="ln" data-en="Operating Profit" data-zh="营业利润">营业利润</span>:</b> ₩100T+ <span style="color:var(--green)"><span class="ln" data-en="(first time)" data-zh="(史上首次突破)"> (史上首次突破)</span></span></div>
+            <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b>HBM4:</b> <span class="ln" data-en="revenue 3x QoQ" data-zh="营收环比翻三倍">营收环比翻三倍</span></div>
+            <div style="padding:6px 0;border-bottom:1px solid var(--border)"><b><span class="ln" data-en="Context" data-zh="背景">背景</span>:</b> <span class="ln" data-en="Q3 quarterly guidance raised (pre-announcement)" data-zh="Q3业绩预告上修">Q3业绩预告上修</span></div>
+            <div style="padding:6px 0"><b><span class="ln" data-en="Full report" data-zh="完整财报">完整财报</span>:</b> 2026-10 <span class="ln" data-en="(mid-Oct)" data-zh="(10月中)">(10月中)</span></div>
           </div>
         </div>
         <div>
           <div style="font-size:12px;color:var(--text2);line-height:1.7">
-            <div style="margin-bottom:6px"><span style="color:var(--red)">●</span> <b>Sell the News</b> — <span class="ln" data-en="Samsung +165% YTD, SK Hynix Nasdaq debut +17% (Jul 10, SKHY). Revenue ₩171T missed estimates." data-zh="三星今年+165%, SK海力士7/10纳斯达克首秀+17%(SKHY)。营收171万亿低于预期。">三星今年+165%, SK海力士7/10纳斯达克首秀+17%(SKHY)。营收171万亿低于预期。</span></div>
-            <div style="margin-bottom:6px"><span style="color:var(--red)">●</span> <b><span class="ln" data-en="Meta Compute fear lingers" data-zh="Meta Compute恐慌未散">Meta Compute恐慌未散</span></b> — <span class="ln" data-en="Jul 1-2 selloff: Samsung -6.5%, SK Hynix -7.7%" data-zh="7/1-2暴跌: 三星-6.5%, SK海力士-7.7%">7/1-2暴跌: 三星-6.5%, SK海力士-7.7%</span></div>
-            <div style="padding:6px 8px;background:var(--blue-l);border-radius:6px;font-size:11px;color:var(--blue)"><b><span class="ln" data-en="Core:" data-zh="核心:">核心:</span></b> <span class="ln" data-en="Price surge priced in, capex-peak fear is not." data-zh="涨价预期已price in，capex见顶恐惧没有。">涨价预期已price in，capex见顶恐惧没有。</span></div>
+            <div style="margin-bottom:6px"><span style="color:var(--green)">●</span> <b><span class="ln" data-en="Supercycle confirmed" data-zh="超级周期确认">超级周期确认</span></b> — <span class="ln" data-en="Micron FQ4 GM 87%, FQ1 guide $61.5B; DRAM +10-15% again in Q4" data-zh="美光FQ4毛利率87%, FQ1指引$615亿; DRAM 4Q再涨10-15%">美光FQ4毛利率87%, FQ1指引$615亿; DRAM 4Q再涨10-15%</span></div>
+            <div style="margin-bottom:6px"><span style="color:var(--red)">●</span> <b><span class="ln" data-en="Lead time shock" data-zh="交期冲击">交期冲击</span></b> — <span class="ln" data-en="DRAM 20wk vs 8wk balance; NVIDIA warns 2027 AI server +15%+" data-zh="DRAM交期20周 vs 平衡线8周; NVIDIA警告2027 AI服务器+15%+">DRAM交期20周 vs 平衡线8周; NVIDIA警告2027 AI服务器+15%+</span></div>
+            <div style="padding:6px 8px;background:var(--blue-l);border-radius:6px;font-size:11px;color:var(--blue)"><b><span class="ln" data-en="Core:" data-zh="核心:">核心:</span></b> <span class="ln" data-en="Earnings upcycle confirmed — but capex-peak / FCF fear is not priced in." data-zh="盈利上行周期确认 — 但capex见顶/FCF恐惧尚未price in。">盈利上行周期确认 — 但capex见顶/FCF恐惧尚未price in。</span></div>
           </div>
         </div>
       </div>
@@ -827,7 +828,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
               <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="1. Capex Guidance Cut" data-zh="1. Capex 指引下修">1. Capex 指引下修</span></div>
               <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="Any hyperscaler cuts AI capex guidance → immediate sector selloff" data-zh="任何超大规模厂商下调AI capex指引 → 板块即时抛售">任何超大规模厂商下调AI capex指引 → 板块即时抛售</span></div>
-              <div style="margin-top:4px"><span class="ln" data-en="Current: All maintained or raised" data-zh="当前: 全部维持或上调">当前: 全部维持或上调</span> <span style="color:var(--green)">✓</span></div>
+              <div style="margin-top:4px"><span class="ln" data-en="Current: All raised — 9-CSP → $887B (+90%)" data-zh="当前: 全部上调 — 九大CSP → $8870亿 (+90%)">当前: 全部上调 — 九大CSP → $8870亿 (+90%)</span> <span style="color:var(--green)">✓</span></div>
             </div>
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
               <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="2. SPV Default / Restructure" data-zh="2. SPV 违约/重组">2. SPV 违约/重组</span></div>
@@ -843,13 +844,13 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
           <div>
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
               <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="4. Federal DC Moratorium" data-zh="4. 联邦级数据中心禁建令">4. 联邦级数据中心禁建令</span></div>
-              <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="Sanders+AOC bill passes Senate → halts ALL new US construction" data-zh="Sanders+AOC法案通过参议院 → 暂停全美新建">Sanders+AOC法案通过参议院 → 暂停全美新建</span></div>
-              <div style="margin-top:4px"><span class="ln" data-en="Current: Senate unlikely to pass" data-zh="当前: 参议院通过概率低">当前: 参议院通过概率低</span> <span style="color:var(--green)">✓</span></div>
+              <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="Ratepayer Protection Act → Senate; Sanders+AOC full ban bill" data-zh="Ratepayer Protection Act → 参议院; Sanders+AOC全面禁令法案">Ratepayer Protection Act → 参议院; Sanders+AOC全面禁令法案</span></div>
+              <div style="margin-top:4px"><span class="ln" data-en="Current: House passed 417-3 — first federal action" data-zh="当前: 众议院417-3通过 — 首个联邦行动">当前: 众议院417-3通过 — 首个联邦行动</span> <span style="color:var(--orange)">⚠</span></div>
             </div>
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
               <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="5. Memory Price Collapse" data-zh="5. 存储价格崩塌">5. 存储价格崩塌</span></div>
               <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="DRAM contract prices drop >20% QoQ → supercycle end signal" data-zh="DRAM合约价环比跌>20% → 超级周期结束信号">DRAM合约价环比跌>20% → 超级周期结束信号</span></div>
-              <div style="margin-top:4px"><span class="ln" data-en="Current: Prices still rising" data-zh="当前: 价格仍在上涨">当前: 价格仍在上涨</span> <span style="color:var(--green)">✓</span></div>
+              <div style="margin-top:4px"><span class="ln" data-en="Current: 4Q26 DRAM +10-15%, NAND +15-20%" data-zh="当前: 4Q26 DRAM +10-15%, NAND +15-20%">当前: 4Q26 DRAM +10-15%, NAND +15-20%</span> <span style="color:var(--green)">✓</span></div>
             </div>
             <div style="padding:8px 0">
               <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="6. iPhone 18 Pricing Failure" data-zh="6. iPhone 18 定价失败">6. iPhone 18 定价失败</span></div>
@@ -898,21 +899,21 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
               <div style="margin-top:4px"><span class="tag red" style="font-size:10px">7/23</span></div>
             </div>
             <div style="padding:8px 0">
-              <div style="font-weight:600;color:var(--text)">300+ 禁建令</div>
-              <div style="color:var(--text3);font-size:11px">系统性美国供给约束 — 27州, 70%民众反对</div>
-              <div style="margin-top:4px"><span class="tag red" style="font-size:10px">升级中</span></div>
+              <div style="font-weight:600;color:var(--text)">1,291 禁建令</div>
+              <div style="color:var(--text3);font-size:11px">覆盖47州, 1,063项生效 — 联邦法案众议院417-3通过, 70%民众反对</div>
+              <div style="margin-top:4px"><span class="tag red" style="font-size:10px">联邦介入</span></div>
             </div>
           </div>
           <div>
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
-              <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="Capex/Revenue >30%" data-zh="Capex/收入 >30%">Capex/收入 >30%</span></div>
-              <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="Approaching dot-com peak 32% — overinvestment risk" data-zh="逼近互联网泡沫峰值32% — 过度投资风险">逼近互联网泡沫峰值32% — 过度投资风险</span></div>
-              <div style="margin-top:4px"><span class="tag orange" style="font-size:10px"><span class="ln" data-en="31% now" data-zh="当前31%">当前31%</span></span></div>
+              <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="Capex/Revenue >32%" data-zh="Capex/收入 >32%">Capex/收入 >32%</span></div>
+              <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="Exceeds dot-com peak 32% — overinvestment risk" data-zh="已超过互联网泡沫峰值32% — 过度投资风险">已超过互联网泡沫峰值32% — 过度投资风险</span></div>
+              <div style="margin-top:4px"><span class="tag orange" style="font-size:10px"><span class="ln" data-en="33% now" data-zh="当前33%">当前33%</span></span></div>
             </div>
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
-              <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="FCF Heading to Zero" data-zh="自由现金流趋零">自由现金流趋零</span></div>
-              <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="MS: Amazon/Meta FCF→0 in 2026, incremental debt only" data-zh="MS: Amazon/Meta 2026年FCF→0, 只能靠新增债务">MS: Amazon/Meta 2026年FCF→0, 只能靠新增债务</span></div>
-              <div style="margin-top:4px"><span class="tag orange" style="font-size:10px"><span class="ln" data-en="MS forecast" data-zh="MS预测">MS预测</span></span></div>
+              <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="FCF Already Negative" data-zh="自由现金流已转负">自由现金流已转负</span></div>
+              <div style="color:var(--text3);font-size:11px"><span class="ln" data-en="Alphabet Q2 FCF -$5.9B (first ever) + $90B raise; Amazon H1 -$27B; Meta -81%" data-zh="Alphabet Q2 FCF -$59亿(史上首次) + 拟增发$900亿; Amazon H1 -$270亿; Meta -81%">Alphabet Q2 FCF -$59亿(史上首次) + 拟增发$900亿; Amazon H1 -$270亿; Meta -81%</span></div>
+              <div style="margin-top:4px"><span class="tag red" style="font-size:10px"><span class="ln" data-en="Confirmed" data-zh="已确认">已确认</span></span></div>
             </div>
             <div style="padding:8px 0;border-bottom:1px solid var(--border)">
               <div style="font-weight:600;color:var(--text)"><span class="ln" data-en="Apple Memory BOM 45%" data-zh="苹果内存BOM达45%">苹果内存BOM达45%</span></div>
@@ -945,7 +946,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
       <div style="font-size:12px;color:var(--text2);line-height:1.8">
         <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
           <div style="padding:8px;background:var(--green-l);border-radius:8px;text-align:center">
-            <div style="font-size:18px;font-weight:800;color:var(--green)">$830B</div>
+            <div style="font-size:18px;font-weight:800;color:var(--green)">$887B</div>
             <div style="font-size:10px;color:var(--text2)"><span class="ln" data-en="Capex still growing" data-zh="Capex仍在增长">Capex仍在增长</span></div>
           </div>
           <div style="padding:8px;background:var(--green-l);border-radius:8px;text-align:center">
@@ -979,10 +980,10 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
       <div class="card">
         <div class="card-h"><div><div class="card-t"><span class="ln" data-en="📆 Catalyst Calendar" data-zh="📆 催化剂日历">📆 催化剂日历</span></div></div></div>
         <div style="font-size:12px;color:var(--text2);line-height:2">
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--red);font-weight:600">Jul 23</span> — DLR Q2 <span class="ln" data-en="earnings" data-zh="财报">财报</span> <span class="tag red" style="font-size:9px">DONE</span></div>
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--red);font-weight:600">Jul 29</span> — Meta Q2 <span class="ln" data-en="earnings" data-zh="财报">财报</span> (capex update) <span class="tag red" style="font-size:9px">HIGH</span></div>
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--red);font-weight:600">Jul 30</span> — <span class="ln" data-en="Samsung Q2 full report" data-zh="三星Q2完整财报">三星Q2完整财报</span> <span class="tag red" style="font-size:9px">HIGH</span></div>
-          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--orange);font-weight:600">Jul 29</span> — SK Hynix Q2 <span class="ln" data-en="earnings" data-zh="财报">财报</span> <span class="tag orange" style="font-size:9px">MED</span></div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--red);font-weight:600">Oct 28-29</span> — GOOGL/META Q3 <span class="ln" data-en="earnings — FCF test" data-zh="财报 — FCF考验">财报 — FCF考验</span> <span class="tag red" style="font-size:9px">HIGH</span></div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--red);font-weight:600">Nov 3-4</span> — MSFT/AMZN Q3 <span class="ln" data-en="earnings" data-zh="财报">财报</span> <span class="tag red" style="font-size:9px">HIGH</span></div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--red);font-weight:600">Nov 5</span> — NVIDIA FQ3 <span class="ln" data-en="earnings (GM trough watch)" data-zh="财报 (毛利率谷底观察)">财报 (毛利率谷底观察)</span> <span class="tag red" style="font-size:9px">HIGH</span></div>
+          <div style="padding:4px 0;border-bottom:1px solid var(--border)"><span style="color:var(--orange);font-weight:600">Oct 16</span> — <span class="ln" data-en="Samsung Q3 results" data-zh="三星Q3业绩">三星Q3业绩</span> <span class="tag orange" style="font-size:9px">MED</span></div>
           <div style="padding:4px 0"><span style="color:var(--blue);font-weight:600">Mid-2027</span> — <span class="ln" data-en="SK Hynix M15X fab online" data-zh="SK M15X投产">SK M15X投产</span> <span class="tag blue" style="font-size:9px">SUPPLY</span></div>
         </div>
       </div>
@@ -991,8 +992,8 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     <!-- Data Freshness -->
     <div class="card" style="margin-top:14px;background:var(--bg)">
       <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--text2)">
-        <div><span class="ln" data-en="Data Sources" data-zh="数据来源">数据来源</span>: Morgan Stanley, Goldman Sachs, TrendForce, Jefferies, FT, Bloomberg, SemiAnalysis, Korea Customs, Arizton, CBRE, Data Center Watch, IDC, Gartner</div>
-        <div style="white-space:nowrap"><span class="ln" data-en="Last Updated" data-zh="最后更新">最后更新</span>: 2026-07-26</div>
+        <div><span class="ln" data-en="Data Sources" data-zh="数据来源">数据来源</span>: Morgan Stanley, Goldman Sachs, TrendForce, Jefferies, FT, Bloomberg, SemiAnalysis, Korea Customs, Arizton, CBRE, mjbommar, AI GridWatch, IDC, Gartner</div>
+        <div style="white-space:nowrap"><span class="ln" data-en="Last Updated" data-zh="最后更新">最后更新</span>: 2026-10-15</div>
       </div>
     </div>
   </div>
@@ -1000,36 +1001,36 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
   <!-- DATA SOURCES -->
   <div class="section" id="sec-datasource">
     <div class="section-title">🕐 <span class="ln" data-en="Data Update Timeline" data-zh="数据更新时间轴">数据更新时间轴</span></div>
-    <div style="font-size:12px;color:var(--text2);margin-bottom:16px"><span class="ln" data-en="Latest update times by data source — 2026-07-26" data-zh="各数据源最新更新时间 — 2026-07-26">各数据源最新更新时间 — 2026-07-26</span></div>
+    <div style="font-size:12px;color:var(--text2);margin-bottom:16px"><span class="ln" data-en="Latest update times by data source — 2026-10-15" data-zh="各数据源最新更新时间 — 2026-10-15">各数据源最新更新时间 — 2026-10-15</span></div>
     <div class="g2">
       <div class="card">
         <div class="card-t"><span class="ln" data-en="Primary Sources" data-zh="主要数据源">主要数据源</span></div>
         <div style="font-size:12px;color:var(--text2);margin-top:12px">
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Morgan Stanley</span><span style="color:var(--green);font-weight:600">2026-07-07</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Goldman Sachs</span><span style="color:var(--green);font-weight:600">2026-07-07</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 TrendForce</span><span style="color:var(--text3)">2026-05</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Alphabet IR</span><span style="color:var(--green);font-weight:600">2026-07-22</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Intel IR</span><span style="color:var(--green);font-weight:600">2026-07-23</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0"><span>📊 CoreWeave IR</span><span style="color:var(--text3)">2026-06-12</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Morgan Stanley</span><span style="color:var(--green);font-weight:600">2026-10-14</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Goldman Sachs</span><span style="color:var(--green);font-weight:600">2026-10-13</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 TrendForce</span><span style="color:var(--green);font-weight:600">2026-10-14</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 Alphabet IR</span><span style="color:var(--green);font-weight:600">2026-10-13</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📊 NVIDIA IR</span><span style="color:var(--green);font-weight:600">2026-08-26</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0"><span>📊 CoreWeave IR</span><span style="color:var(--green);font-weight:600">2026-09-16</span></div>
         </div>
       </div>
       <div class="card">
         <div class="card-t"><span class="ln" data-en="News & Analysis" data-zh="新闻与分析">新闻与分析</span></div>
         <div style="font-size:12px;color:var(--text2);margin-top:12px">
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 Bloomberg</span><span style="color:var(--green);font-weight:600">2026-07-26</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 Financial Times</span><span style="color:var(--green);font-weight:600">2026-07-26</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 Tom's Hardware</span><span style="color:var(--green);font-weight:600">2026-07-23</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 CNBC</span><span style="color:var(--green);font-weight:600">2026-07-26</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 SemiAnalysis</span><span style="color:var(--green);font-weight:600">2026-07-03</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 DCK</span><span style="color:var(--green);font-weight:600">2026-07-23</span></div>
-          <div style="display:flex;justify-content:space-between;padding:7px 0"><span>📰 Data Center Watch</span><span style="color:var(--green);font-weight:600">2026-07-23</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 Bloomberg</span><span style="color:var(--green);font-weight:600">2026-10-15</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 Financial Times</span><span style="color:var(--green);font-weight:600">2026-10-15</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 mjbommar (GitHub)</span><span style="color:var(--green);font-weight:600">2026-10-14</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 AI GridWatch</span><span style="color:var(--green);font-weight:600">2026-10-14</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 SemiAnalysis</span><span style="color:var(--green);font-weight:600">2026-10-12</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border)"><span>📰 DCK</span><span style="color:var(--green);font-weight:600">2026-10-14</span></div>
+          <div style="display:flex;justify-content:space-between;padding:7px 0"><span>📰 Data Center Watch</span><span style="color:var(--green);font-weight:600">2026-10-13</span></div>
         </div>
       </div>
     </div>
     <div class="g3" style="margin-top:14px">
-      <div class="card" style="text-align:center"><div style="font-weight:600;margin-bottom:4px">新浪财经</div><div style="color:var(--green);font-weight:600;font-size:13px">2026-07-26</div></div>
-      <div class="card" style="text-align:center"><div style="font-weight:600;margin-bottom:4px">雪球</div><div style="color:var(--green);font-weight:600;font-size:13px">2026-07-26</div></div>
-      <div class="card" style="text-align:center"><div style="font-weight:600;margin-bottom:4px">中财网</div><div style="color:var(--green);font-weight:600;font-size:13px">2026-07-26</div></div>
+      <div class="card" style="text-align:center"><div style="font-weight:600;margin-bottom:4px">新浪财经</div><div style="color:var(--green);font-weight:600;font-size:13px">2026-10-15</div></div>
+      <div class="card" style="text-align:center"><div style="font-weight:600;margin-bottom:4px">雪球</div><div style="color:var(--green);font-weight:600;font-size:13px">2026-10-15</div></div>
+      <div class="card" style="text-align:center"><div style="font-weight:600;margin-bottom:4px">中财网</div><div style="color:var(--green);font-weight:600;font-size:13px">2026-10-15</div></div>
     </div>
 
     <!-- Data API for AI Tools -->
@@ -1141,7 +1142,7 @@ body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var
     </div>
   </div>
 
-  <div class="footer">AI Compute Capital Flow Dashboard v4.0 · D3.js · 2026-07-26 · <span class="ln" data-en="Not investment advice" data-zh="不构成投资建议">不构成投资建议</span></div>
+  <div class="footer">AI Compute Capital Flow Dashboard v4.0 · D3.js · 2026-10-15 · <span class="ln" data-en="Not investment advice" data-zh="不构成投资建议">不构成投资建议</span></div>
 </div>
 
 <div class="tip" id="tip"></div>
@@ -1240,12 +1241,12 @@ const W=560,H=220,mg={top:20,right:20,bottom:34,left:50},iw=W-mg.left-mg.right,i
 // ===== CAPEX GROUPED BAR (Professional) =====
 function drawCapex(){
   d3.select('#c-capex').selectAll('*').remove();
-  const data=[{y:'2023',am:630,ms:445,go:320,me:280},{y:'2024',am:830,ms:750,go:510,me:390},{y:'2025',am:1100,ms:1100,go:900,me:720},{y:'2026E',am:2000,ms:1900,go:1800,me:1350}];
+  const data=[{y:'2023',am:630,ms:445,go:320,me:280},{y:'2024',am:830,ms:750,go:510,me:390},{y:'2025',am:1100,ms:1100,go:900,me:720},{y:'2026E',am:2200,ms:1750,go:2050,me:1450}];
   const keys=['am','ms','go','me'],colors=['#3b82f6','#10b981','#8b5cf6','#f59e0b'],labels=['Amazon','Microsoft','Google','Meta'];
   const svg=d3.select('#c-capex').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x0=d3.scaleBand().domain(data.map(d=>d.y)).range([0,iw]).padding(.25);
   const x1=d3.scaleBand().domain(keys).range([0,x0.bandwidth()]).padding(.08);
-  const y=d3.scaleLinear().domain([0,2200]).range([ih,0]);
+  const y=d3.scaleLinear().domain([0,2400]).range([ih,0]);
   // Grid
   g.append('g').call(d3.axisLeft(y).ticks(5).tickFormat(d=>`$${d>=1000?(d/1000)+'K':d}B`).tickSize(-iw).tickPadding(10)).call(g=>g.select('.domain').remove()).call(g=>g.selectAll('.tick line').attr('stroke','#f0f0f0').attr('stroke-dasharray','2,2'));
   g.append('g').attr('transform',`translate(0,${ih})`).call(d3.axisBottom(x0).tickSize(0).tickPadding(12)).call(g=>g.select('.domain').attr('stroke','#e5e7eb'));
@@ -1266,9 +1267,9 @@ function drawCapex(){
     // Total label on top of 2026E
     if(d.y==='2026E'){
       const total=keys.reduce((s,k)=>s+d[k],0);
-      grp.append('text').attr('x',x0.bandwidth()/2).attr('y',y(2000)-8).attr('text-anchor','middle')
+      grp.append('text').attr('x',x0.bandwidth()/2).attr('y',y(2200)-8).attr('text-anchor','middle')
         .attr('font-size',14).attr('font-weight',800).attr('fill','#111827').attr('opacity',0)
-        .text(`$${(total/1000).toFixed(1)}K`)
+        .text(`$${total.toLocaleString()}B`)
         .transition().delay(800).duration(400).attr('opacity',1);
     }
   });
@@ -1283,7 +1284,7 @@ function drawCapex(){
 // ===== DONUT =====
 function drawDonut(){
   d3.select('#c-donut').selectAll('*').remove();
-  const data=[{n:'Amazon',v:2000,c:'#3b82f6'},{n:'Microsoft',v:1900,c:'#10b981'},{n:'Google',v:1800,c:'#8b5cf6'},{n:'Meta',v:1350,c:'#f59e0b'}];
+  const data=[{n:'Amazon',v:2200,c:'#3b82f6'},{n:'Microsoft',v:1750,c:'#10b981'},{n:'Google',v:2050,c:'#8b5cf6'},{n:'Meta',v:1450,c:'#f59e0b'}];
   const sz=160,r=sz/2,ir=r*.6;
   const svg=d3.select('#c-donut').append('svg').attr('viewBox',`0 0 ${sz} ${sz}`).append('g').attr('transform',`translate(${r},${r})`);
   const pie=d3.pie().value(d=>d.v).sort(null).padAngle(.02);
@@ -1293,7 +1294,7 @@ function drawDonut(){
     .on('mouseover',function(e,d){d3.select(this).attr('opacity',1);showTip(e,`<b>${d.data.name}</b>: $${d.data.v}B`)})
     .on('mouseout',function(){d3.select(this).attr('opacity',.85);hideTip()})
     .transition().duration(1000).ease(d3.easeCubicOut).attrTween('d',function(d){const i=d3.interpolate({startAngle:0,endAngle:0},{startAngle:d.startAngle,endAngle:d.endAngle});return t=>arc(i(t))});
-  svg.append('text').attr('text-anchor','middle').attr('dy','0').attr('font-size',16).attr('font-weight',800).text('$7,050B');
+  svg.append('text').attr('text-anchor','middle').attr('dy','0').attr('font-size',16).attr('font-weight',800).text('$7,450B');
   svg.append('text').attr('text-anchor','middle').attr('dy','13').attr('font-size',9).attr('fill','#9ca3af').attr('class','ln').attr('data-en','Big-4 Total').attr('data-zh','四巨头合计').text(lang==='zh'?'四巨头合计':'Big-4 Total');
   const leg=d3.select('#c-donut-leg');leg.html('');
   data.forEach(d=>{leg.append('span').style('font-size','11px').style('color','#6b7280').html(`<span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${d.c};margin-right:4px"></span>${d.n} $${d.v}B`)});
@@ -1302,7 +1303,7 @@ function drawDonut(){
 // ===== CAPEX RATIO =====
 function drawRatio(){
   d3.select('#c-ratio').selectAll('*').remove();
-  const data=[{y:'2022',v:18},{y:'2023',v:22},{y:'2024',v:26},{y:'2025',v:29},{y:'2026E',v:31}];
+  const data=[{y:'2022',v:18},{y:'2023',v:22},{y:'2024',v:26},{y:'2025',v:29},{y:'2026E',v:33}];
   const svg=d3.select('#c-ratio').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x=d3.scalePoint().domain(data.map(d=>d.y)).range([0,iw]);
   const y=d3.scaleLinear().domain([0,40]).range([ih,0]);
@@ -1325,7 +1326,7 @@ function drawRatio(){
 // ===== SPV =====
 function drawSPV(){
   d3.select('#c-spv').selectAll('*').remove();
-  const data=[{n:'Meta/BlueOwl',v:300,c:'#f59e0b'},{n:'Pimco',v:300,c:'#3b82f6'},{n:'CoreWeave',v:250,c:'#8b5cf6'},{n:'xAI',v:200,c:'#10b981'}];
+  const data=[{n:'Crusoe',v:309,c:'#10b981'},{n:'Meta/BlueOwl',v:300,c:'#f59e0b'},{n:'Pimco',v:300,c:'#3b82f6'},{n:'ByteDance',v:296,c:'#8b5cf6'}];
   const svg=d3.select('#c-spv').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x=d3.scaleBand().domain(data.map(d=>d.n)).range([0,iw]).padding(.35);
   const y=d3.scaleLinear().domain([0,350]).range([ih,0]);
@@ -1340,10 +1341,10 @@ function drawSPV(){
 // ===== NVIDIA DC REVENUE =====
 function drawNvdaRev(){
   d3.select('#c-nvda').selectAll('*').remove();
-  const data=[{q:'Q1\'24',v:4.3},{q:'Q2\'24',v:10.3},{q:'Q3\'24',v:14.5},{q:'Q4\'24',v:18.4},{q:'Q1\'25',v:22.6},{q:'Q2\'25',v:26.3},{q:'Q3\'25',v:30.8},{q:'Q4\'25',v:35.1},{q:'Q1\'26',v:44.2}],c='#3b82f6';
+  const data=[{q:'Q1\'24',v:4.3},{q:'Q2\'24',v:10.3},{q:'Q3\'24',v:14.5},{q:'Q4\'24',v:18.4},{q:'Q1\'25',v:22.6},{q:'Q2\'25',v:26.3},{q:'Q3\'25',v:30.8},{q:'Q4\'25',v:35.1},{q:'Q1\'26',v:44.2},{q:'Q2\'26',v:68.0},{q:'Q3\'26',v:89.0}],c='#3b82f6';
   const svg=d3.select('#c-nvda').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x=d3.scaleBand().domain(data.map(d=>d.q)).range([0,iw]).padding(.3);
-  const y=d3.scaleLinear().domain([0,50]).range([ih,0]);
+  const y=d3.scaleLinear().domain([0,100]).range([ih,0]);
   g.append('g').call(d3.axisLeft(y).ticks(5).tickFormat(d=>'$'+d+'B').tickSize(-iw).tickPadding(10)).call(g=>g.select('.domain').remove()).call(g=>g.selectAll('.tick line').attr('stroke','#f0f0f0').attr('stroke-dasharray','2,2'));
   g.append('g').attr('transform',`translate(0,${ih})`).call(d3.axisBottom(x).tickSize(0).tickPadding(12)).call(g=>g.select('.domain').attr('stroke','#e5e7eb')).selectAll('text').attr('font-size',9).attr('fill','#6b7280');
   g.selectAll('rect').data(data).join('rect').attr('x',d=>x(d.q)).attr('y',ih).attr('width',x.bandwidth()).attr('height',0).attr('fill',c).attr('rx',6).attr('opacity',.85)
@@ -1386,10 +1387,10 @@ function drawHbmShare(){
 // ===== MORATORIUM =====
 function drawMorat(){
   d3.select('#c-morat').selectAll('*').remove();
-  const data=[{q:'23Q1',v:5},{q:'23Q2',v:12},{q:'23Q3',v:22},{q:'23Q4',v:30},{q:'24Q1',v:42},{q:'24Q2',v:58},{q:'24Q3',v:75},{q:'24Q4',v:95},{q:'25Q1',v:120},{q:'25Q2',v:155},{q:'25Q3',v:190},{q:'25Q4',v:220},{q:'26Q1',v:270},{q:'26Q2*',v:300}];
+  const data=[{q:'23Q1',v:5},{q:'23Q2',v:12},{q:'23Q3',v:22},{q:'23Q4',v:30},{q:'24Q1',v:42},{q:'24Q2',v:58},{q:'24Q3',v:75},{q:'24Q4',v:95},{q:'25Q1',v:120},{q:'25Q2',v:155},{q:'25Q3',v:190},{q:'25Q4',v:220},{q:'26Q1',v:480},{q:'26Q2',v:760},{q:'26Q3',v:1030},{q:'26Q4',v:1291}];
   const svg=d3.select('#c-morat').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x=d3.scalePoint().domain(data.map(d=>d.q)).range([0,iw]);
-  const y=d3.scaleLinear().domain([0,350]).range([ih,0]);
+  const y=d3.scaleLinear().domain([0,1400]).range([ih,0]);
   g.append('g').call(d3.axisLeft(y).ticks(4).tickSize(-iw).tickPadding(8)).call(g=>g.select('.domain').remove()).call(g=>g.selectAll('.tick line').attr('stroke','#f3f4f6')).selectAll('text').attr('font-size',10).attr('fill','#9ca3af');
   g.append('g').attr('transform',`translate(0,${ih})`).call(d3.axisBottom(x).tickSize(0).tickPadding(10)).call(g=>g.select('.domain').attr('stroke','#e5e7eb')).selectAll('text').attr('font-size',8).attr('fill','#6b7280').attr('transform','rotate(-30)').attr('text-anchor','end').attr('dx','-0.5em').attr('dy','0.5em');
   const grad=svg.append('defs').append('linearGradient').attr('id','mg2').attr('x1',0).attr('y1',0).attr('x2',0).attr('y2',1);
@@ -1399,7 +1400,7 @@ function drawMorat(){
   g.append('path').datum(data).attr('d',d3.line().x(d=>x(d.q)).y(d=>y(d.v)).curve(d3.curveMonotoneX)).attr('fill','none').attr('stroke','#ef4444').attr('stroke-width',2)
     .attr('stroke-dasharray',function(){return this.getTotalLength()}).attr('stroke-dashoffset',function(){return this.getTotalLength()})
     .transition().duration(1200).ease(d3.easeCubicOut).attr('stroke-dashoffset',0);
-  g.append('text').attr('x',x('26Q2*')).attr('y',y(300)-10).attr('text-anchor','middle').attr('font-size',12).attr('font-weight',800).attr('fill','#ef4444').attr('opacity',0).text('300+').transition().delay(1200).duration(400).attr('opacity',1);
+  g.append('text').attr('x',x('26Q4')).attr('y',y(1291)-10).attr('text-anchor','middle').attr('font-size',12).attr('font-weight',800).attr('fill','#ef4444').attr('opacity',0).text('1,291').transition().delay(1200).duration(400).attr('opacity',1);
 }
 
 // ===== RADAR =====
@@ -1407,13 +1408,13 @@ function drawRadar(){
   d3.select('#c-radar').selectAll('*').remove();
   const isZh=lang==='zh';
   const data=[
-    {a:isZh?'Capex/现金流':'Capex/CF',v:.9},
-    {a:isZh?'禁建令':'Moratorium',v:.88},
+    {a:isZh?'Capex/现金流':'Capex/CF',v:.95},
+    {a:isZh?'禁建令':'Moratorium',v:.95},
     {a:isZh?'利用率':'Utilization',v:.7},
-    {a:isZh?'SPV风险':'SPV Risk',v:.8},
-    {a:isZh?'泡沫信号':'Bubble',v:.75},
-    {a:isZh?'电力/征地':'Power/Land',v:.82},
-    {a:isZh?'AI监管':'AI Reg',v:.72},
+    {a:isZh?'SPV风险':'SPV Risk',v:.9},
+    {a:isZh?'泡沫信号':'Bubble',v:.9},
+    {a:isZh?'电力/征地':'Power/Land',v:.85},
+    {a:isZh?'AI监管':'AI Reg',v:.85},
     {a:isZh?'社区反对':'Community',v:.9}
   ];
   const sz=300,ctr=sz/2,r=88,levels=4;
@@ -1463,6 +1464,36 @@ function drawTimeline(){
   d3.select('#c-timeline').selectAll('*').remove();
   const isZh=lang==='zh';
   const ev=[
+    {d:'Oct 15',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
+     t:{en:'US Moratoriums Revised to 1,291 Across 47 States',zh:'美国禁建令重估至1,291项 覆盖47州'},
+     imp:{en:'mjbommar: 1,291 local actions, 1,063 in effect. AI GridWatch tracks 871 across 49 states.',zh:'mjbommar: 1,291项地方限制, 1,063项生效。AI GridWatch追踪49州871项。'}},
+    {d:'Oct 14',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'TrendForce: 9-CSP 2026 Capex → $887B (+90% YoY)',zh:'TrendForce: 九大CSP 2026 Capex → $8870亿 (+90%同比)'},
+     imp:{en:'Supercycle revisions keep rising. 2027E approaching $1.3T.',zh:'超级周期预测持续上修。2027E接近$1.3万亿。'}},
+    {d:'Oct 12',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'Anthropic Files IPO at $518B+ Valuation',zh:'Anthropic递交IPO申报 估值$5180亿+'},
+     imp:{en:'Largest tech IPO ever if priced. AI capital markets window swings open.',zh:'若成功发行将为史上最大科技IPO。AI资本市场窗口打开。'}},
+    {d:'Oct 10',tag:{en:'CRITICAL',zh:'重大'},tagC:'#dc2626',
+     t:{en:'Federal Ratepayer Protection Act Passes House 417-3',zh:'联邦Ratepayer Protection Act众议院417-3通过'},
+     imp:{en:'First federal action on DC power costs. Senate vote next — watch for national restriction precedent.',zh:'首个联邦层面DC电价行动。参议院表决在即 — 全国性限制先例观察。'}},
+    {d:'Oct 8',tag:{en:'WARNING',zh:'警示'},tagC:'#f59e0b',
+     t:{en:'4Q26 Memory Contract: DRAM +10-15%, NAND +15-20%',zh:'4Q26存储合约价: DRAM +10-15%, NAND +15-20%'},
+     imp:{en:'16th straight quarterly rise. DRAM lead time 20w vs 8w equilibrium. Cost pressure on AI capex intensifies.',zh:'连续第16个季度上涨。DRAM交期20周 vs 平衡线8周。AI capex成本压力加剧。'}},
+    {d:'Oct 6',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'Samsung Q3 Prelim: Operating Profit ₩100T+ (First Time)',zh:'三星Q3初步业绩: 营业利润100万亿韩元+ (史上首次)'},
+     imp:{en:'HBM4 revenue triples QoQ. Memory supercycle prints record earnings.',zh:'HBM4营收环比翻三倍。存储超级周期盈利创纪录。'}},
+    {d:'Oct 3',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
+     t:{en:'Alphabet FCF Turns Negative + $90B Equity Raise (Berkshire $10B)',zh:'Alphabet FCF转负 + 拟增发$900亿 (伯克希尔$100亿)'},
+     imp:{en:'First-ever negative quarterly FCF for Alphabet. Amazon H1 -$27B, Meta -81%. Funding model under test.',zh:'Alphabet季度FCF史上首次为负。Amazon上半年-$270亿, Meta -81%。融资模式接受考验。'}},
+    {d:'Aug 26',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'NVIDIA Q2 FY27: Revenue $96.2B (+106%), DC $89.0B',zh:'NVIDIA Q2 FY27: 营收$962亿 (+106%), DC $890亿'},
+     imp:{en:'Q3 guide $108B. Supply commitments $279B. AWS alone +2M GPUs. GM trough 71-72% in Q4.',zh:'Q3指引$1080亿。供应承诺$2790亿。仅AWS就+200万GPU。Q4毛利率谷底71-72%。'}},
+    {d:'Aug 20',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'China Cloud Q2 Capex Records: Alibaba +75%, Tencent +176%',zh:'中国云厂Q2 Capex创纪录: 阿里+75%, 腾讯+176%'},
+     imp:{en:'Alibaba ¥67.7B, Tencent ¥52.8B, Baidu +200%. ByteDance $2.96B syndicated loan. FCF turns negative too.',zh:'阿里¥677亿, 腾讯¥528亿, 百度+200%。字节$29.6亿银团贷款。FCF同样转负。'}},
+    {d:'Jul 31',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
+     t:{en:'Amazon H1 FCF -$27B; Meta FCF -81%',zh:'Amazon上半年FCF -$270亿; Meta FCF -81%'},
+     imp:{en:'Hyperscaler cash burn is now real, not forecast. Capex financed by debt and equity issuance.',zh:'超大规模厂商现金消耗已成事实而非预测。Capex靠债务与股权发行融资。'}},
     {d:'Jul 26',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
      t:{en:'US Eminent Domain: GA/WI Seize Homes for DC Power Lines',zh:'美国征地权: 佐治亚/威斯康星强征民宅建DC输电线路'},
      imp:{en:'States using eminent domain to force land for AI DC power corridors. GA 200+ homes affected.',zh:'各州动用征地权强征民宅建设AI DC输电走廊。佐治亚200+户受影响。'}},
@@ -1587,7 +1618,7 @@ function drawTimeline(){
 function drawFFO(){
   d3.select('#c-ffo').selectAll('*').remove();
   const sectorLabel=lang==='zh'?'行业均值':'Sector Avg';
-  const data=[{n:'EQIX',cur:28,hist:16},{n:'DLR',cur:22.5,hist:16},{n:sectorLabel,cur:16,hist:16}];
+  const data=[{n:'EQIX',cur:24,hist:16},{n:'DLR',cur:22,hist:16},{n:sectorLabel,cur:16,hist:16}];
   const svg=d3.select('#c-ffo').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x=d3.scaleBand().domain(data.map(d=>d.n)).range([0,iw]).padding(.3);
   const y=d3.scaleLinear().domain([0,35]).range([ih,0]);
@@ -1681,6 +1712,36 @@ function drawTop20(){
   d3.select('#c-top20').selectAll('*').remove();
   const isZh=lang==='zh';
   const ev=[
+    {d:'Oct 15',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
+     t:{en:'US Moratoriums Revised to 1,291 Across 47 States',zh:'美国禁建令重估至1,291项 覆盖47州'},
+     imp:{en:'mjbommar: 1,291 local actions, 1,063 in effect. Federal bill passes House.',zh:'mjbommar: 1,291项地方限制, 1,063项生效。联邦法案众议院通过。'}},
+    {d:'Oct 14',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'TrendForce: 9-CSP 2026 Capex → $887B (+90%)',zh:'TrendForce: 九大CSP 2026 Capex → $8870亿 (+90%)'},
+     imp:{en:'Supercycle revisions keep rising. 2027E approaching $1.3T.',zh:'超级周期预测持续上修。2027E接近$1.3万亿。'}},
+    {d:'Oct 12',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'Anthropic Files IPO at $518B+ Valuation',zh:'Anthropic递交IPO申报 估值$5180亿+'},
+     imp:{en:'Largest tech IPO ever if priced. AI capital markets window swings open.',zh:'若成功发行将为史上最大科技IPO。AI资本市场窗口打开。'}},
+    {d:'Oct 10',tag:{en:'CRITICAL',zh:'重大'},tagC:'#dc2626',
+     t:{en:'Federal Ratepayer Protection Act Passes House 417-3',zh:'联邦Ratepayer Protection Act众议院417-3通过'},
+     imp:{en:'First federal action on DC power costs. Senate vote next.',zh:'首个联邦层面DC电价行动。参议院表决在即。'}},
+    {d:'Oct 8',tag:{en:'WARNING',zh:'警示'},tagC:'#f59e0b',
+     t:{en:'4Q26 Memory: DRAM +10-15%, NAND +15-20%, Lead Time 20w',zh:'4Q26存储: DRAM +10-15%, NAND +15-20%, 交期20周'},
+     imp:{en:'16th straight quarterly rise. Cost pressure on AI capex intensifies.',zh:'连续第16个季度上涨。AI capex成本压力加剧。'}},
+    {d:'Oct 6',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'Samsung Q3 Prelim: OP ₩100T+ (First Time), HBM4 x3',zh:'三星Q3初步: 营业利润100万亿+ (史上首次), HBM4翻三倍'},
+     imp:{en:'Memory supercycle prints record earnings. Micron FQ4 GM 87%.',zh:'存储超级周期盈利创纪录。美光FQ4毛利率87%。'}},
+    {d:'Oct 3',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
+     t:{en:'Alphabet FCF Negative + $90B Raise; Amazon H1 -$27B',zh:'Alphabet FCF转负 + 增发$900亿; Amazon上半年-$270亿'},
+     imp:{en:'First-ever negative quarterly FCF. Funding-model risk escalates.',zh:'季度FCF史上首次为负。融资模式风险升级。'}},
+    {d:'Aug 26',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'NVIDIA Q2 FY27: Rev $96.2B (+106%), DC $89.0B',zh:'NVIDIA Q2 FY27: 营收$962亿 (+106%), DC $890亿'},
+     imp:{en:'Q3 guide $108B. Supply commitments $279B. AWS +2M GPUs.',zh:'Q3指引$1080亿。供应承诺$2790亿。AWS +200万GPU。'}},
+    {d:'Aug 20',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
+     t:{en:'China Cloud Q2 Capex Records: Alibaba +75%, Tencent +176%',zh:'中国云厂Q2 Capex创纪录: 阿里+75%, 腾讯+176%'},
+     imp:{en:'Alibaba ¥67.7B, Tencent ¥52.8B, ByteDance $2.96B loan.',zh:'阿里¥677亿, 腾讯¥528亿, 字节$29.6亿贷款。'}},
+    {d:'Jul 31',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
+     t:{en:'Amazon H1 FCF -$27B; Meta FCF -81%',zh:'Amazon上半年FCF -$270亿; Meta FCF -81%'},
+     imp:{en:'Hyperscaler cash burn is real. Capex funded by debt and equity.',zh:'超大规模厂商现金消耗成真。Capex靠债务与股权融资。'}},
     {d:'Jul 26',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
      t:{en:'US Eminent Domain: GA/WI Seize Homes for DC Power Lines',zh:'美国征地权: 佐治亚/威斯康星强征民宅建DC输电线路'},
      imp:{en:'States using eminent domain to force land for AI DC power corridors. GA 200+ homes affected.',zh:'各州动用征地权强征民宅建设AI DC输电走廊。佐治亚200+户受影响。'}},
@@ -1764,37 +1825,7 @@ function drawTop20(){
      imp:{en:'Order book >€7B, 200+ investors. Spec-grade demand strong.',zh:'订单簿超70亿欧元, 200+投资者。投机级需求强劲。'}},
     {d:'Jun 9',tag:{en:'WARNING',zh:'警示'},tagC:'#f59e0b',
      t:{en:'Claude Fable 5 Released',zh:'Claude Fable 5发布'},
-     imp:{en:'First public Mythos-class model. $10/$50 per M tokens. SOTA on nearly all benchmarks.',zh:'首个公开Mythos级模型。$10/$50 per M tokens。几乎所有基准SOTA。'}},
-    {d:'Jun 5',tag:{en:'WARNING',zh:'警示'},tagC:'#f59e0b',
-     t:{en:'Meta Weighs Massive Equity Raise',zh:'Meta考虑大规模股权融资'},
-     imp:{en:'Debt capacity narrowing. Equity = dilution risk. Capex outpacing cash gen.',zh:'债务空间收窄。股权融资=稀释风险。Capex超出现金流生成能力。'}},
-    {d:'Jun 1',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
-     t:{en:'SoftBank France $85B 5GW AI DC',zh:'软银法国$850亿5GW AI数据中心'},
-     imp:{en:'Sovereign capital massive entry. Non-US expansion accelerating.',zh:'主权资本大规模入场。非美国市场扩张加速。'}},
-    {d:'May 18',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
-     t:{en:'CoreWeave $3.1B GPU-Backed Loan',zh:'CoreWeave $31亿GPU抵押贷款'},
-     imp:{en:'DDTL 5.0. GPU as collateral = new financing paradigm.',zh:'DDTL 5.0。GPU作为抵押品=新型融资范式。'}},
-    {d:'May 8',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
-     t:{en:'CoreWeave Q1: Rev +112%, Backlog $100B',zh:'CoreWeave Q1: 营收+112%, 积压$1000亿'},
-     imp:{en:'Demand validated. But FCF still negative (-$30-40B).',zh:'需求强劲验证。但FCF仍为负(-$30-40B)。'}},
-    {d:'Apr 15',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
-     t:{en:'Grantham: AI is Historic Bubble',zh:'Grantham: AI是历史性泡沫'},
-     imp:{en:'Destructive consequences when it bursts. Perma-bear but worth listening.',zh:'破裂后果毁灭性。永久空头但值得倾听。'}},
-    {d:'Apr 1',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
-     t:{en:'Alphabet $80B Equity Capital Raise',zh:'Alphabet $800亿股权融资'},
-     imp:{en:'Berkshire agreed to buy $5B. Massive capex commitment.',zh:'伯克希尔同意购买50亿。大规模资本支出承诺。'}},
-    {d:'Mar 25',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
-     t:{en:'Sanders+AOC Federal Moratorium Bill',zh:'Sanders+AOC联邦级暂停法案'},
-     imp:{en:'Would halt ALL new DC construction. Unlikely to pass but signals risk ceiling.',zh:'将暂停全美所有新建DC。通过概率低但标示风险上限。'}},
-    {d:'Mar 10',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
-     t:{en:'Amazon $42B Record Bond Sale',zh:'亚马逊$420亿创纪录发债'},
-     imp:{en:'Largest corporate bond ever. $126B demand. AI infra financing scale.',zh:'史上最大企业债。1260亿认购。AI基建融资规模。'}},
-    {d:'Feb 15',tag:{en:'BEARISH',zh:'利空'},tagC:'#ef4444',
-     t:{en:'DC Utilization Drops 79%→68%',zh:'数据中心利用率从79%降至68%'},
-     imp:{en:'Buildings running empty. Investment return anxiety rising.',zh:'建筑空置运行。投资回报焦虑加剧。'}},
-    {d:'Jan 15',tag:{en:'BULLISH',zh:'利好'},tagC:'#10b981',
-     t:{en:'Morgan Stanley: US DC Capex Doubles',zh:'摩根士丹利: 美国DC Capex翻倍'},
-     imp:{en:'Forecast raised from $433B to $805B. AI spend acceleration confirmed.',zh:'预测从4330亿上调至8050亿。AI支出加速确认。'}}
+     imp:{en:'First public Mythos-class model. $10/$50 per M tokens. SOTA on nearly all benchmarks.',zh:'首个公开Mythos级模型。$10/$50 per M tokens。几乎所有基准SOTA。'}}
   ];
   const rowH=44;
   const svg=d3.select('#c-top20').append('svg').attr('viewBox',`0 0 ${W} ${ev.length*rowH+10}`);
@@ -1818,7 +1849,8 @@ function drawStorPrice(){
     {q:'25Q4',dram:20.9,nand:63.1,hbm:18.7},
     {q:'26Q1',dram:90,nand:55,hbm:15},
     {q:'26Q2',dram:50,nand:72.5,hbm:20},
-    {q:'26Q3*',dram:20,nand:35,hbm:25}
+    {q:'26Q3',dram:20,nand:35,hbm:25},
+    {q:'26Q4*',dram:12.5,nand:17.5,hbm:25}
   ];
   const svg=d3.select('#c-stor-price').append('svg').attr('viewBox',`0 0 ${W} ${H}`),g=svg.append('g').attr('transform',`translate(${mg.left},${mg.top})`);
   const x=d3.scalePoint().domain(data.map(d=>d.q)).range([0,iw]).padding(.5);
@@ -1922,15 +1954,15 @@ function drawGapTimeline(){
   d3.select('#c-gap-timeline').selectAll('*').remove();
   const isZh=lang==='zh';
   const milestones=[
-    {q:'26Q2',label:'Now',color:'#ef4444',
+    {q:'26Q4',label:'Now',color:'#ef4444',
      title:isZh?'当前：全面短缺':'Current: Broad Shortage',
-     desc:isZh?'DRAM缺口4.9%、NAND 4.2%、HBM 5.1%。电力电网接入排队3-7年。所有存储品类价格处于历史高位，韩国出口单价同比暴涨300-500%。':'DRAM gap 4.9%, NAND 4.2%, HBM 5.1%. Power grid queues 3-7 years. All memory at historic highs, Korea export prices +300-500% YoY.'},
-    {q:'26Q4',label:'Q4 2026',color:'#f59e0b',
-     title:isZh?'三星P4爬坡 + 美光HBM扩产':'Samsung P4 Ramp + Micron HBM Expansion',
-     desc:isZh?'三星平泽P4工厂产能爬坡中。美光HBM月产能目标从8-9万片提升至10-12万片。Jefferies预测Q4存储价格再涨30-40%。':'Samsung P4 ramp. Micron HBM target 100-120K wafers/mo. Jefferies forecasts Q4 prices +30-40%.'},
+     desc:isZh?'DRAM缺口4.9%、NAND 4.2%、HBM 5.1%。DRAM合约价交期20周 vs 平衡线8周。4Q26合约价DRAM再涨10-15%、NAND +15-20%。电力电网接入排队3-7年。':'DRAM gap 4.9%, NAND 4.2%, HBM 5.1%. DRAM contract lead time 20w vs 8w equilibrium. 4Q26 contract prices: DRAM +10-15%, NAND +15-20% QoQ. Power grid queues 3-7 years.'},
+    {q:'27Q1',label:'Q1 2027',color:'#f59e0b',
+     title:isZh?'三星P4/美光HBM扩产 + 缺口继续扩大':'Samsung P4 / Micron HBM Ramp + Gaps Widening',
+     desc:isZh?'三星平泽P4工厂产能爬坡中。美光HBM月产能目标提升至10-12万片。高盛预测DRAM缺口扩至5.9%，为本轮超级周期最紧时刻。':'Samsung P4 ramp. Micron HBM target 100-120K wafers/mo. Goldman forecasts DRAM gap widening to 5.9% — peak tightness of the cycle.'},
     {q:'27H1',label:'H1 2027',color:'#f59e0b',
      title:isZh?'SK海力士M15X启动 + DRAM缺口达峰值':'SK Hynix M15X Launch + DRAM Gap Peaks',
-     desc:isZh?'SK海力士龙仁半导体集群首座Fab投产（2027年中）。高盛预测DRAM缺口扩至5.9%，为本轮超级周期最紧时刻。NAND/HBM缺口同步扩大。':'SK Hynix Yongin Cluster first fab online (mid-2027). Goldman: DRAM gap widens to 5.9% — peak tightness of the cycle.'},
+     desc:isZh?'SK海力士龙仁半导体集群首座Fab投产（2027年中）。高盛预测DRAM缺口5.9%，为本轮超级周期最紧时刻。NAND/HBM缺口同步扩大。':'SK Hynix Yongin Cluster first fab online (mid-2027). Goldman: DRAM gap at 5.9% — peak tightness. NAND/HBM gaps widen in sync.'},
     {q:'27H2',label:'H2 2027',color:'#f59e0b',
      title:isZh?'供给开始释放，但缺口仍大':'Supply Eases, But Gaps Remain',
      desc:isZh?'新产能陆续上线，但需求增长同步加速。高盛：DRAM缺口仍达5.9%，NAND/HBM同步紧张。缺货至少延续至2027年下半年。':'New capacity comes online, but demand grows in sync. GS: DRAM gap still 5.9%. Shortage persists through H2 2027.'},
@@ -2050,6 +2082,36 @@ function drawStorage(){drawStorPrice();drawStorContract();drawGapMultiDim();draw
 function drawIntel(){
   const isZh=lang==='zh';
   const intel=[
+    {d:'Oct 15',cat:'regulation',
+     src:'mjbommar / AI GridWatch',srcUrl:'https://github.com/mjbommar/',
+     t:{en:'US DC Restrictions Revised to 1,291 Across 47 States — 1,063 In Effect',zh:'美国DC限制重估至1,291项 覆盖47州 — 1,063项生效'},
+     s:{en:'mjbommar\'s tracking repo counts 1,291 local moratorium/restriction actions across 47 states since 2023, with 1,063 still in effect. AI GridWatch independently tracks 871 restrictions across 49 states (710 in effect). Electric Choice counts 506 formal moratoriums across 46 states.',zh:'mjbommar追踪库统计自2023年以来47州共1,291项地方暂停/限制行动，其中1,063项仍生效。AI GridWatch独立追踪49州871项限制（710项生效）。Electric Choice统计46州506项正式暂停令。'},
+     a:{en:'The prior "300+" figure was a severe undercount — the real number is 4x larger. This materially raises supply-side risk for US DC buildout and is the single biggest driver of this week\'s risk-score upgrade from 8 to 9.',zh:'此前"300+"数字严重低估 — 真实数量是其4倍。这实质性抬高美国DC供给端风险，是本周风险评分从8升至9的最大驱动因素。'},
+     mood:'bearish'},
+    {d:'Oct 14',cat:'macro',
+     src:'TrendForce',srcUrl:'https://www.trendforce.com/',
+     t:{en:'TrendForce: 9-CSP 2026 Capex Revised to $887B (+90% YoY), 2027E Near $1.3T',zh:'TrendForce: 九大CSP 2026 Capex上修至$8870亿 (+90%同比), 2027E接近$1.3万亿'},
+     s:{en:'TrendForce raised its 2026 forecast for the nine major cloud service providers to $887B, up 90% YoY. The seven-company hyperscaler supercycle already committed $657B in LTM capex. Goldman Sachs sees total global AI investment above $1T in 2026.',zh:'TrendForce将九大云服务商2026年capex预测上修至$8870亿，同比+90%。七家超大规模厂商超级周期LTM capex已达$6570亿。高盛预计2026年全球AI投资总量超过$1万亿。'},
+     a:{en:'Confirms the inflow thesis at 9/10 — capex acceleration is intact even as FCF deteriorates. The tension between record capex and negative FCF is THE story of Q3 earnings.',zh:'确认资金流入逻辑维持9/10 — 即便FCF恶化，capex仍在加速。创纪录capex与负FCF之间的张力是Q3财报的核心叙事。'},
+     mood:'bullish'},
+    {d:'Oct 10',cat:'regulation',
+     src:'Reuters',srcUrl:'https://www.reuters.com/',
+     t:{en:'Federal Ratepayer Protection Act Passes US House 417-3 — First Federal DC Action',zh:'联邦Ratepayer Protection Act众议院417-3通过 — 首个联邦DC行动'},
+     s:{en:'The US House passed the Ratepayer Protection Act 417-3, the first federal legislation addressing data center electricity costs shifting to households. It now moves to the Senate. Separately, the Sanders+AOC full federal moratorium bill remains pending.',zh:'美国众议院以417-3通过Ratepayer Protection Act，这是首个针对数据中心电费转嫁家庭问题的联邦法案，现移交参议院。另外，Sanders+AOC的联邦全面暂停法案仍在待审。'},
+     a:{en:'Risk trigger "Federal DC Moratorium" escalates from green to orange. A 417-3 House margin shows bipartisan appetite — if the Senate attaches amendments, federal-level restrictions become plausible for the first time.',zh:'风险触发器"联邦DC禁建令"从绿色升级为橙色。417-3的众议院票数显示两党共识 — 若参议院附加修正案，联邦级限制将首次成为可能。'},
+     mood:'bearish'},
+    {d:'Oct 3',cat:'earnings',
+     src:'Bloomberg',srcUrl:'https://www.bloomberg.com/',
+     t:{en:'Alphabet FCF Turns Negative for First Time + $90B Equity Raise (Berkshire $10B)',zh:'Alphabet FCF史上首次转负 + 拟增发$900亿 (伯克希尔$100亿)'},
+     s:{en:'Alphabet Q2 free cash flow was -$5.9B — its first-ever negative quarter — while announcing a $90B equity raise with Berkshire Hathaway taking $10B. Amazon burned -$27B in H1 2026 and Meta\'s FCF fell 81%. Unstarted lease obligations total ~$1.7T (MSFT $329B, AMZN $137B, GOOGL $85B).',zh:'Alphabet Q2自由现金流为-$59亿 — 史上首次季度为负 — 同时宣布$900亿股权增发，伯克希尔认购$100亿。Amazon 2026上半年消耗-$270亿，Meta FCF下降81%。未起租租约义务合计~$1.7万亿（MSFT $3290亿, AMZN $1370亿, GOOGL $850亿）。'},
+     a:{en:'This is the funding-model inflection: capex no longer covered by operations, now funded by debt and equity issuance. For DC REITs, hyperscaler tenants paying from raised capital is a second-order credit risk.',zh:'这是融资模式的拐点：capex不再由经营现金流覆盖，转由债务与股权发行资助。对DC REIT而言，靠增发资本付租的超大规模租户构成二阶信用风险。'},
+     mood:'bearish'},
+    {d:'Aug 26',cat:'earnings',
+     src:'NVIDIA IR',srcUrl:'https://investor.nvidia.com/',
+     t:{en:'NVIDIA Q2 FY27: Revenue $96.2B (+106%), Data Center $89.0B, Q3 Guide $108B',zh:'NVIDIA Q2 FY27: 营收$962亿 (+106%), 数据中心$890亿, Q3指引$1080亿'},
+     s:{en:'NVIDIA reported record revenue of $96.2B (+106% YoY) with data center at $89.0B. Q3 guidance of $108B, but gross margin troughs at 71-72% in Q4. Supply commitments total $279B. AWS alone added 2M GPUs. NVIDIA warned AI server growth slows to +15% in 2027 amid memory constraints.',zh:'NVIDIA营收创纪录$962亿 (+106%同比)，数据中心$890亿。Q3指引$1080亿，但Q4毛利率将下探至71-72%谷底。供应承诺总计$2790亿。仅AWS就新增200万GPU。NVIDIA警告因存储约束，2027年AI服务器增速放缓至+15%。'},
+     a:{en:'Demand still hypergrowth, but the GM trough (72%→71%) and the memory-constrained 2027 outlook show the bottleneck shifting from GPUs to DRAM/HBM — bullish for memory, a margin risk for NVIDIA.',zh:'需求仍超高速增长，但毛利率谷底（72%→71%）与受存储约束的2027年展望显示瓶颈从GPU转向DRAM/HBM — 利好存储，对NVIDIA是利润率风险。'},
+     mood:'bullish'},
     {d:'Jul 23',cat:'earnings',
      src:'Bloomberg',srcUrl:'https://www.bloomberg.com/',
      t:{en:'Oracle Lays Off 21,000 (13% Workforce) to Free AI Budget — AI Bet Stumbles, Stock Down 38% YoY',zh:'Oracle 裁员 21,000人(13%员工)释放AI预算 — AI赌局受挫, 股价一年跌38%'},
@@ -2079,36 +2141,6 @@ function drawIntel(){
      t:{en:'SK Hynix Raises $26.5B in Largest Foreign IPO in US History',zh:'SK海力士募资$265亿，创美国史上最大外国公司IPO纪录'},
      s:{en:'SK Hynix listed on Nasdaq as SKHY, raising $26.5B via ADR at $158.14/share. Shares surged 17% on debut. Market cap ~$1.15T. Proceeds for new Yeoju fab construction.',zh:'SK海力士以SKHY代码在纳斯达克上市，ADR发行价$158.14，募资$265亿。首日大涨17%，市值约$1.15万亿。募资用于丽水新晶圆厂建设。'},
      a:{en:'Record-breaking IPO signals extreme investor appetite for AI memory exposure. Validates memory supercycle narrative. Watch for lock-up expiry pressure.',zh:'破纪录IPO显示投资者对AI存储标的的极端追捧。验证存储超级周期叙事。关注锁定期到期后的抛压。'},
-     mood:'bullish'},
-    {d:'Jul 3',cat:'analysis',
-     src:'SemiAnalysis',srcUrl:'https://semianalysis.com/',
-     t:{en:'SemiAnalysis: Meta Compute Expansion Accelerating, 2027 Capex "Astonishingly High"',zh:'SemiAnalysis：Meta算力扩张加速，2027年capex"高到令人震惊"'},
-     s:{en:'SemiAnalysis rebutted market oversupply fears. Meta contracted 5GW+ in H1 2026 alone, nearly 10GW total since 2024. Four monetization paths: MSL frontier models, RecSys 10x expansion, Bedrock-style Claude API, and SpaceX-model premium short-term leasing.',zh:'SemiAnalysis反驳市场过剩恐慌。Meta仅2026上半年就签约5GW+，自2024年至今累计近10GW。四条变现路径：MSL前沿模型、RecSys扩容10x、Bedrock模式Claude API、SpaceX模式高端短期租赁。'},
-     a:{en:'Key contrarian signal. Meta is not dumping capacity — it\'s creating optionality. "CFO\'s dream": every GW has multiple high-value outlets. Neocloud impact: Meta is RPO growth source, not competitor.',zh:'关键逆向信号。Meta不是在抛售产能——而是在创造期权性。"CFO的梦"：每GW都有多个高价值出口。Neocloud影响：Meta是RPO增长来源，非竞争对手。'},
-     mood:'bullish'},
-    {d:'Jul 7',cat:'earnings',
-     src:'Samsung IR',srcUrl:'https://www.samsung.com/semiconductor/',
-     t:{en:'Samsung Q2 Operating Profit ₩89.4T (+1810% YoY) — Memory Supercycle Confirmed',zh:'三星Q2营业利润89.4万亿韩元(+1810%) — 存储超级周期确认'},
-     s:{en:'Samsung Q2 preliminary results: revenue ₩171T (+133% YoY), operating profit ₩89.4T (+1810%). Single-quarter profit exceeds entire 2025 (₩43.6T). Stocks fell on the news — classic "sell the news" pattern.',zh:'三星Q2初步业绩：营收171万亿韩元(+133%)，营业利润89.4万亿韩元(+1810%)。单季利润超过2025全年(43.6万亿)。股价反跌——典型"利好出尽"。'},
-     a:{en:'Earnings confirm memory supercycle. But stock reaction shows price surge already priced in. Key tension: capex-peak fear not yet priced out. Full report July 30.',zh:'业绩确认存储超级周期。但股价反应表明涨价预期已price in。核心矛盾：capex见顶恐惧尚未price out。完整财报7月30日。'},
-     mood:'neutral'},
-    {d:'Jul 8',cat:'macro',
-     src:'Bloomberg',srcUrl:'https://www.bloomberg.com/',
-     t:{en:'Amazon $25B Bond Triggers AI Debt Market Selloff',zh:'亚马逊$250亿发债触发AI债券市场全线抛售'},
-     s:{en:'Amazon issued $25B in bonds, the largest corporate debt sale of 2026. AI bond spreads widened 7-13bps across the board. 2026 cumulative AI bond issuance now $89B+. H1 total: $2,360B (+357% YoY).',zh:'亚马逊发行$250亿债券，2026年最大企业债。AI债券利差全线扩大7-13bps。2026年累计AI债券发行$890亿+。H1总计$2360亿(+357% YoY)。'},
-     a:{en:'Bond market digesting AI debt at scale is the new risk frontier. If demand continues to halve vs March levels, refinancing costs rise and capex sustainability questioned.',zh:'债券市场大规模消化AI债务是新的风险前沿。若认购热度持续腰斩，再融资成本上升，capex可持续性将受质疑。'},
-     mood:'bearish'},
-    {d:'Jul 5',cat:'dc_deal',
-     src:'Financial Times',srcUrl:'https://www.ft.com/',
-     t:{en:'Blackstone Retreat: QTS $100B+ Digital Gateway Project Terminated',zh:'黑石撤退：QTS千亿美元Digital Gateway项目终结'},
-     s:{en:'Blackstone killed its largest-ever DC campus project (2,100 acres, $100B+ planned). Sold 3 Virginia DCs for $3.5B two days earlier. PE giant shrinking AI infrastructure exposure.',zh:'黑石终止了其有史以来最大的DC园区项目(2100英亩，千亿美元规划)。两天前$35亿售出弗吉尼亚3处DC。PE巨头收缩AI基建敞口。'},
-     a:{en:'Bearish signal for US DC expansion. Contrasts with Asian/Japan expansion. Suggests institutional investors see US regulatory/moratorium risk as structural, not temporary.',zh:'对美国DC扩张利空。与亚洲/日本扩张形成对比。表明机构投资者认为美国监管/禁建风险是结构性的，非暂时性。'},
-     mood:'bearish'},
-    {d:'Jul 5',cat:'dc_deal',
-     src:'Anthropic',srcUrl:'https://www.anthropic.com/',
-     t:{en:'Anthropic Plans $15B 1.4GW Data Center in Australia',zh:'Anthropic计划在澳洲建设$150亿1.4GW数据中心'},
-     s:{en:'Largest AI infrastructure investment in the Southern Hemisphere. 1GW expected online by end 2026. Follows $19B Kentucky + $15B Australia DC announcements earlier.',zh:'南半球最大AI基建投资。2026年底前启用1GW。继此前$190亿肯塔基+$150亿澳洲DC公告之后。'},
-     a:{en:'AI companies bypassing traditional REITs and building directly. Signals: (1) demand is real, (2) existing DC supply insufficient, (3) Anthropic has cash/compute confidence.',zh:'AI公司绕过传统REIT直接建设。信号：(1)需求真实，(2)现有DC供给不足，(3)Anthropic对现金/算力有信心。'},
      mood:'bullish'}
   ];
   const catLabels={
