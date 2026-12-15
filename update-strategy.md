@@ -159,3 +159,4 @@ view.dxtools.top/
 | 2026-07-05 | 1.2 | 新增P/FFO估值、投资建议 |
 | 2026-07-05 | 3.0 | 合并index+market为dashboard.html，中英切换，D3动画，Logip风格 |
 | 2026-07-06 | 1.3 | QTS Digital Gateway细节更新：千亿美元规模，2100英亩，黑石连番撤退引发收缩敞口质疑 |
+| 2026-12-15 | 3.1 | 距上期61天刷新：Q3财报确认融资模式拐点（三家FCF转负、微软下调capex）；信用市场报警（CDS/SPV票息/回购降83%）；纳指单周-10.4%、Anthropic $810亿IPO成抛售信号；NVIDIA Q3破千亿+黄仁勋辞任；存储NAND转跌/HBM ASP+121%；欧洲反DC抗议全球化+Nscale停工。情绪58→42，风险维持9/10 |

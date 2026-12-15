@@ -1,124 +1,356 @@
 {
   "meta": {
-    "last_updated": "2026-10-15",
-    "version": "3.0",
+    "last_updated": "2026-12-15",
+    "version": "3.1",
     "update_frequency": "weekly",
-    "investment_stance": "Underweight Data Center REITs & Memory — Funding-Model Risk Rising",
-    "rationale": "9-CSP 2026 capex上调至$8867亿(+90% YoY), 但FCF同步恶化: Alphabet Q2 FCF首次转负(-$59亿), Amazon H1 -$270亿, 表外未起租义务激增至~$1.7万亿(微软$3291亿一年3.5x). 存储4Q26合约价DRAM +10-15%/NAND +15-20%续涨, 美光毛利率87%创纪录, 但NVIDIA警告2027 AI服务器涨价15%+. 禁建令规模远超此前统计: 1291项地方禁令/47州(mjbommar)、871项(AI GridWatch), 联邦Ratepayer Protection Act众议院417-3通过. Anthropic递交IPO申报($5180亿+承诺), 字节$296亿银团贷款. 10月下旬Q3财报周(Alphabet/MSFT/META/AMZN)将验证FCF与capex指引 — 短期决定方向",
+    "investment_stance": "Underweight Data Center REITs & Memory — Credit & Funding-Model Risk Realized",
+    "rationale": "Q3财报确认融资模式拐点: 亚马逊/谷歌/Meta三家单季FCF集体转负(AMZN Q3 -$350亿·LTM -$424亿, GOOGL -$90亿, META -$21亿), 微软仍+$186亿; 微软成为首家下调指引者(日历2026 $1750亿→$1700亿, 因第三方产能交付延迟); 四大Q3 capex合计~$2030亿(+84% YoY), 全年指引~$7300亿. 信用市场发出警报: 美联储理事Barr称7家AI企业表内债务2026年底超$8000亿, 美银测算合并FCF 2025 $2040亿→2026接近0→2027 -$1310亿, 表外未起租承诺逼近$2万亿, Oracle CDS一度261bp(违约概率>20%), CoreWeave债收益率15-16%, 标普将Meta展望调为负面; 11月纳指单周-10.4%(2020年3月来最大)后Anthropic 以$83上市(募资$810亿史上最大IPO, 估值$1.27万亿, 首日+17%)却成为抛售信号, 上市日标普蒸发$1.3万亿. NVIDIA Q3 FY27营收$1158亿(+103%)首破千亿·DC $1076亿(+110%)·Q4指引$1300亿, 但黄仁勋11/12辞任CEO、股价较10月高点-35%; 存储4Q26 DRAM +10-15%但NAND下调至+8-13%, 1Q27 NAND转跌0-5%, 2027 HBM ASP +121%. 供给端阻力全球化: 欧洲15国90场反DC抗议, 微软退出英国项目, Nscale 12/9暂停$450亿Monarch项目, 美国Q1/Q2共120个/$1980亿项目受阻. 风险维持9/10, 情绪58→42.",
     "scores": {
       "capital_inflow": 9,
       "capital_inflow_max": 10,
       "risk_level": 9,
       "risk_max": 10,
-      "market_sentiment": 58,
+      "market_sentiment": 42,
       "sentiment_max": 100,
-      "note": "inflow维持9(7家LTM $657B capex加速+IPO/贷款新资本); risk 8→9(FCF恶化+未起租义务激增+禁令数字大修+联邦立法突破); sentiment 65→58(存储涨价被FCF/融资担忧对冲)"
+      "note": "inflow维持9(Q3四大capex ~$2030亿+84% YoY, Anthropic IPO募资$810亿, 全年指引~$7300亿); risk维持9(FCF集体转负+表外承诺逼近$2万亿+CDS/债收益率飙升+Nscale停工, 但无新增红色违约事件); sentiment 58→42(11月纳指单周-10.4%、IPO成抛售信号、黄仁勋辞任、NAND转跌预期)"
     },
     "update_log": [
-      { "date": "2026-07-05", "version": "1.0", "note": "初始基线建立" },
-      { "date": "2026-07-05", "version": "1.1", "note": "第一次周更新: Meta算力出售、禁令潮爆发、Capex上调至8300亿、利用率下降" },
-      { "date": "2026-07-05", "version": "1.2", "note": "新增P/FFO估值数据、投资建议、大盘可视化v2.0" },
-      { "date": "2026-07-06", "version": "1.3", "note": "QTS Digital Gateway细节更新: 千亿美元规模, 2100英亩, Compass 5月撤出" },
-      { "date": "2026-07-07", "version": "1.4", "note": "Meta Compute正式落地, CoreWeave欧洲债券成功发行, 软银法国850亿美元项目, Alphabet 800亿美元融资" },
-      { "date": "2026-07-07", "version": "1.5", "note": "三星Q2业绩指引: 营业利润89.4万亿韩元(+1810%), 存储超级周期确认" },
-      { "date": "2026-07-08", "version": "1.6", "note": "亚马逊250亿美元发债引发AI债券抛售, AI债券H1总规模2360亿美元(+357% YoY)" },
-      { "date": "2026-07-09", "version": "1.7", "note": "Anthropic肯塔基$190亿租约, 澳洲$150亿1.4GW计划, 黑石日本$300亿" },
-      { "date": "2026-07-11", "version": "1.8", "note": "SK海力士纳斯达克上市(SKHY)募资$265亿创纪录, 首日+17%; 新增情报源tab" },
-      { "date": "2026-07-15", "version": "1.9", "note": "纽约州全面暂停新DC建设; Meta路易斯安那$500亿DC; TSMC 6月营收+68%" },
-      { "date": "2026-07-15", "version": "2.0", "note": "美联储主席沃什警告AI存储芯片产能过剩, 亚洲半导体暴跌KOSPI触发sidecar" },
-      { "date": "2026-07-24", "version": "2.1", "note": "Q2财报季: Alphabet capex上调至$85B, AI隐藏债务$1.65万亿, 142场DC抗议42州" },
-      { "date": "2026-07-26", "version": "2.2", "note": "Oracle裁员21000人, Z.ai 1GW纯国产芯片DC, Redfin民调7成反对, 韩国PIPC罚OpenAI, AMD MI455X" },
-      { "date": "2026-10-15", "version": "3.0", "note": "重大刷新(距上期81天). Capex: TrendForce九大CSP上调至$8867亿(+90%), 2027E ~$1.3万亿; 高盛2026全球AI投资破$1万亿. FCF恶化: Alphabet Q2 FCF首次转负-$59亿+拟$900亿增发(伯克希尔$100亿), Amazon H1 -$270亿, Meta -81%; 未起租义务MSFT $3291亿(3.5x)/AMZN $1370亿/GOOGL $850亿, backlog ~$1.7万亿. 存储: 4Q26 DRAM +10-15%/NAND +15-20%, 交期20周; 美光FQ4 $542亿/GM87%; 三星Q3营业利润首破100万亿韩元; NVIDIA警告2027 AI服务器+15%+. NVIDIA Q2 FY27 $962亿(DC $890亿), Q3指引$1080亿, 供应承诺$2790亿. 禁令大修: mjbommar 1291项/47州(1063生效), AI GridWatch 871项/49州(710生效); 联邦Ratepayer Protection Act众议院417-3通过; NY EO62/TX停止并网/OR冻结州土地. 中国: 阿里Q2 capex ¥676.8亿(+75%), 腾讯¥527.8亿(+176%), 字节年度¥2000亿+. 新资本: Anthropic IPO申报($5180亿+承诺), 字节$296亿银团贷款, Crusoe $309亿Series F. REIT: EQIX $1047/$1030亿, DLR $184.65/$680亿, CRWV $85/backlog $1040亿." }
+      {
+        "date": "2026-07-05",
+        "version": "1.0",
+        "note": "初始基线建立"
+      },
+      {
+        "date": "2026-07-05",
+        "version": "1.1",
+        "note": "第一次周更新: Meta算力出售、禁令潮爆发、Capex上调至8300亿、利用率下降"
+      },
+      {
+        "date": "2026-07-05",
+        "version": "1.2",
+        "note": "新增P/FFO估值数据、投资建议、大盘可视化v2.0"
+      },
+      {
+        "date": "2026-07-06",
+        "version": "1.3",
+        "note": "QTS Digital Gateway细节更新: 千亿美元规模, 2100英亩, Compass 5月撤出"
+      },
+      {
+        "date": "2026-07-07",
+        "version": "1.4",
+        "note": "Meta Compute正式落地, CoreWeave欧洲债券成功发行, 软银法国850亿美元项目, Alphabet 800亿美元融资"
+      },
+      {
+        "date": "2026-07-07",
+        "version": "1.5",
+        "note": "三星Q2业绩指引: 营业利润89.4万亿韩元(+1810%), 存储超级周期确认"
+      },
+      {
+        "date": "2026-07-08",
+        "version": "1.6",
+        "note": "亚马逊250亿美元发债引发AI债券抛售, AI债券H1总规模2360亿美元(+357% YoY)"
+      },
+      {
+        "date": "2026-07-09",
+        "version": "1.7",
+        "note": "Anthropic肯塔基$190亿租约, 澳洲$150亿1.4GW计划, 黑石日本$300亿"
+      },
+      {
+        "date": "2026-07-11",
+        "version": "1.8",
+        "note": "SK海力士纳斯达克上市(SKHY)募资$265亿创纪录, 首日+17%; 新增情报源tab"
+      },
+      {
+        "date": "2026-07-15",
+        "version": "1.9",
+        "note": "纽约州全面暂停新DC建设; Meta路易斯安那$500亿DC; TSMC 6月营收+68%"
+      },
+      {
+        "date": "2026-07-15",
+        "version": "2.0",
+        "note": "美联储主席沃什警告AI存储芯片产能过剩, 亚洲半导体暴跌KOSPI触发sidecar"
+      },
+      {
+        "date": "2026-07-24",
+        "version": "2.1",
+        "note": "Q2财报季: Alphabet capex上调至$85B, AI隐藏债务$1.65万亿, 142场DC抗议42州"
+      },
+      {
+        "date": "2026-07-26",
+        "version": "2.2",
+        "note": "Oracle裁员21000人, Z.ai 1GW纯国产芯片DC, Redfin民调7成反对, 韩国PIPC罚OpenAI, AMD MI455X"
+      },
+      {
+        "date": "2026-10-15",
+        "version": "3.0",
+        "note": "重大刷新(距上期81天). Capex: TrendForce九大CSP上调至$8867亿(+90%), 2027E ~$1.3万亿; 高盛2026全球AI投资破$1万亿. FCF恶化: Alphabet Q2 FCF首次转负-$59亿+拟$900亿增发(伯克希尔$100亿), Amazon H1 -$270亿, Meta -81%; 未起租义务MSFT $3291亿(3.5x)/AMZN $1370亿/GOOGL $850亿, backlog ~$1.7万亿. 存储: 4Q26 DRAM +10-15%/NAND +15-20%, 交期20周; 美光FQ4 $542亿/GM87%; 三星Q3营业利润首破100万亿韩元; NVIDIA警告2027 AI服务器+15%+. NVIDIA Q2 FY27 $962亿(DC $890亿), Q3指引$1080亿, 供应承诺$2790亿. 禁令大修: mjbommar 1291项/47州(1063生效), AI GridWatch 871项/49州(710生效); 联邦Ratepayer Protection Act众议院417-3通过; NY EO62/TX停止并网/OR冻结州土地. 中国: 阿里Q2 capex ¥676.8亿(+75%), 腾讯¥527.8亿(+176%), 字节年度¥2000亿+. 新资本: Anthropic IPO申报($5180亿+承诺), 字节$296亿银团贷款, Crusoe $309亿Series F. REIT: EQIX $1047/$1030亿, DLR $184.65/$680亿, CRWV $85/backlog $1040亿."
+      },
+      {
+        "date": "2026-12-15",
+        "version": "3.1",
+        "note": "Q3财报确认周(距上期61天). FCF: AMZN Q3 -$350亿/LTM -$424亿, GOOGL -$90亿, META -$21亿, MSFT +$186亿; 微软下调日历2026 capex $1750亿→$1700亿(首家下修, 交付延迟所致); 四大Q3 capex合计~$2030亿(+84%), 全年~$7300亿. 信用: Fed Barr 7家债务>$8000亿, 美银FCF 2027 -$1310亿, 表外承诺~$2万亿, ORCL CDS 261bp, CRWV债15-16%, 标普Meta展望负面, 五巨头回购降83%. 市场: 纳指单周-10.4%(2020来最大), 11/20标普蒸发$1.3万亿. Anthropic 11/19上市$83(募$810亿/估值$1.27万亿/首日+17%)成抛售信号; OpenAI估值降至$1.25万亿. NVIDIA Q3 FY27 $1158亿(+103%)/DC $1076亿(+110%)/Q4指引$1300亿, 黄仁勋11/12辞任CEO、股价-35%. 存储: 4Q26 DRAM +10-15%/NAND下调至+8-13%, 1Q27 DRAM +3-8%/NAND -0-5%, 2027 HBM ASP +121%, 10月韩国存储出口$501亿(+360%), NAND现货-26.8%, 美光FY26 capex $307亿. REIT: EQIX $986/P-FFO 26.7x, DLR $161/P-FFO 18.6x. 供给阻力: 欧洲15国90场抗议, Nscale停工$450亿项目, 微软退英国Lavton, Q1/Q2 120项目受阻. 评分: inflow 9, risk 9, sentiment 58→42."
+      }
     ]
   },
   "capital_inflow": {
     "hyperscaler_capex": {
       "label": "超大规模厂商 AI Capex (2026 全年指引)",
-      "value": 7450,
+      "value": 7300,
       "unit": "亿美元",
-      "yoy_change": "+85%",
+      "yoy_change": "+84%",
       "trend": "strong_inflow",
       "details": {
-        "amazon": { "value": 2200, "note": "~$2200亿 (最激进, AWS 40%+增速)" },
-        "google": { "value": 2050, "note": "$1950-2050亿" },
-        "microsoft": { "value": 1750, "note": "~$1750亿" },
-        "meta": { "value": 1450, "note": "$1300-1450亿" }
+        "amazon": {
+          "value": 2200,
+          "note": "维持$2200亿指引; Q3单季$759亿(+122%), AWS +39%创5年最快"
+        },
+        "google": {
+          "value": 2000,
+          "note": "$1950-2050亿维持; Q3单季$514亿(+114%), Google Cloud +103%"
+        },
+        "microsoft": {
+          "value": 1700,
+          "note": "日历2026从$1750亿下调至$1700亿(第三方产能交付延迟); Q3 $452亿; 2027H1重新加速"
+        },
+        "meta": {
+          "value": 1400,
+          "note": "$1350-1450亿收窄; Q3 $349亿(+80%); 另披露$950亿融资计划"
+        }
       },
-      "nine_csp_total": { "value": 8867, "unit": "亿美元", "yoy": "+90%", "note": "含中系字节/腾讯/阿里/百度", "source": "TrendForce 2026-08", "forecast_2027": "~13000亿美元" },
-      "supercycle_7_firms": { "value": 6570, "unit": "亿美元", "note": "七大AI基建厂商LTM capex, 单季$2140亿, 全部上调或维持指引", "source": "Supercycle Buildout Tracker 2026-09" },
-      "source": "TrendForce / Supercycle / Regards of Wallstreet / Q3财报",
+      "nine_csp_total": {
+        "value": 8867,
+        "unit": "亿美元",
+        "yoy": "+90%",
+        "note": "含中系字节/腾讯/阿里/百度; Q3后四大指引合计略降至~$7300亿, 九大CSP口径维持$8867亿",
+        "source": "TrendForce 2026-08",
+        "forecast_2027": "~13000亿美元"
+      },
+      "supercycle_7_firms": {
+        "value": 6570,
+        "unit": "亿美元",
+        "note": "Q3四大capex合计~$2030亿(+84% YoY), 指引整体维持但微软首现下修",
+        "source": "Supercycle Buildout Tracker 2026-09"
+      },
+      "source": "TrendForce / 各公司Q3财报(2026-10) / Walnut / Alpha Agentic",
       "source_url": "https://www.regardsofwallstreet.com/data/capex",
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15"
     },
     "goldman_sachs_forecast": {
       "label": "高盛 2026 全球 AI 投资预测",
       "current_forecast": 10000,
       "unit": "亿美元",
-      "note": "2026年全球AI投资突破$1万亿, 美国~$6000亿占近六成",
+      "note": "2026年全球AI投资突破$1万亿; 标普预计六大云厂2027 capex达$1.3万亿(2025近3倍); 欧洲央行估2030累计$5.5万亿",
       "trend": "strong_inflow",
       "source": "Goldman Sachs 2026-08",
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15"
     },
     "spv_financing": {
       "label": "SPV/结构化融资总规模",
       "value": 1700,
       "unit": "亿美元",
       "trend": "inflow",
-      "note": "backlog口径的AI基建已签约未交付合同 ~$1.7万亿",
+      "note": "表外/结构化融资敞口~$1.7万亿backlog; 美银: 项目融资自2025-08筹集约$2150亿债务(占30%), SPV债票息比直接债高40-130bp; 循环融资: 股权投资~$3000亿→AI公司算力承诺~$1.4万亿→叠加债务~$6500亿",
       "key_deals": [
-        { "company": "Meta", "amount": 300, "spv_name": "Beignet Investor", "partner": "Blue Owl Capital" },
-        { "company": "Anthropic", "amount": 5180, "note": "IPO申报, 承诺投资超$5180亿算力/基建", "date": "2026-10" },
-        { "company": "ByteDance", "amount": 296, "note": "银团贷款$296亿(2026-09), 全球今年最大科技银团", "date": "2026-09" },
-        { "company": "Crusoe", "amount": 309, "note": "Series F $309亿", "date": "2026-10" }
+        {
+          "company": "Anthropic",
+          "amount": 810,
+          "note": "IPO募资$810亿(史上最大), 估值$1.27万亿, 11/19上市",
+          "date": "2026-11"
+        },
+        {
+          "company": "Meta",
+          "amount": 300,
+          "spv_name": "Beignet Investor",
+          "partner": "Blue Owl Capital"
+        },
+        {
+          "company": "ByteDance",
+          "amount": 296,
+          "note": "银团贷款$296亿, 全球今年最大科技银团",
+          "date": "2026-09"
+        },
+        {
+          "company": "Crusoe",
+          "amount": 309,
+          "note": "Series F $309亿",
+          "date": "2026-10"
+        }
       ],
       "latest_deals": [
-        { "company": "Anthropic", "deal": "递交IPO申报", "date": "2026-10", "note": "$5180亿+承诺投资, AI基建史上最大资本市场融资" },
-        { "company": "ByteDance", "deal": "$296亿银团贷款", "date": "2026-09", "note": "中资银行牵头, 支撑capex ¥2000亿+" },
-        { "company": "Crusoe", "deal": "$309亿 Series F", "date": "2026-10", "note": "Neocloud新贵巨额融资" },
-        { "company": "Alphabet", "deal": "$900亿股权增发 + 伯克希尔认购$100亿", "date": "2026-10", "note": "对冲FCF转负" }
+        {
+          "company": "Anthropic",
+          "deal": "IPO上市 募资$810亿",
+          "date": "2026-11-19",
+          "note": "$83发行价(高于$70-78区间), 估值$1.27万亿, 首日+17%; 但成市场抛售信号"
+        },
+        {
+          "company": "Amazon",
+          "deal": "$800亿融资安排(硬件抵押)",
+          "date": "2026-10",
+          "note": "加7月$250亿美债、9月首次英镑债, 填补FCF缺口"
+        },
+        {
+          "company": "Nscale",
+          "deal": "暂停$450亿Monarch项目",
+          "date": "2026-12-09",
+          "note": "融资推迟至2027Q1, IPO推迟, 退出$16.5亿收购 — 资本端对DC模式重估"
+        },
+        {
+          "company": "Meta",
+          "deal": "$950亿融资计划",
+          "date": "2026-10",
+          "note": "首次转向外部市场为AI募资, 标普展望调负面"
+        }
       ],
       "source": "FT / PitchBook / Bloomberg / 财联社",
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15"
     },
     "new_capital_entry": {
       "label": "新资本入场",
       "trend": "strong_inflow",
       "deals": [
-        { "investor": "Anthropic资本市场", "amount": 5180, "unit": "亿美元(承诺)", "target": "IPO申报 — 算力/DC承诺投资", "date": "2026-10" },
-        { "investor": "字节跳动银团", "amount": 296, "unit": "亿美元", "target": "科技银团贷款(支撑AI capex)", "date": "2026-09" },
-        { "investor": "Crusoe", "amount": 309, "unit": "亿美元", "target": "Series F — Neocloud扩张", "date": "2026-10" },
-        { "investor": "伯克希尔哈撒韦", "amount": 100, "unit": "亿美元", "target": "Alphabet $900亿增发中的份额", "date": "2026-10" },
-        { "investor": "亚马逊", "amount": 2200, "unit": "亿美元(2026 capex)", "target": "AWS扩容, 供应承诺强劲", "date": "2026" },
-        { "investor": "AWS/NVIDIA", "amount": null, "note": "AWS接收200万+GPU (2026-08)", "date": "2026-08" },
-        { "investor": "沙特PIF/HUMAIN", "amount": 9300, "unit": "亿美元(PIF背书)", "target": "Hexagon 480MW数据中心", "date": "2026-03" },
-        { "investor": "软银", "amount": 850, "unit": "亿美元", "target": "法国北部5GW AI数据中心", "date": "2026-07" },
-        { "investor": "AirTrunk/Blackstone", "amount": 210, "unit": "亿美元", "target": "印度马哈拉施特拉邦 3GW 数据中心", "date": "2026-07" },
-        { "investor": "Meta", "amount": 500, "unit": "亿美元", "target": "路易斯安那州数据中心", "date": "2026-07" },
-        { "investor": "阿里/腾讯(中国)", "amount": 1200, "unit": "亿人民币(Q2合计capex)", "target": "中国AI资本开支加速", "date": "2026-08", "note": "阿里¥676.8亿(+75%), 腾讯¥527.8亿(+176%)" }
+        {
+          "investor": "Anthropic IPO",
+          "amount": 810,
+          "unit": "亿美元(募资)",
+          "target": "史上最大IPO, 估值$1.27万亿",
+          "date": "2026-11"
+        },
+        {
+          "investor": "亚马逊",
+          "amount": 800,
+          "unit": "亿美元(融资安排)",
+          "target": "以所购硬件担保, 填补capex缺口",
+          "date": "2026-10"
+        },
+        {
+          "investor": "Crusoe",
+          "amount": 309,
+          "unit": "亿美元",
+          "target": "Series F — Neocloud扩张",
+          "date": "2026-10"
+        },
+        {
+          "investor": "字节跳动银团",
+          "amount": 296,
+          "unit": "亿美元",
+          "target": "科技银团贷款(支撑AI capex)",
+          "date": "2026-09"
+        },
+        {
+          "investor": "伯克希尔哈撒韦",
+          "amount": 100,
+          "unit": "亿美元",
+          "target": "Alphabet $900亿增发中的份额",
+          "date": "2026-10"
+        },
+        {
+          "investor": "沙特PIF/HUMAIN",
+          "amount": 9300,
+          "unit": "亿美元(PIF背书)",
+          "target": "Hexagon 480MW数据中心",
+          "date": "2026-03"
+        },
+        {
+          "investor": "软银",
+          "amount": 850,
+          "unit": "亿美元",
+          "target": "法国北部5GW AI数据中心",
+          "date": "2026-07"
+        },
+        {
+          "investor": "AirTrunk/Blackstone",
+          "amount": 210,
+          "unit": "亿美元",
+          "target": "印度马哈拉施特拉邦 3GW",
+          "date": "2026-07"
+        },
+        {
+          "investor": "阿里/腾讯(中国)",
+          "amount": 1200,
+          "unit": "亿人民币(Q2合计capex)",
+          "target": "中国AI资本开支加速",
+          "date": "2026-08"
+        }
       ],
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15"
     },
     "datacenter_reit": {
       "label": "数据中心 REIT 表现",
-      "trend": "positive",
+      "trend": "mixed_high_valuation",
       "stocks": [
-        { "ticker": "EQIX", "name": "Equinix", "price": 1047, "market_cap_bn": 103, "p_affo": 24, "hist_avg_p_affo": 16, "deviation_pct": "+50%", "latest_news": "P-AFFO ~24x, 估值仍高于历史均值" },
-        { "ticker": "DLR", "name": "Digital Realty", "price": 184.65, "market_cap_bn": 68, "p_ffo": 22, "hist_avg_p_ffo": 16, "deviation_pct": "+38%", "latest_news": "P-FFO ~22x" },
-        { "ticker": "CRWV", "name": "CoreWeave", "price": 85, "backlog_bn": 104, "p_affo": "N/M (negative FCF)", "rating": "Speculative/Avoid", "latest_news": "backlog $1040亿, 股价较峰值回落" },
-        { "ticker": "NBIS", "name": "Nebius", "price": 231.88, "latest_news": "Neocloud新贵持续受追捧" }
+        {
+          "ticker": "EQIX",
+          "name": "Equinix",
+          "price": 985.81,
+          "market_cap_bn": 97.6,
+          "p_affo": 26.7,
+          "hist_avg_p_affo": 16,
+          "deviation_pct": "+67%",
+          "latest_news": "P/FFO 26.7x(2026E), FCF收益率-2.6%, 1Y +31%; 模型公允价值仅$447"
+        },
+        {
+          "ticker": "DLR",
+          "name": "Digital Realty",
+          "price": 160.88,
+          "market_cap_bn": 60.9,
+          "p_ffo": 18.6,
+          "hist_avg_p_ffo": 16,
+          "deviation_pct": "+16%",
+          "latest_news": "P/FFO 18.6x(2026E), forward P/E 59.8x"
+        },
+        {
+          "ticker": "CRWV",
+          "name": "CoreWeave",
+          "price": null,
+          "backlog_bn": 104,
+          "p_affo": "N/M (negative FCF)",
+          "rating": "Speculative/Avoid",
+          "latest_news": "债券收益率10月中旬冲15-16%, 上周仍14.8% — 违约风险定价飙升"
+        },
+        {
+          "ticker": "NBIS",
+          "name": "Nebius",
+          "price": null,
+          "latest_news": "Neocloud信用风险随板块重估"
+        }
       ],
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15"
     },
     "apac_expansion": {
       "label": "亚太/中东扩张",
       "trend": "strong_inflow",
       "regions": [
-        { "region": "日本", "status": "全球第三大数据中心市场", "key_deals": "DigitalBridge收购NEC资产, Ares 24亿美元基金" },
-        { "region": "东南亚", "status": "快速扩张", "key_deals": "Bridge Data Centres 700MW (马来/泰国), 阿里云马来西亚新区域" },
-        { "region": "中东", "status": "主权基金主导", "key_deals": "GCC AI数据中心投资2026年超50亿美元; Stargate UAE加速" },
-        { "region": "中国", "status": "资本开支加速", "key_deals": "阿里Q2 capex ¥676.8亿(+75%), 腾讯¥527.8亿(+176%), 字节年度¥2000亿+" },
-        { "region": "印度", "status": "巨额入场", "key_deals": "AirTrunk/Blackstone $210亿 3GW" },
-        { "region": "欧洲", "status": "大规模扩张", "key_deals": "软银法国5GW $850亿, DC01UK £40亿获批" }
+        {
+          "region": "日本",
+          "status": "全球第三大数据中心市场",
+          "key_deals": "DigitalBridge收购NEC资产, Ares 24亿美元基金"
+        },
+        {
+          "region": "东南亚",
+          "status": "快速扩张",
+          "key_deals": "Bridge Data Centres 700MW (马来/泰国), 阿里云马来西亚新区域"
+        },
+        {
+          "region": "中东",
+          "status": "主权基金主导",
+          "key_deals": "GCC AI数据中心投资2026年超50亿美元; Stargate UAE加速"
+        },
+        {
+          "region": "中国",
+          "status": "资本开支加速",
+          "key_deals": "阿里Q2 capex ¥676.8亿(+75%), 腾讯¥527.8亿(+176%), 字节年度¥2000亿+"
+        },
+        {
+          "region": "印度",
+          "status": "巨额入场",
+          "key_deals": "AirTrunk/Blackstone $210亿 3GW"
+        },
+        {
+          "region": "欧洲",
+          "status": "大规模扩张",
+          "key_deals": "软银法国5GW $850亿, DC01UK £40亿获批"
+        }
       ],
       "last_verified": "2026-10-15"
     }
@@ -140,55 +372,83 @@
         "electricchoice_states": 46,
         "federal_action": "Ratepayer Protection Act 众议院 417-3 通过 — 首个联邦级行动, 限制利用税收优惠的DC获得联邦资金/合同",
         "notable_2026_actions": [
-          "纽约州 EO62 行政令",
-          "德州 Abbott 停止DC并网排队",
-          "俄勒冈州冻结州土地用于DC建设",
-          "加州蒙特雷帕克市 86%投票禁止DC (首个选民通过市级禁令)",
-          "纽约州 2026-07-15 全面暂停新DC建设"
+          "欧洲15国100+组织90场反DC抗议(11/6-7) — 首次跨区域抵制",
+          "微软退出英国埃塞克斯Lavton项目 — 供电推迟至2030年后",
+          "挪威Statnett暂停新增DC电网容量预留 + 建立许可制度",
+          "荷兰阿姆斯特丹2035年前暂停受理新大型DC申请",
+          "Nscale暂停西弗吉尼亚$450亿Monarch项目(12/9) — 融资推迟至2027Q1",
+          "纽约州 EO62 / 德州停止并网 / 俄勒冈冻结州土地",
+          "联邦Ratepayer Protection Act众议院417-3通过"
         ],
         "public_opposition_pct": 70
       },
       "notable_cases": [
-        "QTS Digital Gateway (Virginia, 2100+ acres, $1000亿+) - 彻底终止 (2026-07-02)",
-        "Blackstone $35亿出售北弗吉尼亚3处DC — PE收缩AI敞口",
-        "mjbommar开源库: 1291项地方禁令工具/47州, 1063项生效 — 远超此前305+统计",
-        "AI GridWatch: 871项行动/49州, 710项生效中",
-        "联邦: Ratepayer Protection Act 众议院417-3通过 (首个突破)",
-        "美国30万英亩AI输电走廊征地争议 (GA/WI强征民宅)"
+        "Nscale暂停西弗吉尼亚Monarch Compute($450亿Anthropic合同支撑), 12/9 — 资本端对DC商业模式重估",
+        "欧洲抗议致数百亿美元投资延迟/取消; STL Partners: 欧洲受影响$420亿, 美国$770亿",
+        "Data Center Watch: 美国Q1 75个/$1300亿、Q2 45个/$680亿项目被叫停或延期",
+        "微软退出英国Lavton项目; 谷歌芬兰Muhos项目刑事调查(10/29违反水法)",
+        "mjbommar开源库: 1291项地方禁令工具/47州, 1063项生效",
+        "AI GridWatch: 871项行动/49州, 710项生效中"
       ],
-      "counterpoint": "SemiAnalysis认为'半数取消'系信息误读,实际调整幅度仅1-5%; 危险在于禁令逐月累积的复利效应",
-      "source": "mjbommar GitHub / AI GridWatch / Electric Choice / Bloomberg",
-      "last_verified": "2026-10-15"
+      "counterpoint": "SemiAnalysis认为'半数取消'系信息误读,实际调整幅度仅1-5%; 但Nscale停工与欧洲政策收紧显示资本端与政治端压力已从警告转为实质行动",
+      "source": "mjbommar / AI GridWatch / Data Center Watch / STL Partners / 人民日报 / 财联社",
+      "last_verified": "2026-12-15"
     },
     "fcf_deterioration": {
       "label": "自由现金流恶化 (2026核心风险)",
       "risk_level": "critical",
       "trend": "escalating",
       "data": {
-        "alphabet_q2_fcf": "-$59亿 (首次为负)",
-        "amazon_h1_fcf": "-$270亿",
-        "meta_fcf": "-81% YoY",
-        "group_fcf_path": "FY25 $4000亿 → FY26 $3610亿 → FY27E $4200亿 (Evalueserve下修)",
-        "alphabet_raise": "$900亿股权增发, 伯克希尔认购$100亿",
-        "capex_vs_fcf": "capex增速远超FCF — MS/GOOGL/AMZN以新发债/增发填补缺口"
+        "amazon_q3_fcf": "-$350亿 (单季); LTM -$424亿, 连续三季经营现金流全投AI",
+        "alphabet_q3_fcf": "-$90亿 (Q3单季)",
+        "meta_q3_fcf": "-$21.2亿 (上年同期+$106亿)",
+        "microsoft_q3_fcf": "+$186亿 (唯一仍为正)",
+        "group_fcf_path": "美银: 合并FCF 2025 $2040亿 → 2026 接近0 → 2027E -$1310亿",
+        "sp_global_view": "标普: 6家超大云厂2026/2027均为负自由经营现金流, 到2029才修复",
+        "buyback_collapse": "五巨头前三季回购$818亿→$136亿(-83%), 股息+回购占经营现金流27.4%→9.3%(15年新低)",
+        "capex_vs_fcf": "UBS: 2026 capex达经营现金流100%(过去10年均值40%); AMZN 182%, GOOGL 121%"
       },
-      "implication": "超大规模厂商从'现金牛买算力'转向'融资买算力' — 融资成本与再融资窗口成为新风险变量",
-      "source": "Evalueserve / Reuters / FT / CNBC",
-      "last_verified": "2026-10-15"
+      "implication": "融资模式拐点已被Q3财报确认: 从'现金牛买算力'转向'举债/增发买算力', 史上最赚钱企业即将成净借款方",
+      "source": "Reuters / LSEG / 标普全球 / 美银 / UBS / 各公司Q3财报",
+      "last_verified": "2026-12-15"
     },
     "off_balance_sheet_obligations": {
       "label": "表外未起租数据中心义务",
       "risk_level": "critical",
       "trend": "escalating",
       "data": {
-        "microsoft": { "value": 3291, "unit": "亿美元", "note": "一年内3.5倍膨胀" },
-        "amazon": { "value": 1370, "unit": "亿美元" },
-        "alphabet": { "value": 850, "unit": "亿美元" },
-        "total_backlog": { "value": 17000, "unit": "亿美元", "note": "全行业已签约未交付合同~$1.7万亿" }
+        "microsoft": {
+          "value": 3291,
+          "unit": "亿美元",
+          "note": "一年内3.5倍膨胀"
+        },
+        "amazon": {
+          "value": 1370,
+          "unit": "亿美元"
+        },
+        "alphabet": {
+          "value": 850,
+          "unit": "亿美元"
+        },
+        "total_backlog": {
+          "value": 20000,
+          "unit": "亿美元",
+          "note": "高盛/摩根士丹利: 未起租租赁+采购承诺表外负债逼近$2万亿"
+        },
+        "oracle": {
+          "value": 2600,
+          "unit": "亿美元",
+          "note": "未起租承诺; 标普降至BBB-, CDS一度261bp隐含违约概率>20%"
+        },
+        "fed_barr": {
+          "value": 8000,
+          "unit": "亿美元+",
+          "note": "美联储理事Barr: 7家大型AI企业表内债务2026年底超$8000亿, 警告循环融资"
+        }
       },
-      "implication": "未起租义务=未来刚性支出承诺, 即使需求走弱也难砍掉 — 类似2008年表外风险的AI版本",
-      "source": "Evalueserve Hyperscalers Report 2026-09 / SEC filings",
-      "last_verified": "2026-10-15"
+      "implication": "未起租义务=未来刚性支出承诺, 即使需求走弱也难砍; 表内债务+表外承诺+循环融资形成'火烧连营'结构性风险",
+      "source": "Evalueserve / 高盛 / 摩根士丹利 / 美联储Barr / 标普 / SEC filings",
+      "last_verified": "2026-12-15"
     },
     "utilization_rate": {
       "label": "超大规模数据中心平均上架率",
@@ -206,49 +466,105 @@
       "risk_level": "high",
       "trend": "warning",
       "concerns": [
-        "表外/结构化融资总敞口持续膨胀 (backlog ~$1.7万亿)",
-        "客户集中度极高 (OpenAI/单一大客户依赖)",
-        "CoreWeave投机级评级, FCF为负, 股价回落至$85",
-        "ByteDance $296亿银团贷款 — 亚洲杠杆入场",
-        "Alphabet $900亿增发 — 股权融资=稀释风险",
-        "类比安然表外操作"
+        "表外/结构化融资敞口~$1.7万亿backlog, 逼近$2万亿(高盛/MS)",
+        "循环融资: 股权投资~$3000亿→AI公司算力承诺~$1.4万亿→叠加债务~$6500亿",
+        "CoreWeave债券收益率15-16%(10月中), 上周仍14.8% vs 10年期美债4.9%",
+        "Oracle CDS 261bp(违约概率>20%), 标普降至BBB-; Meta展望被调为负面",
+        "Anthropic获KBRA垃圾级BB+评级; $350亿芯片融资(阿波罗/黑石/博通SPV), 次级利率8.5%",
+        "Nscale停工$450亿项目 — 融资市场对新云厂商关闭的实证",
+        "AI投资级债券2026Q2发行$3300亿=2023全年10倍; 私募信贷规模达$2万亿"
       ],
-      "source": "FT / PitchBook / 财联社 / SEC filings",
-      "last_verified": "2026-10-15"
+      "source": "美银 / FT / 标普 / KBRA / 财联社 / 虎嗅",
+      "last_verified": "2026-12-15"
     },
     "bubble_warnings": {
       "label": "泡沫警告",
       "risk_level": "critical",
       "trend": "critical",
       "warnings": [
-        { "source": "Jeremy Grantham", "statement": "AI是历史性泡沫,破裂后果毁灭性", "date": "2026-04/05" },
-        { "source": "美联储主席沃什", "statement": "AI基建已现存储芯片产能过剩早期迹象", "date": "2026-07-15", "severity": "critical" },
-        { "source": "Evalueserve", "statement": "超大规模厂商集团FCF FY26下修至$3610亿, capex反升 — 十字交叉", "date": "2026-09", "severity": "critical" },
-        { "source": "Microsoft/Amazon/Alphabet", "statement": "未起租义务合计~$5510亿, 一年3.5倍膨胀 — 未来刚性支出", "date": "2026-09", "severity": "critical" },
-        { "source": "Reuters", "statement": "Alphabet Q2 FCF -$59亿首次为负, 拟$900亿增发", "date": "2026-10", "severity": "critical" },
-        { "source": "NVIDIA", "statement": "警告AI服务器2027年价格+15%+ — 成本通胀挤压下游毛利", "date": "2026-10", "severity": "high" },
-        { "source": "AI GridWatch / mjbommar", "statement": "禁建令规模重估: 871-1291项/47-49州, 710-1063项生效 — 此前305+统计严重低估", "date": "2026-10", "severity": "high" },
-        { "source": "US Congress", "statement": "Ratepayer Protection Act 众议院417-3通过 — 联邦级限制DC补贴破局", "date": "2026-10", "severity": "high" },
-        { "source": "Redfin", "statement": "7成美国成年人反对AI DC建在自家附近 (NIMBY)", "date": "2026-06", "severity": "high" },
-        { "source": "Odaily", "statement": "1.8万亿美元表外敞口=定时炸弹", "date": "2026-06-15" },
-        { "source": "中国", "statement": "腾讯/阿里FCF首度转负 — 中国CSP同样以杠杆换算力", "date": "2026-08", "severity": "high" }
+        {
+          "source": "美银(BofA)",
+          "statement": "'1998剧本': AI债先崩, 合并FCF 2025 $2040亿→2027 -$1310亿; 建投2025-32占GDP 3.6%共$10.3万亿, 终将崩溃",
+          "date": "2026-11",
+          "severity": "critical"
+        },
+        {
+          "source": "美联储理事Barr",
+          "statement": "7家AI企业表内债务2026年底超$8000亿; 投资模型公司再回购芯片算力的循环融资风险",
+          "date": "2026-11",
+          "severity": "critical"
+        },
+        {
+          "source": "杰富瑞(Jefferies)",
+          "statement": "AI相关capex贡献美Q3 GDP增幅67%(2024Q4仅13%); 信息处理投资占GDP 5.35%超互联网泡沫4.46%高点; 本轮周期或已见顶",
+          "date": "2026-11",
+          "severity": "critical"
+        },
+        {
+          "source": "Gartner",
+          "statement": "到2030 AI数据中心需累计创造$8.5万亿收入才能覆盖capex, 但收入预计不超$3.6万亿",
+          "date": "2026-10",
+          "severity": "critical"
+        },
+        {
+          "source": "标普全球",
+          "statement": "Meta展望稳定→负面(AA-); 预计Meta 2026 FCF缺口$390亿、2027扩至$710亿; 六大云厂2027 capex $1.3万亿",
+          "date": "2026-10",
+          "severity": "critical"
+        },
+        {
+          "source": "欧洲央行",
+          "statement": "美国大型科技企业到2030累计capex或达$5.5万亿; 2026多数美国云厂FCF已转负",
+          "date": "2026-11",
+          "severity": "high"
+        },
+        {
+          "source": "达里奥/Michael Burry",
+          "statement": "借钱投资是问题; 大量AI债务藏在表外SPV; 私人信贷$2万亿表外融资越来越难追踪",
+          "date": "2026-11",
+          "severity": "high"
+        },
+        {
+          "source": "市场",
+          "statement": "11月纳指100单周-10.4%(2020年3月来最大), 全月-4.65%; Anthropic上市成抛售信号, 上市日标普蒸发$1.3万亿",
+          "date": "2026-11",
+          "severity": "critical"
+        },
+        {
+          "source": "美联储主席沃什",
+          "statement": "AI基建已现存储芯片产能过剩早期迹象",
+          "date": "2026-07-15",
+          "severity": "critical"
+        },
+        {
+          "source": "NVIDIA",
+          "statement": "Q4毛利率指引降至71-72%(Rubin产量增加); 存储成本传导, 2027 AI服务器涨价15%+",
+          "date": "2026-11",
+          "severity": "high"
+        },
+        {
+          "source": "AI GridWatch / mjbommar",
+          "statement": "禁建令871-1291项/47-49州; 欧洲15国90场抗议; 美Q1/Q2 120个/$1980亿项目受阻",
+          "date": "2026-12",
+          "severity": "high"
+        }
       ],
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15"
     },
     "capex_cashflow_ratio": {
       "label": "Capex / 经营性现金流",
-      "value": ">100%",
+      "value": ">100% (UBS: 2026达经营现金流100%, 10年均值40%)",
       "risk_level": "critical",
       "trend": "warning",
       "details": {
-        "capex_pct_of_revenue": ">30%",
+        "capex_pct_of_revenue": "Q3四大capex/收入 41.5%(去年23.6%), 超互联网泡沫峰值32%",
         "peak_dotcom": "32%",
-        "free_cash_flow_2026": "Alphabet Q2首次转负(-$59亿), Amazon H1 -$270亿, Meta -81%",
-        "financing_gap": "以$900亿增发(Alphabet)、$296亿银团(字节)、创纪录发债填补"
+        "free_cash_flow_2026": "Q3: AMZN -$350亿, GOOGL -$90亿, META -$21亿, MSFT +$186亿",
+        "financing_gap": "五巨头回购降83%腾出资金; 以$810亿IPO、$900亿增发、$800亿融资安排、创纪录发债填补"
       },
-      "implication": "已超过互联网泡沫峰值 — 本轮依赖持续融资能力, 利率与信用窗口是命门",
-      "source": "UBS / Morgan Stanley / Evalueserve / Reuters",
-      "last_verified": "2026-10-15"
+      "implication": "已远超互联网泡沫峰值 — 本轮依赖持续融资能力, 信用利差(CDS/SPV票息)与再融资窗口是命门",
+      "source": "UBS / 美银 / 标普 / Reuters / Walnut",
+      "last_verified": "2026-12-15"
     }
   },
   "supply_demand": {
@@ -270,62 +586,179 @@
       "last_verified": "2026-07-07"
     },
     "memory_prices": {
-      "label": "存储合约价 (2026 Q4)",
+      "label": "存储合约价 (2026 Q4 实际 / 2027 Q1 预测)",
       "trend": "critical_shortage",
       "q4_2026_forecast": {
         "dram_qoq": "+10-15%",
-        "nand_qoq": "+15-20%",
-        "note": "连涨多个季度后仍创新高",
-        "source": "TrendForce 2026-10"
+        "nand_qoq": "+8-13% (下调, 原+15-20%)",
+        "note": "厂商已与主要客户签订Q4供货合同; 三星DRAM合约价环比+20%(较2025Q4累计+274%); DDR5现货较合约溢价18%、DDR4达34%",
+        "source": "TrendForce 2026-11 / 财联社 / 高盛"
       },
       "dram_lead_time": "20周 (平衡线8周) — 'Very Tight'",
-      "ai_server_price_impact": "NVIDIA警告: AI服务器2027年价格+15%+ (存储成本传导)",
-      "last_verified": "2026-10-15"
+      "ai_server_price_impact": "HBM4 2027单价$4-5/GB(vs 2026H2 ~$2); 内存2028或占超大规模capex近40%(高盛)",
+      "last_verified": "2026-12-15",
+      "q1_2027_forecast": {
+        "dram_qoq": "+3-8%",
+        "nand_qoq": "-0-5% (转跌)",
+        "note": "分化加剧: DRAM受HBM挤产能维持紧张; NAND因中国CSP削减企业级SSD订单+消费疲弱转入跌价",
+        "source": "TrendForce 2026-11"
+      },
+      "hbm_2027": "TrendForce上修2027 HBM混合ASP同比+121%(HBM4占比提升+HBM4e放量); 摩根大通估+54%",
+      "nand_2027": "TrendForce: 2027 NAND合约价全年累计跌20-25%, bit供应+25-30%, capex $299亿(+26.7%); 高盛估跌13-15%",
+      "spot_correction": "512Gb TLC NAND现货均价10/5 $18.833→11/24 $13.786(-26.8%) — 现货先于合约转弱"
     },
     "memory_company_earnings": {
       "label": "存储厂商财报追踪",
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-15",
       "companies": {
         "samsung": {
           "ticker": "005930.KS",
           "q3_2026": {
             "type": "业绩指引 (初步)",
             "date": "2026-10中旬",
-            "operating_profit": { "value": 100, "unit": "万亿韩元+", "note": "单季首破100万亿韩元" },
+            "operating_profit": {
+              "value": 100,
+              "unit": "万亿韩元+",
+              "note": "单季首破100万亿韩元"
+            },
             "hbm4": "HBM4营收环比翻三倍",
             "note": "存储超级周期顶点确认"
           },
-          "last_verified": "2026-10-15"
+          "last_verified": "2026-12-15",
+          "q3_2026_actual": {
+            "date": "2026-10-29",
+            "operating_profit": "营业利润首破100万亿韩元",
+            "capex": {
+              "value": 27.67,
+              "unit": "万亿韩元",
+              "note": "约为2024同期2.5倍"
+            },
+            "q4_contract": "Q4 DRAM合约价+20%(较2025Q4累计+274%)",
+            "note": "HBM4营收环比翻三倍; 存储超级周期盈利创纪录"
+          }
         },
         "micron": {
           "ticker": "MU",
           "fiscal_q4_2026": {
             "date": "2026-09",
-            "revenue": { "value": 542, "unit": "亿美元", "qoq": "+31%" },
+            "revenue": {
+              "value": 542,
+              "unit": "亿美元",
+              "qoq": "+31%"
+            },
             "gross_margin": "87% (创纪录)",
-            "fiscal_q1_guidance": { "value": 615, "unit": "亿美元" },
+            "fiscal_q1_guidance": {
+              "value": 615,
+              "unit": "亿美元"
+            },
             "note": "26份长期供应协议锁定至2031年"
           },
-          "last_verified": "2026-10-15"
+          "last_verified": "2026-12-15",
+          "fiscal_y2026": {
+            "date": "2026-09-30",
+            "revenue": {
+              "value": 1332,
+              "unit": "亿美元",
+              "yoy": "+256%"
+            },
+            "net_income": {
+              "value": 850,
+              "unit": "亿美元",
+              "yoy": "+895%"
+            },
+            "gross_margin": "80.72% (FY26) / 86.76% (FQ4)",
+            "capex": {
+              "value": 307,
+              "unit": "亿美元",
+              "yoy": "+93.7%",
+              "note": "14家芯片同业中绝对额第一"
+            },
+            "note": "基本退出手机NAND, 专注数据中心SSD; 与SK/三星争夺NVIDIA 16层HBM4订单; 12/8股价+9.4%至$727.85"
+          }
         },
         "nvidia": {
           "ticker": "NVDA",
           "q2_fy2027": {
             "date": "2026-08-26",
-            "revenue": { "value": 962, "unit": "亿美元", "yoy": "+106%" },
-            "datacenter": { "value": 890, "unit": "亿美元" },
-            "q3_guidance": { "value": 1080, "unit": "亿美元", "gross_margin": "74%" },
+            "revenue": {
+              "value": 962,
+              "unit": "亿美元",
+              "yoy": "+106%"
+            },
+            "datacenter": {
+              "value": 890,
+              "unit": "亿美元"
+            },
+            "q3_guidance": {
+              "value": 1080,
+              "unit": "亿美元",
+              "gross_margin": "74%"
+            },
             "gross_margin_trough": "Q4 FY27 谷底 71-72% (内存成本挤压)",
-            "supply_commitments": { "value": 2790, "unit": "亿美元" },
+            "supply_commitments": {
+              "value": 2790,
+              "unit": "亿美元"
+            },
             "aws_deal": "AWS接收200万+GPU",
             "note": "Vera Rubin爬坡, 存储成本推高BOM"
           },
-          "last_verified": "2026-10-15"
+          "last_verified": "2026-12-15",
+          "q3_fy2027": {
+            "date": "2026-11-17",
+            "revenue": {
+              "value": 1158,
+              "unit": "亿美元",
+              "yoy": "+103%",
+              "qoq": "+20%"
+            },
+            "datacenter": {
+              "value": 1076,
+              "unit": "亿美元",
+              "yoy": "+110%",
+              "share": "~93%"
+            },
+            "hyperscaler": {
+              "value": 601,
+              "unit": "亿美元",
+              "yoy": "+71%"
+            },
+            "ai_cloud_enterprise": {
+              "value": 475,
+              "unit": "亿美元",
+              "yoy": "+195%"
+            },
+            "net_income": {
+              "value": 653,
+              "unit": "亿美元",
+              "yoy": "+105%"
+            },
+            "q4_guidance": {
+              "value": 1300,
+              "unit": "亿美元",
+              "gross_margin": "71-72% (Rubin放量)"
+            },
+            "gross_margin": "74.8% GAAP / 74.9% non-GAAP (Q3)",
+            "vera_rubin": "Vera Rubin NVL72 已出货, 产能爬坡创公司纪录",
+            "buyback": "9月新增$1500亿回购授权, 无到期限制",
+            "leadership": "黄仁勋11/12辞任CEO, 董事会拒绝复职; 临时CEO Colette Kress; 股价较10/6高点-35%, 市值蒸发~$2万亿",
+            "note": "连续17季超预期, 但毛利率见顶+管理层动荡+千亿担保受审视"
+          }
         },
         "sk_hynix": {
           "ticker": "SKHY (Nasdaq) / 000660.KS",
           "leadership": "CEO郭鲁正: DRAM史上最严重短缺延续至2030+",
-          "last_verified": "2026-10-15"
+          "last_verified": "2026-12-15",
+          "q3_2026": {
+            "date": "2026-10-27",
+            "revenue": {
+              "value": 736,
+              "unit": "亿美元",
+              "yoy": "+317%"
+            },
+            "gross_margin": "85.52%",
+            "capex": "Q3同比+147%",
+            "note": "内存已售罄至2029年; CEO郭鲁正: DRAM史上最严重短缺延续至2030+; 传HBM4意向金额$5000亿(单一来源需谨慎)"
+          }
         }
       }
     },
@@ -333,15 +766,32 @@
       "label": "中国CSP/字节 AI 资本开支",
       "trend": "strong_inflow",
       "data": {
-        "alibaba_q2_capex": { "value": 676.8, "unit": "亿人民币", "yoy": "+75%" },
-        "tencent_q2_capex": { "value": 527.8, "unit": "亿人民币", "yoy": "+176%" },
-        "baidu_q2_capex": { "value": 113.9, "unit": "亿人民币", "yoy": "+200%" },
-        "bytedance_annual": { "value": 2000, "unit": "亿人民币+", "note": "传闻最高~$700亿, 配套$296亿银团贷款" },
+        "alibaba_q2_capex": {
+          "value": 676.8,
+          "unit": "亿人民币",
+          "yoy": "+75%"
+        },
+        "tencent_q2_capex": {
+          "value": 527.8,
+          "unit": "亿人民币",
+          "yoy": "+176%"
+        },
+        "baidu_q2_capex": {
+          "value": 113.9,
+          "unit": "亿人民币",
+          "yoy": "+200%"
+        },
+        "bytedance_annual": {
+          "value": 2000,
+          "unit": "亿人民币+",
+          "note": "传闻最高~$700亿, 配套$296亿银团贷款"
+        },
         "carrier_h1": "~400亿人民币算力投入",
         "risk_note": "腾讯/阿里FCF首度转负 — 中国同样杠杆换算力"
       },
       "source": "各公司财报 / 华泰证券 / 钛媒体",
-      "last_verified": "2026-10-15"
+      "last_verified": "2026-12-15",
+      "risk_note": "腾讯/阿里FCF转负 — 中国同样以杠杆换算力; CXMT长鑫上市首日+531%, 目标2028占DRAM 20%份额"
     },
     "tsmc_revenue": {
       "label": "TSMC月度营收",
@@ -352,39 +802,38 @@
   },
   "risk_triggers": {
     "not_triggered": [
-      "超大规模厂商 Capex 指引下修 (相反, 9家全面上调至$8867亿)",
-      "SPV 违约/重组事件",
-      "核心客户破产 (如OpenAI)",
-      "数据中心 REIT 估值暴跌"
+      "SPV 违约/重组事件 (但Nscale停工$450亿项目、CoreWeave债收益率15-16%已是前兆)",
+      "核心客户破产 (如OpenAI; 但Anthropic净亏损>$1000亿、$9009亿刚性采购承诺)",
+      "数据中心 REIT 估值暴跌 (EQIX仍26.7x P/FFO, 但模型公允价值仅$447)",
+      "超大规模厂商 capex 指引全面下修 (仅微软因交付延迟下调$1750亿→$1700亿, 非需求走弱)"
     ],
     "new_monitoring": [
-      "FCF恶化: Alphabet Q2 FCF首次转负-$59亿 + $900亿增发 — 现金流 vs capex 军备竞赛的临界点",
-      "未起租义务: MSFT $3291亿(3.5x)/合计~$1.7万亿backlog — 刚性能否砍",
-      "10月下旬Q3财报周: Alphabet/MSFT/META/AMZN 连报 — capex指引与FCF是唯二焦点",
-      "存储成本传导: NVIDIA毛利率Q4谷底71-72%, 2027 AI服务器+15%+ — 通胀链条",
-      "禁建令数字大修: 1291项/47州(mjbommar) vs 此前305+ — 阻力被系统性低估",
-      "联邦突破: Ratepayer Protection Act 众议院417-3 — 从州级蔓延到国会",
-      "中国杠杆: 阿里/腾讯FCF转负 + 字节$296亿贷款 — 全球同模式",
-      "Anthropic IPO ($5180亿承诺) — AI一级市场估值锚, 上市后表现决定风向",
-      "11月中: CRWV/NBIS财报, CoreWeave backlog $1040亿兑现能力",
-      "存储价格4Q26 DRAM +10-15%/NAND +15-20% — 持续创新高还是见顶",
-      "三星Q3营业利润首破100万亿韩元 — 利好出尽风险",
-      "DRAM交期20周 vs 平衡线8周 — 'Very Tight'能否维持"
+      "微软首现指引下修(日历2026 $1750亿→$1700亿) — 交付延迟还是需求拐点? 2027H1能否重新加速",
+      "信用市场: ORCL CDS 261bp、CRWV债15-16%、SPV票息+40-130bp — 债市先于股市报警",
+      "纳指单周-10.4%(2020来最大)+Anthropic上市成抛售信号 — 情绪58→42",
+      "黄仁勋11/12辞任CEO, NVIDIA股价较10月高点-35% — 龙头治理风险",
+      "存储分化: NAND 1Q27转跌0-5%、现货-26.8%, DRAM/HBM仍紧 — 周期见顶信号",
+      "Nscale暂停$450亿Monarch项目(12/9) — 融资市场对新云厂商实质收紧",
+      "欧洲15国90场反DC抗议 + 微软退英国项目 — 阻力从美国蔓延全球",
+      "FTC/监管: Ratepayer Protection Act众议院417-3后参议院动向; '霍利法案'政治转向",
+      "美光12/8 +9.4%、CXMT首日+531% — 存储博弈双面风险",
+      "2027 HBM ASP +121% vs NAND累跌20-25% — 存储内部严重分化",
+      "Gartner: 2030 AI DC需$8.5万亿收入覆盖$3.6万亿实际 — 回报缺口"
     ],
     "escalating": [
-      "FCF: Alphabet/Amazon/Meta同步恶化 — 融资驱动型增长确立 (2026-10)",
-      "未起租义务一年3.5倍膨胀 — 表外风险复利累积 (2026-09)",
-      "禁建令: 1291项/47州生效1063项 — 数字较7月305+重估4倍 (2026-10)",
-      "联邦立法: Ratepayer Protection Act 417-3通过众议院 — 首个联邦级行动 (2026-10)",
-      "NY EO62 / TX停止并网 / OR冻结州土地 — 头部州全面收紧 (2026-09/10)",
-      "存储通胀传导: NVIDIA警告2027 AI服务器+15%+ (2026-10)",
-      "中国FCF转负: 腾讯-138亿, 阿里跟进 — 全球同模式杠杆 (2026-08)",
-      "美联储沃什产能过剩警告余波未消 (2026-07-15)"
+      "FCF集体转负被Q3财报确认: AMZN -$350亿/GOOGL -$90亿/META -$21亿 (2026-10)",
+      "美银: 合并FCF 2027 -$1310亿; 表外承诺逼近$2万亿 (2026-11)",
+      "美联储Barr: 7家AI企业债务>$8000亿, 循环融资风险 (2026-11)",
+      "信用利差飙升: ORCL CDS 261bp、CRWV债15-16%、标普Meta负面 (2026-10/11)",
+      "五巨头回购降83%, 股息+回购占OCF降至9.3%(15年新低) (2026-11)",
+      "Nscale停工$450亿项目 — 资本端对DC模式重估 (2026-12)",
+      "欧洲15国90场抗议, 微软退英国项目 (2026-11)",
+      "禁建令1291项/47州(生效1063项), 较7月305+重估4倍 (2026-10)"
     ]
   },
   "institution_analysis": {
     "label": "独立研究机构深度分析",
-    "last_verified": "2026-10-15",
+    "last_verified": "2026-12-15",
     "evalueserve": {
       "report_date": "2026-09",
       "topic": "超大规模厂商Capex vs FCF深度量化",
@@ -399,15 +848,16 @@
       "source_url": "https://www.evalueserve.com/wp-content/uploads/2026/09/Hyperscalers_Follow_up_v6.pdf"
     },
     "trendforce": {
-      "report_date": "2026-08",
+      "report_date": "2026-11",
       "topic": "九大CSP Capex上调 + 存储供需",
-      "core_conclusion": "2026九大CSP capex >$8867亿(+90%), 2027E ~$1.3万亿; 存储'Very Tight'延续",
+      "core_conclusion": "九大CSP 2026 capex >$8867亿(+90%); 4Q26 DRAM +10-15%/NAND降至+8-13%; 1Q27 NAND转跌; 2027 HBM ASP +121%",
       "key_findings": [
-        "九大CSP含中系字节/腾讯/阿里/百度 — 中国贡献增量显著",
-        "DRAM交期20周 vs 平衡线8周",
-        "4Q26 DRAM合约价 +10-15% QoQ, NAND +15-20% QoQ"
+        "九大CSP含中系字节/腾讯/阿里/百度, Q3后四大指引合计~$7300亿",
+        "4Q26 DRAM +10-15% QoQ, NAND下调至+8-13% QoQ",
+        "1Q27 DRAM +3-8%, NAND -0-5% — 存储周期分化拐点",
+        "2027 NAND bit供应+25-30%, capex $299亿(+26.7%); HBM混合ASP +121%"
       ],
-      "source": "TrendForce 2026-08 / 2026-10 DRAM Bulletins"
+      "source": "TrendForce 2026-11 DRAM/NAND Bulletins"
     },
     "semianalysis": {
       "report_date": "2026-07-03",
@@ -431,6 +881,40 @@
         "对Meta维持增持, 目标价$775"
       ],
       "source": "Morgan Stanley / AlphaWise"
+    },
+    "bofa": {
+      "report_date": "2026-11",
+      "topic": "AI信贷体系脆弱性与1998剧本",
+      "core_conclusion": "史上最赚钱企业即将成净借款方; AI债先崩, 股市跌幅或更深",
+      "key_findings": [
+        "合并FCF: 2025 $2040亿 → 2026 接近0 → 2027 -$1310亿",
+        "项目融资自2025-08筹集$2150亿债务(占30%), SPV债票息比直接债高40-130bp",
+        "循环融资: 股权~$3000亿→算力承诺~$1.4万亿→债务~$6500亿",
+        "AI建设2025-32占GDP 3.6%共$10.3万亿(铁路2.2%, 互联网光纤1.1%)"
+      ],
+      "source": "BofA Credit / 布鲁金斯 / IMF"
+    },
+    "jefferies": {
+      "report_date": "2026-11",
+      "topic": "AI资本开支周期见顶信号",
+      "core_conclusion": "AI相关capex贡献美Q3 GDP增幅67%, 周期或已见顶, 信用市场发出警告",
+      "key_findings": [
+        "AI相关实际capex贡献Q3 GDP同比1.39ppt/总增幅2.1%的67%(2024Q4仅13%)",
+        "信息处理设备软件投资占名义GDP 5.35%, 超互联网泡沫4.46%高点",
+        "四大Q3 capex $2020亿(+108%), 微软首现下修"
+      ],
+      "source": "Jefferies / BEA / 财联社"
+    },
+    "sp_global": {
+      "report_date": "2026-10",
+      "topic": "六大云厂资本支出与信用展望",
+      "core_conclusion": "2027六大云厂capex $1.3万亿(2025近3倍); Meta展望调负面; 负FCF持续至2029",
+      "key_findings": [
+        "截至8月末六大云厂已募超$4000亿债权+股权, 几乎全投AI基建",
+        "标普: 6家2026/2027负自由经营现金流; Meta 2026缺口$390亿、2027 $710亿",
+        "Oracle降至BBB-, 净负债$1320亿, CDS 141→300+bp"
+      ],
+      "source": "S&P Global / 央广网"
     }
   }
 }

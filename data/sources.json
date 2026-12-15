@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-10-15",
-    "version": "3.0",
-    "note": "全面刷新数据源：新增 Supercycle/Regards of Wallstreet/AI GridWatch/mjbommar 等自动化友好数据源，移除失效源"
+    "last_updated": "2026-12-15",
+    "version": "3.1",
+    "note": "2026-12-15刷新: 新增 Walnut/Alpha Agentic/标普全球/美银/美联储Barr/Data Center Watch/STL Partners 等数据源; 时间戳对齐Q3财报与11月信用市场数据"
   },
   "primary_sources": [
     {
@@ -102,7 +102,14 @@
       "type": "实际Capex数据/FCF/未起租义务披露",
       "frequency": "季度",
       "priority": "critical",
-      "companies": ["MSFT", "GOOGL", "AMZN", "META", "ORCL", "NVDA"],
+      "companies": [
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "META",
+        "ORCL",
+        "NVDA"
+      ],
       "next_earnings": "Q3财报周 2026-10下旬: Alphabet/MSFT/META先报, Amazon随后; NVDA FY27Q3 11月下旬; CRWV/NBIS 11月中; ORCL 12月中"
     },
     {
